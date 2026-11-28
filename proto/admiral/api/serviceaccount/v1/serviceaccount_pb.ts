@@ -11,6 +11,7 @@ import { file_buf_validate_validate } from "../../../../buf/validate/validate_pb
 import { file_gnostic_openapi_v3_annotations } from "../../../../gnostic/openapi/v3/annotations_pb.js";
 import { file_google_api_annotations } from "../../../../google/api/annotations_pb.js";
 import { file_google_api_field_behavior } from "../../../../google/api/field_behavior_pb.js";
+import { file_google_api_resource } from "../../../../google/api/resource_pb.js";
 import type { Timestamp } from "@bufbuild/protobuf/wkt";
 import { file_google_protobuf_timestamp } from "@bufbuild/protobuf/wkt";
 import type { Message } from "@bufbuild/protobuf";
@@ -19,7 +20,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/serviceaccount/v1/serviceaccount.proto.
  */
 export const file_admiral_api_serviceaccount_v1_serviceaccount: GenFile = /*@__PURE__*/
-  fileDesc("CjJhZG1pcmFsL2FwaS9zZXJ2aWNlYWNjb3VudC92MS9zZXJ2aWNlYWNjb3VudC5wcm90bxIdYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEi/QIKDlNlcnZpY2VBY2NvdW50EicKAmlkGAEgASgJQhvgQQO6SBXYAQFyEDIOXnNhLVswLTlhLXpdKyQSFQoIYWdlbnRfaWQYAiABKAlCA+BBAxIvCglpc3N1ZXJfaWQYAyABKAlCHOBBBbpIFtgBAXIRMg9eaXNzLVswLTlhLXpdKyQSHAoHc3ViamVjdBgEIAEoCUIL4EEFukgFcgMYgAQSNAoLZW5yb2xsZWRfYXQYBSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSNAoKY3JlYXRlZF9ieRgGIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmQgPgQQMSMwoKY3JlYXRlZF9hdBgHIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxI7CgRuYW1lGAggASgJQi3gQQW6SCdyJRg/MiFeW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQi3AMKBklzc3VlchIoCgJpZBgBIAEoCUIc4EEDukgW2AEBchEyD15pc3MtWzAtOWEtel0rJBI4CgRuYW1lGAIgASgJQiq6SCdyJRg/MiFeW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSGgoDaXNzGAMgASgJQg3gQQW6SAdyBRABGIAQEj8KBGtleXMYBCABKAsyKS5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5Jc3N1ZXJLZXlzQga6SAPIAQESFAoHa2V5X2lkcxgFIAMoCUID4EEDEjgKD2tleXNfdXBkYXRlZF9hdBgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxIcCg9wZW5kaW5nX2tleV9pZHMYByADKAlCA+BBAxI4Cg9wZW5kaW5nX2tleXNfYXQYCCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSNAoKY3JlYXRlZF9ieRgJIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmQgPgQQMSMwoKY3JlYXRlZF9hdBgKIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAyK5AQoKSXNzdWVyS2V5cxIpCghqd2tzX3VyaRgBIAEoCUIVukgSchAYgBA6CGh0dHBzOi8viAEBSAASGwoEandrcxgCIAEoCUILukgIcgYQAhiAgARIABJGCghyZXBvcnRlZBgDIAEoCzIyLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLklzc3VlcktleXMuUmVwb3J0ZWRIABoKCghSZXBvcnRlZEIPCgZzb3VyY2USBbpIAggBIoECChtDcmVhdGVTZXJ2aWNlQWNjb3VudFJlcXVlc3QS4QEKD3NlcnZpY2VfYWNjb3VudBgBIAEoCzItLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLlNlcnZpY2VBY2NvdW50QpgB4EECukiRAboBigEKH2NyZWF0ZV9zZXJ2aWNlX2FjY291bnQuaWRlbnRpdHkSKG5hbWUsIGlzc3Vlcl9pZCBhbmQgc3ViamVjdCBhcmUgcmVxdWlyZWQaPXRoaXMubmFtZSAhPSAnJyAmJiB0aGlzLmlzc3Vlcl9pZCAhPSAnJyAmJiB0aGlzLnN1YmplY3QgIT0gJyfIAQEiZgocQ3JlYXRlU2VydmljZUFjY291bnRSZXNwb25zZRJGCg9zZXJ2aWNlX2FjY291bnQYASABKAsyLS5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5TZXJ2aWNlQWNjb3VudCJQChhHZXRTZXJ2aWNlQWNjb3VudFJlcXVlc3QSNAoSc2VydmljZV9hY2NvdW50X2lkGAEgASgJQhjgQQK6SBJyEDIOXnNhLVswLTlhLXpdKyQiYwoZR2V0U2VydmljZUFjY291bnRSZXNwb25zZRJGCg9zZXJ2aWNlX2FjY291bnQYASABKAsyLS5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5TZXJ2aWNlQWNjb3VudCJoChpMaXN0U2VydmljZUFjY291bnRzUmVxdWVzdBIYCgZmaWx0ZXIYASABKAlCCLpIBXIDGIAIEhwKCXBhZ2Vfc2l6ZRgCIAEoBUIJukgGGgQYZCgAEhIKCnBhZ2VfdG9rZW4YAyABKAkifwobTGlzdFNlcnZpY2VBY2NvdW50c1Jlc3BvbnNlEkcKEHNlcnZpY2VfYWNjb3VudHMYASADKAsyLS5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5TZXJ2aWNlQWNjb3VudBIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkiUwobRGVsZXRlU2VydmljZUFjY291bnRSZXF1ZXN0EjQKEnNlcnZpY2VfYWNjb3VudF9pZBgBIAEoCUIY4EECukgSchAyDl5zYS1bMC05YS16XSskIh4KHERlbGV0ZVNlcnZpY2VBY2NvdW50UmVzcG9uc2Ui4gEKE0NyZWF0ZUlzc3VlclJlcXVlc3QSQAoGaXNzdWVyGAEgASgLMiUuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuSXNzdWVyQgngQQK6SAPIAQE6iAG6SIQBGoEBChJjcmVhdGVfaXNzdWVyLmtleXMSSmtleXMgbXVzdCBiZSBhIGp3a3NfdXJpIG9yIGEgandrczsgcmVwb3J0ZWQga2V5cyBjb21lIG9ubHkgZnJvbSBlbnJvbGxtZW50Gh8haGFzKHRoaXMuaXNzdWVyLmtleXMucmVwb3J0ZWQpIk0KFENyZWF0ZUlzc3VlclJlc3BvbnNlEjUKBmlzc3VlchgBIAEoCzIlLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLklzc3VlciJAChBHZXRJc3N1ZXJSZXF1ZXN0EiwKCWlzc3Vlcl9pZBgBIAEoCUIZ4EECukgTchEyD15pc3MtWzAtOWEtel0rJCJKChFHZXRJc3N1ZXJSZXNwb25zZRI1CgZpc3N1ZXIYASABKAsyJS5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5Jc3N1ZXIiYAoSTGlzdElzc3VlcnNSZXF1ZXN0EhgKBmZpbHRlchgBIAEoCUIIukgFcgMYgAgSHAoJcGFnZV9zaXplGAIgASgFQgm6SAYaBBhkKAASEgoKcGFnZV90b2tlbhgDIAEoCSJmChNMaXN0SXNzdWVyc1Jlc3BvbnNlEjYKB2lzc3VlcnMYASADKAsyJS5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5Jc3N1ZXISFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJIv4BChRTZXRJc3N1ZXJLZXlzUmVxdWVzdBIsCglpc3N1ZXJfaWQYASABKAlCGeBBArpIE3IRMg9eaXNzLVswLTlhLXpdKyQSOQoEa2V5cxgCIAEoCzIpLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLklzc3VlcktleXNIABJbCg5hY2NlcHRfcGVuZGluZxgDIAEoCzJBLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLlNldElzc3VlcktleXNSZXF1ZXN0LkFjY2VwdFBlbmRpbmdIABoPCg1BY2NlcHRQZW5kaW5nQg8KBmNoYW5nZRIFukgCCAEiTgoVU2V0SXNzdWVyS2V5c1Jlc3BvbnNlEjUKBmlzc3VlchgBIAEoCzIlLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLklzc3VlciJDChNEZWxldGVJc3N1ZXJSZXF1ZXN0EiwKCWlzc3Vlcl9pZBgBIAEoCUIZ4EECukgTchEyD15pc3MtWzAtOWEtel0rJCIWChREZWxldGVJc3N1ZXJSZXNwb25zZTKVCAoRU2VydmljZUFjY291bnRBUEkS+QEKFENyZWF0ZVNlcnZpY2VBY2NvdW50EjouYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuQ3JlYXRlU2VydmljZUFjY291bnRSZXF1ZXN0GjsuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuQ3JlYXRlU2VydmljZUFjY291bnRSZXNwb25zZSJoukcsChBTZXJ2aWNlIEFjY291bnRzEhhDcmVhdGUgYSBzZXJ2aWNlIGFjY291bnSilyQWChRzZXJ2aWNlYWNjb3VudDp3cml0ZYLT5JMCGToBKiIUL3YxL3NlcnZpY2UtYWNjb3VudHMSgwIKEUdldFNlcnZpY2VBY2NvdW50EjcuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuR2V0U2VydmljZUFjY291bnRSZXF1ZXN0GjguYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuR2V0U2VydmljZUFjY291bnRSZXNwb25zZSJ7ukcuChBTZXJ2aWNlIEFjY291bnRzEhpSZXRyaWV2ZSBhIHNlcnZpY2UgYWNjb3VudKKXJBUKE3NlcnZpY2VhY2NvdW50OnJlYWSC0+STAisSKS92MS9zZXJ2aWNlLWFjY291bnRzL3tzZXJ2aWNlX2FjY291bnRfaWR9Eu8BChNMaXN0U2VydmljZUFjY291bnRzEjkuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuTGlzdFNlcnZpY2VBY2NvdW50c1JlcXVlc3QaOi5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5MaXN0U2VydmljZUFjY291bnRzUmVzcG9uc2UiYbpHKQoQU2VydmljZSBBY2NvdW50cxIVTGlzdCBzZXJ2aWNlIGFjY291bnRzopckFQoTc2VydmljZWFjY291bnQ6cmVhZILT5JMCFhIUL3YxL3NlcnZpY2UtYWNjb3VudHMSiwIKFERlbGV0ZVNlcnZpY2VBY2NvdW50EjouYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuRGVsZXRlU2VydmljZUFjY291bnRSZXF1ZXN0GjsuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuRGVsZXRlU2VydmljZUFjY291bnRSZXNwb25zZSJ6ukcsChBTZXJ2aWNlIEFjY291bnRzEhhEZWxldGUgYSBzZXJ2aWNlIGFjY291bnSilyQWChRzZXJ2aWNlYWNjb3VudDp3cml0ZYLT5JMCKyopL3YxL3NlcnZpY2UtYWNjb3VudHMve3NlcnZpY2VfYWNjb3VudF9pZH0ylggKCUlzc3VlckFQSRLJAQoMQ3JlYXRlSXNzdWVyEjIuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuQ3JlYXRlSXNzdWVyUmVxdWVzdBozLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLkNyZWF0ZUlzc3VlclJlc3BvbnNlIlC6Rx0KB0lzc3VlcnMSElJlZ2lzdGVyIGFuIGlzc3VlcqKXJBYKFHNlcnZpY2VhY2NvdW50OndyaXRlgtPkkwIQOgEqIgsvdjEvaXNzdWVycxLIAQoJR2V0SXNzdWVyEi8uYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuR2V0SXNzdWVyUmVxdWVzdBowLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLkdldElzc3VlclJlc3BvbnNlIli6Rx0KB0lzc3VlcnMSElJldHJpZXZlIGFuIGlzc3VlcqKXJBUKE3NlcnZpY2VhY2NvdW50OnJlYWSC0+STAhkSFy92MS9pc3N1ZXJzL3tpc3N1ZXJfaWR9ErwBCgtMaXN0SXNzdWVycxIxLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLkxpc3RJc3N1ZXJzUmVxdWVzdBoyLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLkxpc3RJc3N1ZXJzUmVzcG9uc2UiRrpHFwoHSXNzdWVycxIMTGlzdCBpc3N1ZXJzopckFQoTc2VydmljZWFjY291bnQ6cmVhZILT5JMCDRILL3YxL2lzc3VlcnMS3wEKDVNldElzc3VlcktleXMSMy5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5TZXRJc3N1ZXJLZXlzUmVxdWVzdBo0LmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLlNldElzc3VlcktleXNSZXNwb25zZSJjukcfCgdJc3N1ZXJzEhRTZXQgYW4gaXNzdWVyJ3Mga2V5c6KXJBYKFHNlcnZpY2VhY2NvdW50OndyaXRlgtPkkwIhOgEqIhwvdjEvaXNzdWVycy97aXNzdWVyX2lkfS9rZXlzEtABCgxEZWxldGVJc3N1ZXISMi5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5EZWxldGVJc3N1ZXJSZXF1ZXN0GjMuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuRGVsZXRlSXNzdWVyUmVzcG9uc2UiV7pHGwoHSXNzdWVycxIQRGVsZXRlIGFuIGlzc3VlcqKXJBYKFHNlcnZpY2VhY2NvdW50OndyaXRlgtPkkwIZKhcvdjEvaXNzdWVycy97aXNzdWVyX2lkfUKXAgohY29tLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxQhNTZXJ2aWNlYWNjb3VudFByb3RvUAFaRmdvLmFkbWlyYWwuaW8vc2RrL3Byb3RvL2FkbWlyYWwvYXBpL3NlcnZpY2VhY2NvdW50L3YxO3NlcnZpY2VhY2NvdW50djGiAgNBQVOqAh1BZG1pcmFsLkFwaS5TZXJ2aWNlYWNjb3VudC5WMcoCHUFkbWlyYWxcQXBpXFNlcnZpY2VhY2NvdW50XFYx4gIpQWRtaXJhbFxBcGlcU2VydmljZWFjY291bnRcVjFcR1BCTWV0YWRhdGHqAiBBZG1pcmFsOjpBcGk6OlNlcnZpY2VhY2NvdW50OjpWMWIGcHJvdG8z", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_protobuf_timestamp]);
+  fileDesc("CjJhZG1pcmFsL2FwaS9zZXJ2aWNlYWNjb3VudC92MS9zZXJ2aWNlYWNjb3VudC5wcm90bxIdYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEivAQKDlNlcnZpY2VBY2NvdW50EkwKBG5hbWUYCCABKAlCPuBBCLpIONgBAXIzMjFec2VydmljZUFjY291bnRzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEigKA3VpZBgBIAEoCUIb4EEDukgV2AEBchAyDl5zYS1bMC05YS16XSskEiMKDGRpc3BsYXlfbmFtZRgJIAEoCUIIukgFcgMYgAFIAIgBARIcCgdzdWJqZWN0GAQgASgJQgvgQQW6SAVyAxiABBIvCglpc3N1ZXJfaWQYAyABKAlCHOBBBbpIFtgBAXIRMg9eaXNzLVswLTlhLXpdKyQSFQoIYWdlbnRfaWQYAiABKAlCA+BBAxI0CgtlbnJvbGxlZF9hdBgFIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxIRCgRldGFnGAogASgJQgPgQQMSNAoKY3JlYXRlZF9ieRgGIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmQgPgQQMSMwoKY3JlYXRlZF9hdBgHIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAzpi6kFfChlhZG1pcmFsLmlvL1NlcnZpY2VBY2NvdW50EiFzZXJ2aWNlQWNjb3VudHMve3NlcnZpY2VfYWNjb3VudH0qD3NlcnZpY2VBY2NvdW50czIOc2VydmljZUFjY291bnRCDwoNX2Rpc3BsYXlfbmFtZSLtBAoGSXNzdWVyEkQKBG5hbWUYAiABKAlCNuBBCLpIMNgBAXIrMileaXNzdWVycy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIpCgN1aWQYASABKAlCHOBBA7pIFtgBAXIRMg9eaXNzLVswLTlhLXpdKyQSIwoMZGlzcGxheV9uYW1lGAsgASgJQgi6SAVyAxiAAUgAiAEBEhoKA2lzcxgDIAEoCUIN4EEFukgHcgUQARiAEBI/CgRrZXlzGAQgASgLMikuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuSXNzdWVyS2V5c0IGukgDyAEBEhQKB2tleV9pZHMYBSADKAlCA+BBAxI4Cg9rZXlzX3VwZGF0ZWRfYXQYBiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSHAoPcGVuZGluZ19rZXlfaWRzGAcgAygJQgPgQQMSOAoPcGVuZGluZ19rZXlzX2F0GAggASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEhEKBGV0YWcYDCABKAlCA+BBAxI0CgpjcmVhdGVkX2J5GAkgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxIzCgpjcmVhdGVkX2F0GAogASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDOjnqQTYKEWFkbWlyYWwuaW8vSXNzdWVyEhBpc3N1ZXJzL3tpc3N1ZXJ9Kgdpc3N1ZXJzMgZpc3N1ZXJCDwoNX2Rpc3BsYXlfbmFtZSK5AQoKSXNzdWVyS2V5cxIpCghqd2tzX3VyaRgBIAEoCUIVukgSchAYgBA6CGh0dHBzOi8viAEBSAASGwoEandrcxgCIAEoCUILukgIcgYQAhiAgARIABJGCghyZXBvcnRlZBgDIAEoCzIyLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLklzc3VlcktleXMuUmVwb3J0ZWRIABoKCghSZXBvcnRlZEIPCgZzb3VyY2USBbpIAggBIsAEChtDcmVhdGVTZXJ2aWNlQWNjb3VudFJlcXVlc3QSxgEKEnNlcnZpY2VfYWNjb3VudF9pZBgCIAEoCUKpAeBBArpIogG6AXYKGnNlcnZpY2VfYWNjb3VudF9pZC5ub3RfdWlkEjRhIHNlcnZpY2UgYWNjb3VudCBpZCBtYXkgbm90IGhhdmUgdGhlIHNoYXBlIG9mIGEgdWlkGiIhdGhpcy5tYXRjaGVzKCdec2EtWzAtOWEtel17MTJ9JCcpcicQARg/MiFeW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSxQEKD3NlcnZpY2VfYWNjb3VudBgBIAEoCzItLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLlNlcnZpY2VBY2NvdW50Qn3gQQK6SHe6AXEKH2NyZWF0ZV9zZXJ2aWNlX2FjY291bnQuaWRlbnRpdHkSImlzc3Vlcl9pZCBhbmQgc3ViamVjdCBhcmUgcmVxdWlyZWQaKnRoaXMuaXNzdWVyX2lkICE9ICcnICYmIHRoaXMuc3ViamVjdCAhPSAnJ8gBARKPAQoKcmVxdWVzdF9pZBgDIAEoCUJ74EEBukh1ugFqChNyZXF1ZXN0X2lkLm5vdF96ZXJvEiNyZXF1ZXN0X2lkIG1heSBub3QgYmUgdGhlIHplcm8gVVVJRBoudGhpcyAhPSAnMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAwJ9gBAXIDsAEBImYKHENyZWF0ZVNlcnZpY2VBY2NvdW50UmVzcG9uc2USRgoPc2VydmljZV9hY2NvdW50GAEgASgLMi0uYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuU2VydmljZUFjY291bnQigwEKGEdldFNlcnZpY2VBY2NvdW50UmVxdWVzdBJnCgRuYW1lGAEgASgJQlngQQL6QRsKGWFkbWlyYWwuaW8vU2VydmljZUFjY291bnS6SDVyMzIxXnNlcnZpY2VBY2NvdW50cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JCJjChlHZXRTZXJ2aWNlQWNjb3VudFJlc3BvbnNlEkYKD3NlcnZpY2VfYWNjb3VudBgBIAEoCzItLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLlNlcnZpY2VBY2NvdW50ImgKGkxpc3RTZXJ2aWNlQWNjb3VudHNSZXF1ZXN0EhwKCXBhZ2Vfc2l6ZRgCIAEoBUIJukgGGgQYZCgAEhIKCnBhZ2VfdG9rZW4YAyABKAkSGAoGZmlsdGVyGAEgASgJQgi6SAVyAxiAICJ/ChtMaXN0U2VydmljZUFjY291bnRzUmVzcG9uc2USRwoQc2VydmljZV9hY2NvdW50cxgBIAMoCzItLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLlNlcnZpY2VBY2NvdW50EhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSLdAgobUmVuYW1lU2VydmljZUFjY291bnRSZXF1ZXN0EmcKBG5hbWUYASABKAlCWeBBAvpBGwoZYWRtaXJhbC5pby9TZXJ2aWNlQWNjb3VudLpINXIzMjFec2VydmljZUFjY291bnRzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEsYBChJzZXJ2aWNlX2FjY291bnRfaWQYAiABKAlCqQHgQQK6SKIBugF2ChpzZXJ2aWNlX2FjY291bnRfaWQubm90X3VpZBI0YSBzZXJ2aWNlIGFjY291bnQgaWQgbWF5IG5vdCBoYXZlIHRoZSBzaGFwZSBvZiBhIHVpZBoiIXRoaXMubWF0Y2hlcygnXnNhLVswLTlhLXpdezEyfSQnKXInEAEYPzIhXlthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEgwKBGV0YWcYAyABKAkiZgocUmVuYW1lU2VydmljZUFjY291bnRSZXNwb25zZRJGCg9zZXJ2aWNlX2FjY291bnQYASABKAsyLS5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5TZXJ2aWNlQWNjb3VudCKUAQobRGVsZXRlU2VydmljZUFjY291bnRSZXF1ZXN0EmcKBG5hbWUYASABKAlCWeBBAvpBGwoZYWRtaXJhbC5pby9TZXJ2aWNlQWNjb3VudLpINXIzMjFec2VydmljZUFjY291bnRzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEgwKBGV0YWcYAiABKAkiHgocRGVsZXRlU2VydmljZUFjY291bnRSZXNwb25zZSKkBAoTQ3JlYXRlSXNzdWVyUmVxdWVzdBKtAQoJaXNzdWVyX2lkGAIgASgJQpkB4EECukiSAboBZgoRaXNzdWVyX2lkLm5vdF91aWQSLGFuIGlzc3VlciBpZCBtYXkgbm90IGhhdmUgdGhlIHNoYXBlIG9mIGEgdWlkGiMhdGhpcy5tYXRjaGVzKCdeaXNzLVswLTlhLXpdezEyfSQnKXInEAEYPzIhXlthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEkAKBmlzc3VlchgBIAEoCzIlLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLklzc3VlckIJ4EECukgDyAEBEo8BCgpyZXF1ZXN0X2lkGAMgASgJQnvgQQG6SHW6AWoKE3JlcXVlc3RfaWQubm90X3plcm8SI3JlcXVlc3RfaWQgbWF5IG5vdCBiZSB0aGUgemVybyBVVUlEGi50aGlzICE9ICcwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDAn2AEBcgOwAQE6iAG6SIQBGoEBChJjcmVhdGVfaXNzdWVyLmtleXMSSmtleXMgbXVzdCBiZSBhIGp3a3NfdXJpIG9yIGEgandrczsgcmVwb3J0ZWQga2V5cyBjb21lIG9ubHkgZnJvbSBlbnJvbGxtZW50Gh8haGFzKHRoaXMuaXNzdWVyLmtleXMucmVwb3J0ZWQpIk0KFENyZWF0ZUlzc3VlclJlc3BvbnNlEjUKBmlzc3VlchgBIAEoCzIlLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLklzc3VlciJrChBHZXRJc3N1ZXJSZXF1ZXN0ElcKBG5hbWUYASABKAlCSeBBAvpBEwoRYWRtaXJhbC5pby9Jc3N1ZXK6SC1yKzIpXmlzc3VlcnMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQiSgoRR2V0SXNzdWVyUmVzcG9uc2USNQoGaXNzdWVyGAEgASgLMiUuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuSXNzdWVyImAKEkxpc3RJc3N1ZXJzUmVxdWVzdBIcCglwYWdlX3NpemUYAiABKAVCCbpIBhoEGGQoABISCgpwYWdlX3Rva2VuGAMgASgJEhgKBmZpbHRlchgBIAEoCUIIukgFcgMYgCAiZgoTTGlzdElzc3VlcnNSZXNwb25zZRI2Cgdpc3N1ZXJzGAEgAygLMiUuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuSXNzdWVyEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSKpAgoUU2V0SXNzdWVyS2V5c1JlcXVlc3QSVwoEbmFtZRgBIAEoCUJJ4EEC+kETChFhZG1pcmFsLmlvL0lzc3VlcrpILXIrMileaXNzdWVycy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBI5CgRrZXlzGAIgASgLMikuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuSXNzdWVyS2V5c0gAElsKDmFjY2VwdF9wZW5kaW5nGAMgASgLMkEuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuU2V0SXNzdWVyS2V5c1JlcXVlc3QuQWNjZXB0UGVuZGluZ0gAGg8KDUFjY2VwdFBlbmRpbmdCDwoGY2hhbmdlEgW6SAIIASJOChVTZXRJc3N1ZXJLZXlzUmVzcG9uc2USNQoGaXNzdWVyGAEgASgLMiUuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuSXNzdWVyIqwCChNSZW5hbWVJc3N1ZXJSZXF1ZXN0ElcKBG5hbWUYASABKAlCSeBBAvpBEwoRYWRtaXJhbC5pby9Jc3N1ZXK6SC1yKzIpXmlzc3VlcnMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSrQEKCWlzc3Vlcl9pZBgCIAEoCUKZAeBBArpIkgG6AWYKEWlzc3Vlcl9pZC5ub3RfdWlkEixhbiBpc3N1ZXIgaWQgbWF5IG5vdCBoYXZlIHRoZSBzaGFwZSBvZiBhIHVpZBojIXRoaXMubWF0Y2hlcygnXmlzcy1bMC05YS16XXsxMn0kJylyJxABGD8yIV5bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIMCgRldGFnGAMgASgJIk0KFFJlbmFtZUlzc3VlclJlc3BvbnNlEjUKBmlzc3VlchgBIAEoCzIlLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLklzc3VlciJ8ChNEZWxldGVJc3N1ZXJSZXF1ZXN0ElcKBG5hbWUYASABKAlCSeBBAvpBEwoRYWRtaXJhbC5pby9Jc3N1ZXK6SC1yKzIpXmlzc3VlcnMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSDAoEZXRhZxgCIAEoCSIWChREZWxldGVJc3N1ZXJSZXNwb25zZTKSCgoRU2VydmljZUFjY291bnRBUEkShgIKFENyZWF0ZVNlcnZpY2VBY2NvdW50EjouYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuQ3JlYXRlU2VydmljZUFjY291bnRSZXF1ZXN0GjsuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuQ3JlYXRlU2VydmljZUFjY291bnRSZXNwb25zZSJ1ukcsChBTZXJ2aWNlIEFjY291bnRzEhhDcmVhdGUgYSBzZXJ2aWNlIGFjY291bnSilyQWChRzZXJ2aWNlYWNjb3VudDp3cml0ZYLT5JMCJjoPc2VydmljZV9hY2NvdW50IhMvdjEvc2VydmljZUFjY291bnRzEvYBChFHZXRTZXJ2aWNlQWNjb3VudBI3LmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLkdldFNlcnZpY2VBY2NvdW50UmVxdWVzdBo4LmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLkdldFNlcnZpY2VBY2NvdW50UmVzcG9uc2UibrpHLgoQU2VydmljZSBBY2NvdW50cxIaUmV0cmlldmUgYSBzZXJ2aWNlIGFjY291bnSilyQVChNzZXJ2aWNlYWNjb3VudDpyZWFkgtPkkwIeEhwvdjEve25hbWU9c2VydmljZUFjY291bnRzLyp9Eu4BChNMaXN0U2VydmljZUFjY291bnRzEjkuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuTGlzdFNlcnZpY2VBY2NvdW50c1JlcXVlc3QaOi5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5MaXN0U2VydmljZUFjY291bnRzUmVzcG9uc2UiYLpHKQoQU2VydmljZSBBY2NvdW50cxIVTGlzdCBzZXJ2aWNlIGFjY291bnRzopckFQoTc2VydmljZWFjY291bnQ6cmVhZILT5JMCFRITL3YxL3NlcnZpY2VBY2NvdW50cxKIAgoUUmVuYW1lU2VydmljZUFjY291bnQSOi5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5SZW5hbWVTZXJ2aWNlQWNjb3VudFJlcXVlc3QaOy5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5SZW5hbWVTZXJ2aWNlQWNjb3VudFJlc3BvbnNlIne6RywKEFNlcnZpY2UgQWNjb3VudHMSGFJlbmFtZSBhIHNlcnZpY2UgYWNjb3VudKKXJBYKFHNlcnZpY2VhY2NvdW50OndyaXRlgtPkkwIoOgEqIiMvdjEve25hbWU9c2VydmljZUFjY291bnRzLyp9L3JlbmFtZRL+AQoURGVsZXRlU2VydmljZUFjY291bnQSOi5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5EZWxldGVTZXJ2aWNlQWNjb3VudFJlcXVlc3QaOy5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5EZWxldGVTZXJ2aWNlQWNjb3VudFJlc3BvbnNlIm26RywKEFNlcnZpY2UgQWNjb3VudHMSGERlbGV0ZSBhIHNlcnZpY2UgYWNjb3VudKKXJBYKFHNlcnZpY2VhY2NvdW50OndyaXRlgtPkkwIeKhwvdjEve25hbWU9c2VydmljZUFjY291bnRzLyp9MvAJCglJc3N1ZXJBUEkSzgEKDENyZWF0ZUlzc3VlchIyLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLkNyZWF0ZUlzc3VlclJlcXVlc3QaMy5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5DcmVhdGVJc3N1ZXJSZXNwb25zZSJVukcdCgdJc3N1ZXJzEhJSZWdpc3RlciBhbiBpc3N1ZXKilyQWChRzZXJ2aWNlYWNjb3VudDp3cml0ZYLT5JMCFToGaXNzdWVyIgsvdjEvaXNzdWVycxLFAQoJR2V0SXNzdWVyEi8uYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuR2V0SXNzdWVyUmVxdWVzdBowLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLkdldElzc3VlclJlc3BvbnNlIlW6Rx0KB0lzc3VlcnMSElJldHJpZXZlIGFuIGlzc3VlcqKXJBUKE3NlcnZpY2VhY2NvdW50OnJlYWSC0+STAhYSFC92MS97bmFtZT1pc3N1ZXJzLyp9ErwBCgtMaXN0SXNzdWVycxIxLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLkxpc3RJc3N1ZXJzUmVxdWVzdBoyLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLkxpc3RJc3N1ZXJzUmVzcG9uc2UiRrpHFwoHSXNzdWVycxIMTGlzdCBpc3N1ZXJzopckFQoTc2VydmljZWFjY291bnQ6cmVhZILT5JMCDRILL3YxL2lzc3VlcnMS4AEKDVNldElzc3VlcktleXMSMy5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5TZXRJc3N1ZXJLZXlzUmVxdWVzdBo0LmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLlNldElzc3VlcktleXNSZXNwb25zZSJkukcfCgdJc3N1ZXJzEhRTZXQgYW4gaXNzdWVyJ3Mga2V5c6KXJBYKFHNlcnZpY2VhY2NvdW50OndyaXRlgtPkkwIiOgEqIh0vdjEve25hbWU9aXNzdWVycy8qfS9zZXQta2V5cxLXAQoMUmVuYW1lSXNzdWVyEjIuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuUmVuYW1lSXNzdWVyUmVxdWVzdBozLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxLlJlbmFtZUlzc3VlclJlc3BvbnNlIl66RxsKB0lzc3VlcnMSEFJlbmFtZSBhbiBpc3N1ZXKilyQWChRzZXJ2aWNlYWNjb3VudDp3cml0ZYLT5JMCIDoBKiIbL3YxL3tuYW1lPWlzc3VlcnMvKn0vcmVuYW1lEs0BCgxEZWxldGVJc3N1ZXISMi5hZG1pcmFsLmFwaS5zZXJ2aWNlYWNjb3VudC52MS5EZWxldGVJc3N1ZXJSZXF1ZXN0GjMuYWRtaXJhbC5hcGkuc2VydmljZWFjY291bnQudjEuRGVsZXRlSXNzdWVyUmVzcG9uc2UiVLpHGwoHSXNzdWVycxIQRGVsZXRlIGFuIGlzc3VlcqKXJBYKFHNlcnZpY2VhY2NvdW50OndyaXRlgtPkkwIWKhQvdjEve25hbWU9aXNzdWVycy8qfUKXAgohY29tLmFkbWlyYWwuYXBpLnNlcnZpY2VhY2NvdW50LnYxQhNTZXJ2aWNlYWNjb3VudFByb3RvUAFaRmdvLmFkbWlyYWwuaW8vc2RrL3Byb3RvL2FkbWlyYWwvYXBpL3NlcnZpY2VhY2NvdW50L3YxO3NlcnZpY2VhY2NvdW50djGiAgNBQVOqAh1BZG1pcmFsLkFwaS5TZXJ2aWNlYWNjb3VudC5WMcoCHUFkbWlyYWxcQXBpXFNlcnZpY2VhY2NvdW50XFYx4gIpQWRtaXJhbFxBcGlcU2VydmljZWFjY291bnRcVjFcR1BCTWV0YWRhdGHqAiBBZG1pcmFsOjpBcGk6OlNlcnZpY2VhY2NvdW50OjpWMWIGcHJvdG8z", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
 
 /**
  * ServiceAccount is a non-human principal. With `issuer_id` and `subject` set
@@ -31,25 +32,30 @@ export const file_admiral_api_serviceaccount_v1_serviceaccount: GenFile = /*@__P
  */
 export type ServiceAccount = Message<"admiral.api.serviceaccount.v1.ServiceAccount"> & {
   /**
-   * @generated from field: string id = 1;
+   * The service account's name, `serviceAccounts/{service_account}`, such as
+   * `serviceAccounts/ci-deployer`. An agent's takes the agent's id when it is
+   * made.
+   *
+   * @generated from field: string name = 8;
    */
-  id: string;
+  name: string;
 
   /**
-   * `agt-`: the agent that runs as this service account. Empty for one that
-   * runs no agent.
+   * `sa-` and twelve base36 characters. Never changes and is never reused,
+   * so it is what a reference to the service account holds, and the `sub` of
+   * every token it signs in with.
    *
-   * @generated from field: string agent_id = 2;
+   * @generated from field: string uid = 1;
    */
-  agentId: string;
+  uid: string;
 
   /**
-   * `iss-`: the issuer whose tokens it accepts. For an agent's, set when the
-   * agent enrolls; empty before. For one that runs no agent, set on create.
+   * A label for people, such as "CI deployer". Optional; clients show the id
+   * when it is unset.
    *
-   * @generated from field: string issuer_id = 3;
+   * @generated from field: optional string display_name = 9;
    */
-  issuerId: string;
+  displayName?: string | undefined;
 
   /**
    * The `sub` a token must carry. For a Kubernetes service account,
@@ -63,9 +69,33 @@ export type ServiceAccount = Message<"admiral.api.serviceaccount.v1.ServiceAccou
   subject: string;
 
   /**
+   * `iss-`: the issuer whose tokens it accepts. For an agent's, set when the
+   * agent enrolls; empty before. For one that runs no agent, set on create.
+   *
+   * @generated from field: string issuer_id = 3;
+   */
+  issuerId: string;
+
+  /**
+   * `agt-`: the agent that runs as this service account. Empty for one that
+   * runs no agent.
+   *
+   * @generated from field: string agent_id = 2;
+   */
+  agentId: string;
+
+  /**
    * @generated from field: google.protobuf.Timestamp enrolled_at = 5;
    */
   enrolledAt?: Timestamp | undefined;
+
+  /**
+   * Changes whenever the service account does. Send it back on rename or
+   * delete to refuse the change if someone else changed it first.
+   *
+   * @generated from field: string etag = 10;
+   */
+  etag: string;
 
   /**
    * @generated from field: admiral.common.v1.ActorRef created_by = 6;
@@ -76,13 +106,6 @@ export type ServiceAccount = Message<"admiral.api.serviceaccount.v1.ServiceAccou
    * @generated from field: google.protobuf.Timestamp created_at = 7;
    */
   createdAt?: Timestamp | undefined;
-
-  /**
-   * An agent's takes the agent's name. Unique in the organization.
-   *
-   * @generated from field: string name = 8;
-   */
-  name: string;
 };
 
 /**
@@ -101,16 +124,28 @@ export const ServiceAccountSchema: GenMessage<ServiceAccount> = /*@__PURE__*/
  */
 export type Issuer = Message<"admiral.api.serviceaccount.v1.Issuer"> & {
   /**
-   * @generated from field: string id = 1;
-   */
-  id: string;
-
-  /**
-   * One made at enrollment is named after the agent that enrolled it.
+   * The issuer's name, `issuers/{issuer}`, such as `issuers/github-actions`.
+   * One made at enrollment takes the id of the agent that enrolled it.
    *
    * @generated from field: string name = 2;
    */
   name: string;
+
+  /**
+   * `iss-` and twelve base36 characters. Never changes and is never reused,
+   * so it is what a reference to the issuer holds.
+   *
+   * @generated from field: string uid = 1;
+   */
+  uid: string;
+
+  /**
+   * A label for people, such as "GitHub Actions". Optional; clients show the
+   * id when it is unset.
+   *
+   * @generated from field: optional string display_name = 11;
+   */
+  displayName?: string | undefined;
 
   /**
    * The `iss` every token must carry, exactly, e.g.
@@ -150,6 +185,14 @@ export type Issuer = Message<"admiral.api.serviceaccount.v1.Issuer"> & {
    * @generated from field: google.protobuf.Timestamp pending_keys_at = 8;
    */
   pendingKeysAt?: Timestamp | undefined;
+
+  /**
+   * Changes whenever the issuer does. Send it back on rename or delete to
+   * refuse the change if someone else changed the issuer first.
+   *
+   * @generated from field: string etag = 12;
+   */
+  etag: string;
 
   /**
    * @generated from field: admiral.common.v1.ActorRef created_by = 9;
@@ -238,11 +281,32 @@ export const IssuerKeys_ReportedSchema: GenMessage<IssuerKeys_Reported> = /*@__P
  */
 export type CreateServiceAccountRequest = Message<"admiral.api.serviceaccount.v1.CreateServiceAccountRequest"> & {
   /**
-   * The service account to create: `name`, `issuer_id` and `subject`.
+   * The new service account's id, the last segment of its name. Lowercase
+   * letters, digits and hyphens, starting with a letter and ending with a
+   * letter or digit, 1 to 63 characters. It may not have the shape of a uid
+   * (`sa-` and twelve characters).
+   *
+   * @generated from field: string service_account_id = 2;
+   */
+  serviceAccountId: string;
+
+  /**
+   * The service account to create: `issuer_id` and `subject`, and optionally
+   * `display_name`. Output-only fields and `name` are ignored.
    *
    * @generated from field: admiral.api.serviceaccount.v1.ServiceAccount service_account = 1;
    */
   serviceAccount?: ServiceAccount | undefined;
+
+  /**
+   * A UUID the client generates once per create and sends again on every
+   * retry. A repeat within 24 hours returns the first result and creates
+   * nothing. The same id with a different request is refused with
+   * INVALID_ARGUMENT. Without one, every call creates.
+   *
+   * @generated from field: string request_id = 3;
+   */
+  requestId: string;
 };
 
 /**
@@ -274,9 +338,11 @@ export const CreateServiceAccountResponseSchema: GenMessage<CreateServiceAccount
  */
 export type GetServiceAccountRequest = Message<"admiral.api.serviceaccount.v1.GetServiceAccountRequest"> & {
   /**
-   * @generated from field: string service_account_id = 1;
+   * The service account's name, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
    */
-  serviceAccountId: string;
+  name: string;
 };
 
 /**
@@ -308,19 +374,6 @@ export const GetServiceAccountResponseSchema: GenMessage<GetServiceAccountRespon
  */
 export type ListServiceAccountsRequest = Message<"admiral.api.serviceaccount.v1.ListServiceAccountsRequest"> & {
   /**
-   * Filter expression to narrow results. Uses the Admiral filter DSL.
-   *
-   * Filterable fields:
-   *   - `issuer_id`: service accounts that trust this issuer.
-   *   - `agent_id`: the service account this agent runs as.
-   *
-   * Example: `field['issuer_id'] = 'iss-4m8q2x7k1p9c'`
-   *
-   * @generated from field: string filter = 1;
-   */
-  filter: string;
-
-  /**
    * @generated from field: int32 page_size = 2;
    */
   pageSize: number;
@@ -329,6 +382,20 @@ export type ListServiceAccountsRequest = Message<"admiral.api.serviceaccount.v1.
    * @generated from field: string page_token = 3;
    */
   pageToken: string;
+
+  /**
+   * An AIP-160 filter expression. Filterable fields are `issuer_id`, the
+   * service accounts that trust that issuer, and `agent_id`, the one that
+   * agent runs as. Both take a uid.
+   *
+   * Example: `issuer_id = "iss-4m8q2x7k1p9c"`
+   *
+   * `uid` is filterable too: `uid = "a" OR uid = "b"` reads up to 100 of
+   * them by uid in one call.
+   *
+   * @generated from field: string filter = 1;
+   */
+  filter: string;
 };
 
 /**
@@ -361,13 +428,77 @@ export const ListServiceAccountsResponseSchema: GenMessage<ListServiceAccountsRe
   messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 8);
 
 /**
+ * @generated from message admiral.api.serviceaccount.v1.RenameServiceAccountRequest
+ */
+export type RenameServiceAccountRequest = Message<"admiral.api.serviceaccount.v1.RenameServiceAccountRequest"> & {
+  /**
+   * The service account's current name, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
+   */
+  name: string;
+
+  /**
+   * The new id, under the same rules as CreateServiceAccount's
+   * `service_account_id`.
+   *
+   * @generated from field: string service_account_id = 2;
+   */
+  serviceAccountId: string;
+
+  /**
+   * When set, the rename is refused unless it matches the service account's
+   * current etag.
+   *
+   * @generated from field: string etag = 3;
+   */
+  etag: string;
+};
+
+/**
+ * Describes the message admiral.api.serviceaccount.v1.RenameServiceAccountRequest.
+ * Use `create(RenameServiceAccountRequestSchema)` to create a new message.
+ */
+export const RenameServiceAccountRequestSchema: GenMessage<RenameServiceAccountRequest> = /*@__PURE__*/
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 9);
+
+/**
+ * @generated from message admiral.api.serviceaccount.v1.RenameServiceAccountResponse
+ */
+export type RenameServiceAccountResponse = Message<"admiral.api.serviceaccount.v1.RenameServiceAccountResponse"> & {
+  /**
+   * The service account under its new name.
+   *
+   * @generated from field: admiral.api.serviceaccount.v1.ServiceAccount service_account = 1;
+   */
+  serviceAccount?: ServiceAccount | undefined;
+};
+
+/**
+ * Describes the message admiral.api.serviceaccount.v1.RenameServiceAccountResponse.
+ * Use `create(RenameServiceAccountResponseSchema)` to create a new message.
+ */
+export const RenameServiceAccountResponseSchema: GenMessage<RenameServiceAccountResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 10);
+
+/**
  * @generated from message admiral.api.serviceaccount.v1.DeleteServiceAccountRequest
  */
 export type DeleteServiceAccountRequest = Message<"admiral.api.serviceaccount.v1.DeleteServiceAccountRequest"> & {
   /**
-   * @generated from field: string service_account_id = 1;
+   * The service account's name, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
    */
-  serviceAccountId: string;
+  name: string;
+
+  /**
+   * When set, the delete is refused unless it matches the service account's
+   * current etag.
+   *
+   * @generated from field: string etag = 2;
+   */
+  etag: string;
 };
 
 /**
@@ -375,7 +506,7 @@ export type DeleteServiceAccountRequest = Message<"admiral.api.serviceaccount.v1
  * Use `create(DeleteServiceAccountRequestSchema)` to create a new message.
  */
 export const DeleteServiceAccountRequestSchema: GenMessage<DeleteServiceAccountRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 9);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 11);
 
 /**
  * @generated from message admiral.api.serviceaccount.v1.DeleteServiceAccountResponse
@@ -388,18 +519,39 @@ export type DeleteServiceAccountResponse = Message<"admiral.api.serviceaccount.v
  * Use `create(DeleteServiceAccountResponseSchema)` to create a new message.
  */
 export const DeleteServiceAccountResponseSchema: GenMessage<DeleteServiceAccountResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 10);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 12);
 
 /**
  * @generated from message admiral.api.serviceaccount.v1.CreateIssuerRequest
  */
 export type CreateIssuerRequest = Message<"admiral.api.serviceaccount.v1.CreateIssuerRequest"> & {
   /**
-   * The issuer to create: `name`, `iss` and `keys`.
+   * The new issuer's id, the last segment of its name. Lowercase letters,
+   * digits and hyphens, starting with a letter and ending with a letter or
+   * digit, 1 to 63 characters. It may not have the shape of a uid (`iss-` and
+   * twelve characters).
+   *
+   * @generated from field: string issuer_id = 2;
+   */
+  issuerId: string;
+
+  /**
+   * The issuer to create: `iss` and `keys`, and optionally `display_name`.
+   * Output-only fields and `name` are ignored.
    *
    * @generated from field: admiral.api.serviceaccount.v1.Issuer issuer = 1;
    */
   issuer?: Issuer | undefined;
+
+  /**
+   * A UUID the client generates once per create and sends again on every
+   * retry. A repeat within 24 hours returns the first result and creates
+   * nothing. The same id with a different request is refused with
+   * INVALID_ARGUMENT. Without one, every call creates.
+   *
+   * @generated from field: string request_id = 3;
+   */
+  requestId: string;
 };
 
 /**
@@ -407,7 +559,7 @@ export type CreateIssuerRequest = Message<"admiral.api.serviceaccount.v1.CreateI
  * Use `create(CreateIssuerRequestSchema)` to create a new message.
  */
 export const CreateIssuerRequestSchema: GenMessage<CreateIssuerRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 11);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 13);
 
 /**
  * @generated from message admiral.api.serviceaccount.v1.CreateIssuerResponse
@@ -424,16 +576,18 @@ export type CreateIssuerResponse = Message<"admiral.api.serviceaccount.v1.Create
  * Use `create(CreateIssuerResponseSchema)` to create a new message.
  */
 export const CreateIssuerResponseSchema: GenMessage<CreateIssuerResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 12);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 14);
 
 /**
  * @generated from message admiral.api.serviceaccount.v1.GetIssuerRequest
  */
 export type GetIssuerRequest = Message<"admiral.api.serviceaccount.v1.GetIssuerRequest"> & {
   /**
-   * @generated from field: string issuer_id = 1;
+   * The issuer's name, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
    */
-  issuerId: string;
+  name: string;
 };
 
 /**
@@ -441,7 +595,7 @@ export type GetIssuerRequest = Message<"admiral.api.serviceaccount.v1.GetIssuerR
  * Use `create(GetIssuerRequestSchema)` to create a new message.
  */
 export const GetIssuerRequestSchema: GenMessage<GetIssuerRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 13);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 15);
 
 /**
  * @generated from message admiral.api.serviceaccount.v1.GetIssuerResponse
@@ -458,24 +612,12 @@ export type GetIssuerResponse = Message<"admiral.api.serviceaccount.v1.GetIssuer
  * Use `create(GetIssuerResponseSchema)` to create a new message.
  */
 export const GetIssuerResponseSchema: GenMessage<GetIssuerResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 14);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 16);
 
 /**
  * @generated from message admiral.api.serviceaccount.v1.ListIssuersRequest
  */
 export type ListIssuersRequest = Message<"admiral.api.serviceaccount.v1.ListIssuersRequest"> & {
-  /**
-   * Filter expression to narrow results. Uses the Admiral filter DSL.
-   *
-   * Filterable fields:
-   *   - `name`: filter by issuer name.
-   *
-   * Example: `field['name'] = 'dev'`
-   *
-   * @generated from field: string filter = 1;
-   */
-  filter: string;
-
   /**
    * @generated from field: int32 page_size = 2;
    */
@@ -485,6 +627,18 @@ export type ListIssuersRequest = Message<"admiral.api.serviceaccount.v1.ListIssu
    * @generated from field: string page_token = 3;
    */
   pageToken: string;
+
+  /**
+   * An AIP-160 filter expression. The filterable field is `name`.
+   *
+   * Example: `name = "issuers/github-actions"`
+   *
+   * `uid` is filterable too: `uid = "a" OR uid = "b"` reads up to 100 of
+   * them by uid in one call.
+   *
+   * @generated from field: string filter = 1;
+   */
+  filter: string;
 };
 
 /**
@@ -492,7 +646,7 @@ export type ListIssuersRequest = Message<"admiral.api.serviceaccount.v1.ListIssu
  * Use `create(ListIssuersRequestSchema)` to create a new message.
  */
 export const ListIssuersRequestSchema: GenMessage<ListIssuersRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 15);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 17);
 
 /**
  * @generated from message admiral.api.serviceaccount.v1.ListIssuersResponse
@@ -514,16 +668,18 @@ export type ListIssuersResponse = Message<"admiral.api.serviceaccount.v1.ListIss
  * Use `create(ListIssuersResponseSchema)` to create a new message.
  */
 export const ListIssuersResponseSchema: GenMessage<ListIssuersResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 16);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 18);
 
 /**
  * @generated from message admiral.api.serviceaccount.v1.SetIssuerKeysRequest
  */
 export type SetIssuerKeysRequest = Message<"admiral.api.serviceaccount.v1.SetIssuerKeysRequest"> & {
   /**
-   * @generated from field: string issuer_id = 1;
+   * The issuer's name, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
    */
-  issuerId: string;
+  name: string;
 
   /**
    * @generated from oneof admiral.api.serviceaccount.v1.SetIssuerKeysRequest.change
@@ -553,7 +709,7 @@ export type SetIssuerKeysRequest = Message<"admiral.api.serviceaccount.v1.SetIss
  * Use `create(SetIssuerKeysRequestSchema)` to create a new message.
  */
 export const SetIssuerKeysRequestSchema: GenMessage<SetIssuerKeysRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 17);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 19);
 
 /**
  * AcceptPending marks accepting the keys in `pending_key_ids`.
@@ -568,7 +724,7 @@ export type SetIssuerKeysRequest_AcceptPending = Message<"admiral.api.serviceacc
  * Use `create(SetIssuerKeysRequest_AcceptPendingSchema)` to create a new message.
  */
 export const SetIssuerKeysRequest_AcceptPendingSchema: GenMessage<SetIssuerKeysRequest_AcceptPending> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 17, 0);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 19, 0);
 
 /**
  * @generated from message admiral.api.serviceaccount.v1.SetIssuerKeysResponse
@@ -585,16 +741,79 @@ export type SetIssuerKeysResponse = Message<"admiral.api.serviceaccount.v1.SetIs
  * Use `create(SetIssuerKeysResponseSchema)` to create a new message.
  */
 export const SetIssuerKeysResponseSchema: GenMessage<SetIssuerKeysResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 18);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 20);
+
+/**
+ * @generated from message admiral.api.serviceaccount.v1.RenameIssuerRequest
+ */
+export type RenameIssuerRequest = Message<"admiral.api.serviceaccount.v1.RenameIssuerRequest"> & {
+  /**
+   * The issuer's current name, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
+   */
+  name: string;
+
+  /**
+   * The new id, under the same rules as CreateIssuer's `issuer_id`.
+   *
+   * @generated from field: string issuer_id = 2;
+   */
+  issuerId: string;
+
+  /**
+   * When set, the rename is refused unless it matches the issuer's current
+   * etag.
+   *
+   * @generated from field: string etag = 3;
+   */
+  etag: string;
+};
+
+/**
+ * Describes the message admiral.api.serviceaccount.v1.RenameIssuerRequest.
+ * Use `create(RenameIssuerRequestSchema)` to create a new message.
+ */
+export const RenameIssuerRequestSchema: GenMessage<RenameIssuerRequest> = /*@__PURE__*/
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 21);
+
+/**
+ * @generated from message admiral.api.serviceaccount.v1.RenameIssuerResponse
+ */
+export type RenameIssuerResponse = Message<"admiral.api.serviceaccount.v1.RenameIssuerResponse"> & {
+  /**
+   * The issuer under its new name.
+   *
+   * @generated from field: admiral.api.serviceaccount.v1.Issuer issuer = 1;
+   */
+  issuer?: Issuer | undefined;
+};
+
+/**
+ * Describes the message admiral.api.serviceaccount.v1.RenameIssuerResponse.
+ * Use `create(RenameIssuerResponseSchema)` to create a new message.
+ */
+export const RenameIssuerResponseSchema: GenMessage<RenameIssuerResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 22);
 
 /**
  * @generated from message admiral.api.serviceaccount.v1.DeleteIssuerRequest
  */
 export type DeleteIssuerRequest = Message<"admiral.api.serviceaccount.v1.DeleteIssuerRequest"> & {
   /**
-   * @generated from field: string issuer_id = 1;
+   * The issuer's name, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
    */
-  issuerId: string;
+  name: string;
+
+  /**
+   * When set, the delete is refused unless it matches the issuer's current
+   * etag.
+   *
+   * @generated from field: string etag = 2;
+   */
+  etag: string;
 };
 
 /**
@@ -602,7 +821,7 @@ export type DeleteIssuerRequest = Message<"admiral.api.serviceaccount.v1.DeleteI
  * Use `create(DeleteIssuerRequestSchema)` to create a new message.
  */
 export const DeleteIssuerRequestSchema: GenMessage<DeleteIssuerRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 19);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 23);
 
 /**
  * @generated from message admiral.api.serviceaccount.v1.DeleteIssuerResponse
@@ -615,25 +834,33 @@ export type DeleteIssuerResponse = Message<"admiral.api.serviceaccount.v1.Delete
  * Use `create(DeleteIssuerResponseSchema)` to create a new message.
  */
 export const DeleteIssuerResponseSchema: GenMessage<DeleteIssuerResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 20);
+  messageDesc(file_admiral_api_serviceaccount_v1_serviceaccount, 24);
 
 /**
- * ServiceAccountAPI reads the organization's service accounts. A service
+ * ServiceAccountAPI manages the organization's service accounts. A service
  * account is a non-human principal: it holds roles, and signs in with an
  * `adms_` key or with a token from an issuer it trusts. Every agent runs as
  * one, made with the agent; one that runs no agent, such as CI's, is made
  * with CreateServiceAccount.
  *
+ * A service account's name is `serviceAccounts/{service_account}`, such as
+ * `serviceAccounts/ci-deployer`. Its `uid` addresses it too, as
+ * `serviceAccounts/sa-01jk2r8m4q7t`. An id can be changed with
+ * RenameServiceAccount. A client that keeps a reference to a service account
+ * keeps its `uid`, which never changes.
+ *
  * @generated from service admiral.api.serviceaccount.v1.ServiceAccountAPI
  */
 export const ServiceAccountAPI: GenService<{
   /**
-   * CreateServiceAccount makes a service account that runs no agent, which
-   * signs in with a token from `issuer_id` carrying `subject`. For GitHub
-   * Actions the subject names the repository and the ref or environment, so
-   * a run from anywhere else cannot sign in as it. ALREADY_EXISTS when
-   * another service account has the name, or trusts the same issuer and
-   * subject.
+   * CreateServiceAccount makes a service account that runs no agent, with the
+   * id given in `service_account_id`, which signs in with a token from
+   * `issuer_id` carrying `subject`. For GitHub Actions the subject names the
+   * repository and the ref or environment, so a run from anywhere else cannot
+   * sign in as it.
+   *
+   *   - ALREADY_EXISTS when another service account has that id, or trusts
+   *     the same issuer and subject.
    *
    * Scope: `serviceaccount:write`
    *
@@ -645,8 +872,10 @@ export const ServiceAccountAPI: GenService<{
     output: typeof CreateServiceAccountResponseSchema;
   },
   /**
-   * GetServiceAccount returns a service account, and the issuer and subject
-   * it signs in with once known.
+   * GetServiceAccount returns a service account by name, and the issuer and
+   * subject it signs in with once known.
+   *
+   *   - NOT_FOUND when no service account has that name.
    *
    * Scope: `serviceaccount:read`
    *
@@ -658,8 +887,8 @@ export const ServiceAccountAPI: GenService<{
     output: typeof GetServiceAccountResponseSchema;
   },
   /**
-   * ListServiceAccounts lists the organization's service accounts. Narrow it
-   * with `filter`, by issuer or by agent.
+   * ListServiceAccounts pages through the organization's service accounts,
+   * oldest first. Narrow it with `filter`, by issuer or by agent.
    *
    * Scope: `serviceaccount:read`
    *
@@ -671,9 +900,30 @@ export const ServiceAccountAPI: GenService<{
     output: typeof ListServiceAccountsResponseSchema;
   },
   /**
+   * RenameServiceAccount gives a service account a new id. Its `uid`, roles,
+   * keys and the issuer and subject it trusts stay the same. Afterwards the
+   * old name is not found, and a new service account may take the old id.
+   *
+   *   - ALREADY_EXISTS when another service account has the new id.
+   *   - ABORTED when `etag` is set and the service account changed since it
+   *     was read.
+   *
+   * Scope: `serviceaccount:write`
+   *
+   * @generated from rpc admiral.api.serviceaccount.v1.ServiceAccountAPI.RenameServiceAccount
+   */
+  renameServiceAccount: {
+    methodKind: "unary";
+    input: typeof RenameServiceAccountRequestSchema;
+    output: typeof RenameServiceAccountResponseSchema;
+  },
+  /**
    * DeleteServiceAccount removes a service account that runs no agent, and
-   * the roles it holds. FAILED_PRECONDITION for an agent's, which goes with
-   * its agent.
+   * the roles it holds.
+   *
+   *   - FAILED_PRECONDITION for an agent's, which goes with its agent.
+   *   - ABORTED when `etag` is set and the service account changed since it
+   *     was read.
    *
    * Scope: `serviceaccount:write`
    *
@@ -696,13 +946,19 @@ export const ServiceAccountAPI: GenService<{
  * An agent's issuer is found or made when it enrolls, so this API is for an
  * issuer named before anything enrolls, and for accepting rotated keys.
  *
+ * An issuer's name is `issuers/{issuer}`, such as `issuers/github-actions`.
+ * Its `uid` addresses it too, as `issuers/iss-4m8q2x7k1p9c`. An id can be
+ * changed with RenameIssuer.
+ *
  * @generated from service admiral.api.serviceaccount.v1.IssuerAPI
  */
 export const IssuerAPI: GenService<{
   /**
-   * CreateIssuer records an issuer to trust: give `jwks_uri` when its keys
-   * are public (GKE, EKS, GitHub Actions, Google, AWS), or the keys themselves
-   * when not.
+   * CreateIssuer records an issuer to trust, with the id given in
+   * `issuer_id`: give `jwks_uri` when its keys are public (GKE, EKS, GitHub
+   * Actions, Google, AWS), or the keys themselves when not.
+   *
+   *   - ALREADY_EXISTS when another issuer has that id.
    *
    * Scope: `serviceaccount:write`
    *
@@ -714,7 +970,9 @@ export const IssuerAPI: GenService<{
     output: typeof CreateIssuerResponseSchema;
   },
   /**
-   * GetIssuer returns an issuer and the key ids it trusts.
+   * GetIssuer returns an issuer by name, and the key ids it trusts.
+   *
+   *   - NOT_FOUND when no issuer has that name.
    *
    * Scope: `serviceaccount:read`
    *
@@ -726,7 +984,7 @@ export const IssuerAPI: GenService<{
     output: typeof GetIssuerResponseSchema;
   },
   /**
-   * ListIssuers lists the organization's issuers.
+   * ListIssuers pages through the organization's issuers, oldest first.
    *
    * Scope: `serviceaccount:read`
    *
@@ -741,6 +999,8 @@ export const IssuerAPI: GenService<{
    * SetIssuerKeys replaces where an issuer's keys come from, or accepts the
    * keys an agent last reported.
    *
+   *   - NOT_FOUND when no issuer has that name.
+   *
    * Scope: `serviceaccount:write`
    *
    * @generated from rpc admiral.api.serviceaccount.v1.IssuerAPI.SetIssuerKeys
@@ -751,8 +1011,28 @@ export const IssuerAPI: GenService<{
     output: typeof SetIssuerKeysResponseSchema;
   },
   /**
-   * DeleteIssuer removes an issuer. FAILED_PRECONDITION while any service
-   * account trusts it (the message names them).
+   * RenameIssuer gives an issuer a new id. Its `uid`, `iss`, keys and the
+   * service accounts that trust it stay the same. Afterwards the old name is
+   * not found, and a new issuer may take the old id.
+   *
+   *   - ALREADY_EXISTS when another issuer has the new id.
+   *   - ABORTED when `etag` is set and the issuer changed since it was read.
+   *
+   * Scope: `serviceaccount:write`
+   *
+   * @generated from rpc admiral.api.serviceaccount.v1.IssuerAPI.RenameIssuer
+   */
+  renameIssuer: {
+    methodKind: "unary";
+    input: typeof RenameIssuerRequestSchema;
+    output: typeof RenameIssuerResponseSchema;
+  },
+  /**
+   * DeleteIssuer removes an issuer.
+   *
+   *   - FAILED_PRECONDITION while any service account trusts it (the message
+   *     names them).
+   *   - ABORTED when `etag` is set and the issuer changed since it was read.
    *
    * Scope: `serviceaccount:write`
    *

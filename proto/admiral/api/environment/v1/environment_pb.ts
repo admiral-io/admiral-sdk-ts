@@ -4,9 +4,9 @@
 
 import type { GenEnum, GenFile, GenMessage, GenService } from "@bufbuild/protobuf/codegenv2";
 import { enumDesc, fileDesc, messageDesc, serviceDesc } from "@bufbuild/protobuf/codegenv2";
-import type { InfraBackend, ValueSource, VersionRef } from "../../changeset/v1/changeset_pb.js";
+import type { InfraBackend, PathSegment, ValueSource, VersionRef } from "../../changeset/v1/changeset_pb.js";
 import { file_admiral_api_changeset_v1_changeset } from "../../changeset/v1/changeset_pb.js";
-import type { ComponentKind, InfraEngineVersion } from "../../registry/v1/registry_pb.js";
+import type { Component_Kind, InfraEngineVersion } from "../../registry/v1/registry_pb.js";
 import { file_admiral_api_registry_v1_registry } from "../../registry/v1/registry_pb.js";
 import type { ActorRef } from "../../../common/v1/actor_pb.js";
 import { file_admiral_common_v1_actor } from "../../../common/v1/actor_pb.js";
@@ -15,6 +15,7 @@ import { file_buf_validate_validate } from "../../../../buf/validate/validate_pb
 import { file_gnostic_openapi_v3_annotations } from "../../../../gnostic/openapi/v3/annotations_pb.js";
 import { file_google_api_annotations } from "../../../../google/api/annotations_pb.js";
 import { file_google_api_field_behavior } from "../../../../google/api/field_behavior_pb.js";
+import { file_google_api_resource } from "../../../../google/api/resource_pb.js";
 import type { FieldMask, Timestamp, Value } from "@bufbuild/protobuf/wkt";
 import { file_google_protobuf_field_mask, file_google_protobuf_struct, file_google_protobuf_timestamp } from "@bufbuild/protobuf/wkt";
 import type { Message } from "@bufbuild/protobuf";
@@ -23,7 +24,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/environment/v1/environment.proto.
  */
 export const file_admiral_api_environment_v1_environment: GenFile = /*@__PURE__*/
-  fileDesc("CixhZG1pcmFsL2FwaS9lbnZpcm9ubWVudC92MS9lbnZpcm9ubWVudC5wcm90bxIaYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEiuggKC0Vudmlyb25tZW50EigKAmlkGAEgASgJQhzgQQO6SBbYAQFyETIPXmVudi1bMC05YS16XSskEjAKCnByb2plY3RfaWQYAiABKAlCHOBBA7pIFtgBAXIRMg9ecHJqLVswLTlhLXpdKyQSOgoEbmFtZRgDIAEoCUIsukgpcicQARg/MiFeW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSHQoLZGVzY3JpcHRpb24YBCABKAlCCLpIBXIDGIAIElwKBmxhYmVscxgHIAMoCzIzLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkVudmlyb25tZW50LkxhYmVsc0VudHJ5Qhe6SBSaAREQQCIGcgQQARg/KgVyAxiAAhI0CgpjcmVhdGVkX2J5GAogASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxIzCgpjcmVhdGVkX2F0GAsgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnVwZGF0ZWRfYXQYDCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSOwoGYWdlbnRzGBIgAygLMisuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuQWdlbnRBc3NpZ25tZW50EjoKCGFwcHJvdmFsGBMgASgLMiguYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuQXBwcm92YWxSdWxlEhcKCmdlbmVyYXRpb24YDyABKANCA+BBAxIzCgRob2xkGBQgASgLMiAuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuSG9sZEID4EEDEj4KCmxhc3RfYXBwbHkYFSABKAsyJS5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5MYXN0QXBwbHlCA+BBAxI9Cg1pbmZyYV9iYWNrZW5kGBYgASgLMiYuYWRtaXJhbC5hcGkuY2hhbmdlc2V0LnYxLkluZnJhQmFja2VuZBJBCgxpbmZyYV9lbmdpbmUYFyABKAsyKy5hZG1pcmFsLmFwaS5yZWdpc3RyeS52MS5JbmZyYUVuZ2luZVZlcnNpb24SNgoIdHJhY2tpbmcYGCABKAsyJC5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5UcmFja2luZxotCgtMYWJlbHNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBSgQICBAJSgQICRAKSgQIDRAOSgQIDhAPSgQIEBARSgQIERASUhNoYXNfcGVuZGluZ19jaGFuZ2VzUhBsYXN0X2RlcGxveWVkX2F0UgprdWJlcm5ldGVzUhFhcHByb3ZhbF9yZXF1aXJlZFIVaGVsZF9ieV9jaGFuZ2Vfc2V0X2lkUgVwcnVuZSLnAgoIVHJhY2tpbmcSRgoEa2luZBgBIAEoDjIpLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLlRyYWNraW5nLktpbmRCDeBBArpIB4IBBBABIAASHgoHcGF0dGVybhgCIAEoCUIN4EECukgHcgUQARiAARJOCgthZnRlcl9tZXJnZRgDIAEoDjIvLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLlRyYWNraW5nLkFmdGVyTWVyZ2VCCLpIBYIBAhABIksKBEtpbmQSFAoQS0lORF9VTlNQRUNJRklFRBAAEg8KC0tJTkRfQlJBTkNIEAESDAoIS0lORF9UQUcQAhIOCgpLSU5EX1JBTkdFEAMiVgoKQWZ0ZXJNZXJnZRIbChdBRlRFUl9NRVJHRV9VTlNQRUNJRklFRBAAEhUKEUFGVEVSX01FUkdFX0FQUExZEAESFAoQQUZURVJfTUVSR0VfV0FJVBACIoYCCg9BZ2VudEFzc2lnbm1lbnQSKwoIYWdlbnRfaWQYASABKAlCGeBBArpIE3IRMg9eYWd0LVswLTlhLXpdKyQSJQoCaWQYAyABKAlCGbpIFtgBAXIRMg9eYXNnLVswLTlhLXpdKyQSRAoKa3ViZXJuZXRlcxgCIAEoCzIuLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkt1YmVybmV0ZXNTZXR0aW5nc0gAQgoKCHNldHRpbmdzSgQIBBAFSgQIBRAGSgQIBhAHSgQIBxAIUgZ0YXJnZXRSEGNsb3VkX2lkZW50aXRpZXNSDHBsYW5fcHJvZmlsZVINYXBwbHlfcHJvZmlsZSK1AQoSS3ViZXJuZXRlc1NldHRpbmdzEksKEWRlZmF1bHRfbmFtZXNwYWNlGAEgASgJQjC6SC1yKxg/MideKFthLXowLTldKFthLXowLTktXXswLDYxfVthLXowLTldKT8pPyQSHgoRY3JlYXRlX25hbWVzcGFjZXMYAiABKAhIAIgBARISCgVwcnVuZRgDIAEoCEgBiAEBQhQKEl9jcmVhdGVfbmFtZXNwYWNlc0IICgZfcHJ1bmUiwAIKDEFwcHJvdmFsUnVsZRIjChJyZXF1aXJlZF9hcHByb3ZhbHMYASABKAVCB7pIBBoCKAASsAEKBmdyb3VwcxgCIAMoCzI2LmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkFwcHJvdmFsUnVsZS5Hcm91cEFwcHJvdmFsQmi6SGW6AV0KG2FwcHJvdmFsX3J1bGUudW5pcXVlX2dyb3VwcxIcYSBncm91cCBhcHBlYXJzIGF0IG1vc3Qgb25jZRogdGhpcy5tYXAoZywgZy5ncm91cF9pZCkudW5pcXVlKCmSAQIQEBpYCg1Hcm91cEFwcHJvdmFsEisKCGdyb3VwX2lkGAEgASgJQhngQQK6SBNyETIPXmdycC1bMC05YS16XSskEhoKCWFwcHJvdmFscxgCIAEoBUIHukgEGgIoASKPAQoESG9sZBIvCg1jaGFuZ2Vfc2V0X2lkGAEgASgJQhi6SBXYAQFyEDIOXmNzLVswLTlhLXpdKyQSKwoHaGVsZF9hdBgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASKQoGcnVuX2lkGAMgASgJQhm6SBbYAQFyETIPXnJ1bi1bMC05YS16XSskIscBCglMYXN0QXBwbHkSLwoNY2hhbmdlX3NldF9pZBgBIAEoCUIYukgV2AEBchAyDl5jcy1bMC05YS16XSskEi4KC3JldmlzaW9uX2lkGAIgASgJQhm6SBbYAQFyETIPXnJldi1bMC05YS16XSskEi4KCmFwcGxpZWRfYXQYAyABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEikKBnJ1bl9pZBgEIAEoCUIZukgW2AEBchEyD15ydW4tWzAtOWEtel0rJCKSAQoYQ3JlYXRlRW52aXJvbm1lbnRSZXF1ZXN0Ei0KCnByb2plY3RfaWQYASABKAlCGeBBArpIE3IRMg9ecHJqLVswLTlhLXpdKyQSRwoLZW52aXJvbm1lbnQYAiABKAsyJy5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5FbnZpcm9ubWVudEIJ4EECukgDyAEBIlkKGUNyZWF0ZUVudmlyb25tZW50UmVzcG9uc2USPAoLZW52aXJvbm1lbnQYASABKAsyJy5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5FbnZpcm9ubWVudCJKChVHZXRFbnZpcm9ubWVudFJlcXVlc3QSMQoOZW52aXJvbm1lbnRfaWQYASABKAlCGeBBArpIE3IRMg9eZW52LVswLTlhLXpdKyQiVgoWR2V0RW52aXJvbm1lbnRSZXNwb25zZRI8CgtlbnZpcm9ubWVudBgBIAEoCzInLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkVudmlyb25tZW50IqUBChdMaXN0RW52aXJvbm1lbnRzUmVxdWVzdBIvCgpwcm9qZWN0X2lkGAQgASgJQha6SBNyETIPXnByai1bMC05YS16XSskSACIAQESGAoGZmlsdGVyGAEgASgJQgi6SAVyAxiACBIcCglwYWdlX3NpemUYAiABKAVCCbpIBhoEGGQoABISCgpwYWdlX3Rva2VuGAMgASgJQg0KC19wcm9qZWN0X2lkInIKGExpc3RFbnZpcm9ubWVudHNSZXNwb25zZRI9CgxlbnZpcm9ubWVudHMYASADKAsyJy5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5FbnZpcm9ubWVudBIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkilAEKGFVwZGF0ZUVudmlyb25tZW50UmVxdWVzdBJHCgtlbnZpcm9ubWVudBgBIAEoCzInLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkVudmlyb25tZW50QgngQQK6SAPIAQESLwoLdXBkYXRlX21hc2sYAiABKAsyGi5nb29nbGUucHJvdG9idWYuRmllbGRNYXNrIlkKGVVwZGF0ZUVudmlyb25tZW50UmVzcG9uc2USPAoLZW52aXJvbm1lbnQYASABKAsyJy5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5FbnZpcm9ubWVudCJaChhEZWxldGVFbnZpcm9ubWVudFJlcXVlc3QSMQoOZW52aXJvbm1lbnRfaWQYASABKAlCGeBBArpIE3IRMg9eZW52LVswLTlhLXpdKyRKBAgCEANSBWZvcmNlIhsKGURlbGV0ZUVudmlyb25tZW50UmVzcG9uc2UiZAoaRW52aXJvbm1lbnRDb21wb25lbnRPdXRwdXQSDAoEbmFtZRgBIAEoCRIlCgV2YWx1ZRgCIAEoCzIWLmdvb2dsZS5wcm90b2J1Zi5WYWx1ZRIRCglzZW5zaXRpdmUYAyABKAgixQQKFEVudmlyb25tZW50Q29tcG9uZW50EgwKBG5hbWUYASABKAkSNAoOZW52aXJvbm1lbnRfaWQYDCABKAlCHOBBA7pIFtgBAXIRMg9eZW52LVswLTlhLXpdKyQSNAoEa2luZBgFIAEoDjImLmFkbWlyYWwuYXBpLnJlZ2lzdHJ5LnYxLkNvbXBvbmVudEtpbmQSNQoHdmVyc2lvbhgKIAEoCzIkLmFkbWlyYWwuYXBpLmNoYW5nZXNldC52MS5WZXJzaW9uUmVmEjkKCmxhc3RfYXBwbHkYCyABKAsyJS5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5MYXN0QXBwbHkSRwoHb3V0cHV0cxgNIAMoCzI2LmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkVudmlyb25tZW50Q29tcG9uZW50T3V0cHV0EkMKDmFwcGxpZWRfZW5naW5lGA4gASgLMisuYWRtaXJhbC5hcGkucmVnaXN0cnkudjEuSW5mcmFFbmdpbmVWZXJzaW9uEj0KD25ld2VzdF9tYXRjaGluZxgPIAEoCzIkLmFkbWlyYWwuYXBpLmNoYW5nZXNldC52MS5WZXJzaW9uUmVmEh0KEHVuaGVhbHRoeV9yZWFzb24YECABKAlCA+BBA0oECAYQB0oECAcQCEoECAgQCUoECAkQClIDcmVmUhBsYXN0X3JldmlzaW9uX2lkUhRsYXN0X3JldmlzaW9uX3N0YXR1c1IQbGFzdF9kZXBsb3llZF9hdCK8AQogTGlzdEVudmlyb25tZW50Q29tcG9uZW50c1JlcXVlc3QSMwoOZW52aXJvbm1lbnRfaWQYBSABKAlCFrpIE3IRMg9eZW52LVswLTlhLXpdKyRIAIgBARIYCgZmaWx0ZXIYAiABKAlCCLpIBXIDGIAIEhwKCXBhZ2Vfc2l6ZRgDIAEoBUIJukgGGgQYZCgAEhIKCnBhZ2VfdG9rZW4YBCABKAlCEQoPX2Vudmlyb25tZW50X2lkSgQIARACIqMBCiFMaXN0RW52aXJvbm1lbnRDb21wb25lbnRzUmVzcG9uc2USRAoKY29tcG9uZW50cxgBIAMoCzIwLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkVudmlyb25tZW50Q29tcG9uZW50EhcKD25leHRfcGFnZV90b2tlbhgCIAEoCRIfChd1bnJlYWRhYmxlX2Vudmlyb25tZW50cxgDIAEoBSKwAQokR2V0RW52aXJvbm1lbnRDb21wb25lbnRWYWx1ZXNSZXF1ZXN0EjEKDmVudmlyb25tZW50X2lkGAEgASgJQhngQQK6SBNyETIPXmVudi1bMC05YS16XSskEkIKCWNvbXBvbmVudBgCIAEoCUIv4EECukgpcicQARg1MiFeW2Etel0oW2EtejAtOS1dezAsNTF9W2EtejAtOV0pPyQSEQoJZWZmZWN0aXZlGAMgASgIIq0BCiVHZXRFbnZpcm9ubWVudENvbXBvbmVudFZhbHVlc1Jlc3BvbnNlEhEKCXRyZWVfanNvbhgBIAEoCRI2Cgdzb3VyY2VzGAIgAygLMiUuYWRtaXJhbC5hcGkuY2hhbmdlc2V0LnYxLlZhbHVlU291cmNlEjkKCmxhc3RfYXBwbHkYAyABKAsyJS5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5MYXN0QXBwbHkypg0KDkVudmlyb25tZW50QVBJEtQBChFDcmVhdGVFbnZpcm9ubWVudBI0LmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkNyZWF0ZUVudmlyb25tZW50UmVxdWVzdBo1LmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkNyZWF0ZUVudmlyb25tZW50UmVzcG9uc2UiUrpHJQoMRW52aXJvbm1lbnRzEhVDcmVhdGUgYW4gZW52aXJvbm1lbnSilyQLCgllbnY6d3JpdGWC0+STAhU6ASoiEC92MS9lbnZpcm9ubWVudHMS2gEKDkdldEVudmlyb25tZW50EjEuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuR2V0RW52aXJvbm1lbnRSZXF1ZXN0GjIuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuR2V0RW52aXJvbm1lbnRSZXNwb25zZSJhukcnCgxFbnZpcm9ubWVudHMSF1JldHJpZXZlIGFuIGVudmlyb25tZW50opckCgoIZW52OnJlYWSC0+STAiMSIS92MS9lbnZpcm9ubWVudHMve2Vudmlyb25tZW50X2lkfRLJAQoQTGlzdEVudmlyb25tZW50cxIzLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkxpc3RFbnZpcm9ubWVudHNSZXF1ZXN0GjQuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuTGlzdEVudmlyb25tZW50c1Jlc3BvbnNlIkq6RyEKDEVudmlyb25tZW50cxIRTGlzdCBlbnZpcm9ubWVudHOilyQKCghlbnY6cmVhZILT5JMCEhIQL3YxL2Vudmlyb25tZW50cxLlAQoRVXBkYXRlRW52aXJvbm1lbnQSNC5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5VcGRhdGVFbnZpcm9ubWVudFJlcXVlc3QaNS5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5VcGRhdGVFbnZpcm9ubWVudFJlc3BvbnNlImO6RyUKDEVudmlyb25tZW50cxIVVXBkYXRlIGFuIGVudmlyb25tZW50opckCwoJZW52OndyaXRlgtPkkwImOgEqMiEvdjEvZW52aXJvbm1lbnRzL3tlbnZpcm9ubWVudC5pZH0S4gEKEURlbGV0ZUVudmlyb25tZW50EjQuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuRGVsZXRlRW52aXJvbm1lbnRSZXF1ZXN0GjUuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuRGVsZXRlRW52aXJvbm1lbnRSZXNwb25zZSJgukclCgxFbnZpcm9ubWVudHMSFURlbGV0ZSBhbiBlbnZpcm9ubWVudKKXJAsKCWVudjp3cml0ZYLT5JMCIyohL3YxL2Vudmlyb25tZW50cy97ZW52aXJvbm1lbnRfaWR9EpICChlMaXN0RW52aXJvbm1lbnRDb21wb25lbnRzEjwuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuTGlzdEVudmlyb25tZW50Q29tcG9uZW50c1JlcXVlc3QaPS5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5MaXN0RW52aXJvbm1lbnRDb21wb25lbnRzUmVzcG9uc2UieLpHRQoMRW52aXJvbm1lbnRzEjVMaXN0IGxpdmUgY29tcG9uZW50cyBpbiBvbmUgZW52aXJvbm1lbnQgb3IgYWNyb3NzIGFsbKKXJAoKCGVudjpyZWFkgtPkkwIcEhovdjEvZW52aXJvbm1lbnQtY29tcG9uZW50cxKxAgodR2V0RW52aXJvbm1lbnRDb21wb25lbnRWYWx1ZXMSQC5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5HZXRFbnZpcm9ubWVudENvbXBvbmVudFZhbHVlc1JlcXVlc3QaQS5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5HZXRFbnZpcm9ubWVudENvbXBvbmVudFZhbHVlc1Jlc3BvbnNlIooBukcyCgxFbnZpcm9ubWVudHMSIlJldHJpZXZlIGEgbGl2ZSBjb21wb25lbnQncyB2YWx1ZXOilyQKCghlbnY6cmVhZILT5JMCQRI/L3YxL2Vudmlyb25tZW50cy97ZW52aXJvbm1lbnRfaWR9L2NvbXBvbmVudHMve2NvbXBvbmVudH0vdmFsdWVzQv8BCh5jb20uYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjFCEEVudmlyb25tZW50UHJvdG9QAVpAZ28uYWRtaXJhbC5pby9zZGsvcHJvdG8vYWRtaXJhbC9hcGkvZW52aXJvbm1lbnQvdjE7ZW52aXJvbm1lbnR2MaICA0FBRaoCGkFkbWlyYWwuQXBpLkVudmlyb25tZW50LlYxygIaQWRtaXJhbFxBcGlcRW52aXJvbm1lbnRcVjHiAiZBZG1pcmFsXEFwaVxFbnZpcm9ubWVudFxWMVxHUEJNZXRhZGF0YeoCHUFkbWlyYWw6OkFwaTo6RW52aXJvbm1lbnQ6OlYxYgZwcm90bzM", [file_admiral_api_changeset_v1_changeset, file_admiral_api_registry_v1_registry, file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_protobuf_field_mask, file_google_protobuf_struct, file_google_protobuf_timestamp]);
+  fileDesc("CixhZG1pcmFsL2FwaS9lbnZpcm9ubWVudC92MS9lbnZpcm9ubWVudC5wcm90bxIaYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEipwoKC0Vudmlyb25tZW50EnYKBG5hbWUYAyABKAlCaOBBCLpIYtgBAXJdMltecHJvamVjdHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkvZW52aXJvbm1lbnRzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEikKA3VpZBgBIAEoCUIc4EEDukgW2AEBchEyD15lbnYtWzAtOWEtel0rJBIwCgpwcm9qZWN0X2lkGAIgASgJQhzgQQO6SBbYAQFyETIPXnByai1bMC05YS16XSskEiMKDGRpc3BsYXlfbmFtZRgZIAEoCUIIukgFcgMYgAFIAIgBARIdCgtkZXNjcmlwdGlvbhgEIAEoCUIIukgFcgMYgAgSXAoGbGFiZWxzGAcgAygLMjMuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuRW52aXJvbm1lbnQuTGFiZWxzRW50cnlCF7pIFJoBERBAIgZyBBABGD8qBXIDGIACEjsKBmFnZW50cxgSIAMoCzIrLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkFnZW50QXNzaWdubWVudBI6CghhcHByb3ZhbBgTIAEoCzIoLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkFwcHJvdmFsUnVsZRI9Cg1pbmZyYV9iYWNrZW5kGBYgASgLMiYuYWRtaXJhbC5hcGkuY2hhbmdlc2V0LnYxLkluZnJhQmFja2VuZBJBCgxpbmZyYV9lbmdpbmUYFyABKAsyKy5hZG1pcmFsLmFwaS5yZWdpc3RyeS52MS5JbmZyYUVuZ2luZVZlcnNpb24SNgoIdHJhY2tpbmcYGCABKAsyJC5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5UcmFja2luZxIXCgpnZW5lcmF0aW9uGA8gASgDQgPgQQMSMwoEaG9sZBgUIAEoCzIgLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkhvbGRCA+BBAxI+CgpsYXN0X2FwcGx5GBUgASgLMiUuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuTGFzdEFwcGx5QgPgQQMSEQoEZXRhZxgaIAEoCUID4EEDEjQKCmNyZWF0ZWRfYnkYCiABKAsyGy5hZG1pcmFsLmNvbW1vbi52MS5BY3RvclJlZkID4EEDEjMKCmNyZWF0ZWRfYXQYCyABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSMwoKdXBkYXRlZF9hdBgMIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxotCgtMYWJlbHNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBOmXqQWIKFmFkbWlyYWwuaW8vRW52aXJvbm1lbnQSLXByb2plY3RzL3twcm9qZWN0fS9lbnZpcm9ubWVudHMve2Vudmlyb25tZW50fSoMZW52aXJvbm1lbnRzMgtlbnZpcm9ubWVudEIPCg1fZGlzcGxheV9uYW1lSgQICBAJSgQICRAKSgQIDRAOSgQIDhAPSgQIEBARSgQIERASUhNoYXNfcGVuZGluZ19jaGFuZ2VzUhBsYXN0X2RlcGxveWVkX2F0UgprdWJlcm5ldGVzUhFhcHByb3ZhbF9yZXF1aXJlZFIVaGVsZF9ieV9jaGFuZ2Vfc2V0X2lkUgVwcnVuZSLAAgoIVHJhY2tpbmcSRgoEa2luZBgBIAEoDjIpLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLlRyYWNraW5nLktpbmRCDeBBArpIB4IBBBABIAASHgoHcGF0dGVybhgCIAEoCUIN4EECukgHcgUQARiAARJOCgthZnRlcl9tZXJnZRgDIAEoDjIvLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLlRyYWNraW5nLkFmdGVyTWVyZ2VCCLpIBYIBAhABIjwKBEtpbmQSFAoQS0lORF9VTlNQRUNJRklFRBAAEgoKBkJSQU5DSBABEgcKA1RBRxACEgkKBVJBTkdFEAMiPgoKQWZ0ZXJNZXJnZRIbChdBRlRFUl9NRVJHRV9VTlNQRUNJRklFRBAAEgkKBUFQUExZEAESCAoEV0FJVBACIoYCCg9BZ2VudEFzc2lnbm1lbnQSKwoIYWdlbnRfaWQYASABKAlCGeBBArpIE3IRMg9eYWd0LVswLTlhLXpdKyQSJQoCaWQYAyABKAlCGbpIFtgBAXIRMg9eYXNnLVswLTlhLXpdKyQSRAoKa3ViZXJuZXRlcxgCIAEoCzIuLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkt1YmVybmV0ZXNTZXR0aW5nc0gAQgoKCHNldHRpbmdzSgQIBBAFSgQIBRAGSgQIBhAHSgQIBxAIUgZ0YXJnZXRSEGNsb3VkX2lkZW50aXRpZXNSDHBsYW5fcHJvZmlsZVINYXBwbHlfcHJvZmlsZSK1AQoSS3ViZXJuZXRlc1NldHRpbmdzEksKEWRlZmF1bHRfbmFtZXNwYWNlGAEgASgJQjC6SC1yKxg/MideKFthLXowLTldKFthLXowLTktXXswLDYxfVthLXowLTldKT8pPyQSHgoRY3JlYXRlX25hbWVzcGFjZXMYAiABKAhIAIgBARISCgVwcnVuZRgDIAEoCEgBiAEBQhQKEl9jcmVhdGVfbmFtZXNwYWNlc0IICgZfcHJ1bmUiwAIKDEFwcHJvdmFsUnVsZRIjChJyZXF1aXJlZF9hcHByb3ZhbHMYASABKAVCB7pIBBoCKAASsAEKBmdyb3VwcxgCIAMoCzI2LmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkFwcHJvdmFsUnVsZS5Hcm91cEFwcHJvdmFsQmi6SGW6AV0KG2FwcHJvdmFsX3J1bGUudW5pcXVlX2dyb3VwcxIcYSBncm91cCBhcHBlYXJzIGF0IG1vc3Qgb25jZRogdGhpcy5tYXAoZywgZy5ncm91cF9pZCkudW5pcXVlKCmSAQIQEBpYCg1Hcm91cEFwcHJvdmFsEisKCGdyb3VwX2lkGAEgASgJQhngQQK6SBNyETIPXmdycC1bMC05YS16XSskEhoKCWFwcHJvdmFscxgCIAEoBUIHukgEGgIoASKPAQoESG9sZBIvCg1jaGFuZ2Vfc2V0X2lkGAEgASgJQhi6SBXYAQFyEDIOXmNzLVswLTlhLXpdKyQSKwoHaGVsZF9hdBgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASKQoGcnVuX2lkGAMgASgJQhm6SBbYAQFyETIPXnJ1bi1bMC05YS16XSskIscBCglMYXN0QXBwbHkSLwoNY2hhbmdlX3NldF9pZBgBIAEoCUIYukgV2AEBchAyDl5jcy1bMC05YS16XSskEi4KC3JldmlzaW9uX2lkGAIgASgJQhm6SBbYAQFyETIPXnJldi1bMC05YS16XSskEi4KCmFwcGxpZWRfYXQYAyABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEikKBnJ1bl9pZBgEIAEoCUIZukgW2AEBchEyD15ydW4tWzAtOWEtel0rJCKVBAoYQ3JlYXRlRW52aXJvbm1lbnRSZXF1ZXN0El8KBnBhcmVudBgBIAEoCUJP4EEC+kEYEhZhZG1pcmFsLmlvL0Vudmlyb25tZW50ukguciwyKl5wcm9qZWN0cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBK8AQoOZW52aXJvbm1lbnRfaWQYAyABKAlCowHgQQK6SJwBugFwChZlbnZpcm9ubWVudF9pZC5ub3RfdWlkEjFhbiBlbnZpcm9ubWVudCBpZCBtYXkgbm90IGhhdmUgdGhlIHNoYXBlIG9mIGEgdWlkGiMhdGhpcy5tYXRjaGVzKCdeZW52LVswLTlhLXpdezEyfSQnKXInEAEYPzIhXlthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEkcKC2Vudmlyb25tZW50GAIgASgLMicuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuRW52aXJvbm1lbnRCCeBBArpIA8gBARKPAQoKcmVxdWVzdF9pZBgEIAEoCUJ74EEBukh1ugFqChNyZXF1ZXN0X2lkLm5vdF96ZXJvEiNyZXF1ZXN0X2lkIG1heSBub3QgYmUgdGhlIHplcm8gVVVJRBoudGhpcyAhPSAnMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAwJ9gBAXIDsAEBIlkKGUNyZWF0ZUVudmlyb25tZW50UmVzcG9uc2USPAoLZW52aXJvbm1lbnQYASABKAsyJy5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5FbnZpcm9ubWVudCKpAQoVR2V0RW52aXJvbm1lbnRSZXF1ZXN0Eo8BCgRuYW1lGAEgASgJQoAB4EEC+kEYChZhZG1pcmFsLmlvL0Vudmlyb25tZW50ukhfcl0yW15wcm9qZWN0cy8oW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pP3wtKS9lbnZpcm9ubWVudHMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQiVgoWR2V0RW52aXJvbm1lbnRSZXNwb25zZRI8CgtlbnZpcm9ubWVudBgBIAEoCzInLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkVudmlyb25tZW50IsoBChdMaXN0RW52aXJvbm1lbnRzUmVxdWVzdBJjCgZwYXJlbnQYBCABKAlCU+BBAvpBGBIWYWRtaXJhbC5pby9FbnZpcm9ubWVudLpIMnIwMi5ecHJvamVjdHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkkEhwKCXBhZ2Vfc2l6ZRgCIAEoBUIJukgGGgQYZCgAEhIKCnBhZ2VfdG9rZW4YAyABKAkSGAoGZmlsdGVyGAEgASgJQgi6SAVyAxiAICJyChhMaXN0RW52aXJvbm1lbnRzUmVzcG9uc2USPQoMZW52aXJvbm1lbnRzGAEgAygLMicuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuRW52aXJvbm1lbnQSFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJIpQBChhVcGRhdGVFbnZpcm9ubWVudFJlcXVlc3QSRwoLZW52aXJvbm1lbnQYASABKAsyJy5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5FbnZpcm9ubWVudEIJ4EECukgDyAEBEi8KC3VwZGF0ZV9tYXNrGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFzayJZChlVcGRhdGVFbnZpcm9ubWVudFJlc3BvbnNlEjwKC2Vudmlyb25tZW50GAEgASgLMicuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuRW52aXJvbm1lbnQi+QIKGFJlbmFtZUVudmlyb25tZW50UmVxdWVzdBKPAQoEbmFtZRgBIAEoCUKAAeBBAvpBGAoWYWRtaXJhbC5pby9FbnZpcm9ubWVudLpIX3JdMltecHJvamVjdHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkvZW52aXJvbm1lbnRzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kErwBCg5lbnZpcm9ubWVudF9pZBgCIAEoCUKjAeBBArpInAG6AXAKFmVudmlyb25tZW50X2lkLm5vdF91aWQSMWFuIGVudmlyb25tZW50IGlkIG1heSBub3QgaGF2ZSB0aGUgc2hhcGUgb2YgYSB1aWQaIyF0aGlzLm1hdGNoZXMoJ15lbnYtWzAtOWEtel17MTJ9JCcpcicQARg/MiFeW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSDAoEZXRhZxgDIAEoCSJZChlSZW5hbWVFbnZpcm9ubWVudFJlc3BvbnNlEjwKC2Vudmlyb25tZW50GAEgASgLMicuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuRW52aXJvbm1lbnQixwEKGERlbGV0ZUVudmlyb25tZW50UmVxdWVzdBKPAQoEbmFtZRgBIAEoCUKAAeBBAvpBGAoWYWRtaXJhbC5pby9FbnZpcm9ubWVudLpIX3JdMltecHJvamVjdHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkvZW52aXJvbm1lbnRzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEgwKBGV0YWcYAyABKAlKBAgCEANSBWZvcmNlIhsKGURlbGV0ZUVudmlyb25tZW50UmVzcG9uc2UiZAoaRW52aXJvbm1lbnRDb21wb25lbnRPdXRwdXQSDAoEbmFtZRgBIAEoCRIlCgV2YWx1ZRgCIAEoCzIWLmdvb2dsZS5wcm90b2J1Zi5WYWx1ZRIRCglzZW5zaXRpdmUYAyABKAgiuAcKFEVudmlyb25tZW50Q29tcG9uZW50EqEBCgRuYW1lGAEgASgJQpIB4EEIukiLAdgBAXKFATKCAV5wcm9qZWN0cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/L2Vudmlyb25tZW50cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/L2NvbXBvbmVudHMvW2Etel0oW2EtejAtOS1dezAsNTF9W2EtejAtOV0pPyQSNAoOZW52aXJvbm1lbnRfaWQYDCABKAlCHOBBA7pIFtgBAXIRMg9eZW52LVswLTlhLXpdKyQSNQoEa2luZBgFIAEoDjInLmFkbWlyYWwuYXBpLnJlZ2lzdHJ5LnYxLkNvbXBvbmVudC5LaW5kEjUKB3ZlcnNpb24YCiABKAsyJC5hZG1pcmFsLmFwaS5jaGFuZ2VzZXQudjEuVmVyc2lvblJlZhI5CgpsYXN0X2FwcGx5GAsgASgLMiUuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuTGFzdEFwcGx5EkcKB291dHB1dHMYDSADKAsyNi5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5FbnZpcm9ubWVudENvbXBvbmVudE91dHB1dBJDCg5hcHBsaWVkX2VuZ2luZRgOIAEoCzIrLmFkbWlyYWwuYXBpLnJlZ2lzdHJ5LnYxLkluZnJhRW5naW5lVmVyc2lvbhI9Cg9uZXdlc3RfbWF0Y2hpbmcYDyABKAsyJC5hZG1pcmFsLmFwaS5jaGFuZ2VzZXQudjEuVmVyc2lvblJlZhIdChB1bmhlYWx0aHlfcmVhc29uGBAgASgJQgPgQQMSPwoLdmFsdWVfcGF0aHMYESADKAsyJS5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5WYWx1ZVBhdGhCA+BBAzqYAepBlAEKH2FkbWlyYWwuaW8vRW52aXJvbm1lbnRDb21wb25lbnQSRHByb2plY3RzL3twcm9qZWN0fS9lbnZpcm9ubWVudHMve2Vudmlyb25tZW50fS9jb21wb25lbnRzL3tjb21wb25lbnR9KhVlbnZpcm9ubWVudENvbXBvbmVudHMyFGVudmlyb25tZW50Q29tcG9uZW50SgQIBhAHSgQIBxAISgQICBAJSgQICRAKUgNyZWZSEGxhc3RfcmV2aXNpb25faWRSFGxhc3RfcmV2aXNpb25fc3RhdHVzUhBsYXN0X2RlcGxveWVkX2F0IpUCCiBMaXN0RW52aXJvbm1lbnRDb21wb25lbnRzUmVxdWVzdBKeAQoGcGFyZW50GAUgASgJQo0B4EEC+kEhEh9hZG1pcmFsLmlvL0Vudmlyb25tZW50Q29tcG9uZW50ukhjcmEyX15wcm9qZWN0cy8oW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pP3wtKS9lbnZpcm9ubWVudHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkkEhwKCXBhZ2Vfc2l6ZRgDIAEoBUIJukgGGgQYZCgAEhIKCnBhZ2VfdG9rZW4YBCABKAkSGAoGZmlsdGVyGAIgASgJQgi6SAVyAxiACEoECAEQAiKjAQohTGlzdEVudmlyb25tZW50Q29tcG9uZW50c1Jlc3BvbnNlEkQKCmNvbXBvbmVudHMYASADKAsyMC5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5FbnZpcm9ubWVudENvbXBvbmVudBIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkSHwoXdW5yZWFkYWJsZV9lbnZpcm9ubWVudHMYAyABKAUiSQoJVmFsdWVQYXRoEjwKDXBhdGhfc2VnbWVudHMYASADKAsyJS5hZG1pcmFsLmFwaS5jaGFuZ2VzZXQudjEuUGF0aFNlZ21lbnQi6QEKHkdldEVudmlyb25tZW50Q29tcG9uZW50UmVxdWVzdBLGAQoEbmFtZRgBIAEoCUK3AeBBAvpBIQofYWRtaXJhbC5pby9FbnZpcm9ubWVudENvbXBvbmVudLpIjAFyiQEyhgFecHJvamVjdHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkvZW52aXJvbm1lbnRzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8vY29tcG9uZW50cy9bYS16XShbYS16MC05LV17MCw1MX1bYS16MC05XSk/JCJmCh9HZXRFbnZpcm9ubWVudENvbXBvbmVudFJlc3BvbnNlEkMKCWNvbXBvbmVudBgBIAEoCzIwLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkVudmlyb25tZW50Q29tcG9uZW50IpMCCiRHZXRFbnZpcm9ubWVudENvbXBvbmVudFZhbHVlc1JlcXVlc3QSxgEKBG5hbWUYASABKAlCtwHgQQL6QSEKH2FkbWlyYWwuaW8vRW52aXJvbm1lbnRDb21wb25lbnS6SIwBcokBMoYBXnByb2plY3RzLyhbYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/fC0pL2Vudmlyb25tZW50cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/L2NvbXBvbmVudHMvW2Etel0oW2EtejAtOS1dezAsNTF9W2EtejAtOV0pPyQSEQoJZWZmZWN0aXZlGAMgASgISgQIAhADUgljb21wb25lbnQirQEKJUdldEVudmlyb25tZW50Q29tcG9uZW50VmFsdWVzUmVzcG9uc2USEQoJdHJlZV9qc29uGAEgASgJEjYKB3NvdXJjZXMYAiADKAsyJS5hZG1pcmFsLmFwaS5jaGFuZ2VzZXQudjEuVmFsdWVTb3VyY2USOQoKbGFzdF9hcHBseRgDIAEoCzIlLmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkxhc3RBcHBseTKEEgoORW52aXJvbm1lbnRBUEkS8gEKEUNyZWF0ZUVudmlyb25tZW50EjQuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuQ3JlYXRlRW52aXJvbm1lbnRSZXF1ZXN0GjUuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuQ3JlYXRlRW52aXJvbm1lbnRSZXNwb25zZSJwukclCgxFbnZpcm9ubWVudHMSFUNyZWF0ZSBhbiBlbnZpcm9ubWVudKKXJAsKCWVudjp3cml0ZYLT5JMCMzoLZW52aXJvbm1lbnQiJC92MS97cGFyZW50PXByb2plY3RzLyp9L2Vudmlyb25tZW50cxLdAQoOR2V0RW52aXJvbm1lbnQSMS5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5HZXRFbnZpcm9ubWVudFJlcXVlc3QaMi5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5HZXRFbnZpcm9ubWVudFJlc3BvbnNlImS6RycKDEVudmlyb25tZW50cxIXUmV0cmlldmUgYW4gZW52aXJvbm1lbnSilyQKCghlbnY6cmVhZILT5JMCJhIkL3YxL3tuYW1lPXByb2plY3RzLyovZW52aXJvbm1lbnRzLyp9Et0BChBMaXN0RW52aXJvbm1lbnRzEjMuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuTGlzdEVudmlyb25tZW50c1JlcXVlc3QaNC5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5MaXN0RW52aXJvbm1lbnRzUmVzcG9uc2UiXrpHIQoMRW52aXJvbm1lbnRzEhFMaXN0IGVudmlyb25tZW50c6KXJAoKCGVudjpyZWFkgtPkkwImEiQvdjEve3BhcmVudD1wcm9qZWN0cy8qfS9lbnZpcm9ubWVudHMS/gEKEVVwZGF0ZUVudmlyb25tZW50EjQuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuVXBkYXRlRW52aXJvbm1lbnRSZXF1ZXN0GjUuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuVXBkYXRlRW52aXJvbm1lbnRSZXNwb25zZSJ8ukclCgxFbnZpcm9ubWVudHMSFVVwZGF0ZSBhbiBlbnZpcm9ubWVudKKXJAsKCWVudjp3cml0ZYLT5JMCPzoLZW52aXJvbm1lbnQyMC92MS97ZW52aXJvbm1lbnQubmFtZT1wcm9qZWN0cy8qL2Vudmlyb25tZW50cy8qfRLvAQoRUmVuYW1lRW52aXJvbm1lbnQSNC5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5SZW5hbWVFbnZpcm9ubWVudFJlcXVlc3QaNS5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5SZW5hbWVFbnZpcm9ubWVudFJlc3BvbnNlIm26RyUKDEVudmlyb25tZW50cxIVUmVuYW1lIGFuIGVudmlyb25tZW50opckCwoJZW52OndyaXRlgtPkkwIwOgEqIisvdjEve25hbWU9cHJvamVjdHMvKi9lbnZpcm9ubWVudHMvKn0vcmVuYW1lEuUBChFEZWxldGVFbnZpcm9ubWVudBI0LmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkRlbGV0ZUVudmlyb25tZW50UmVxdWVzdBo1LmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkRlbGV0ZUVudmlyb25tZW50UmVzcG9uc2UiY7pHJQoMRW52aXJvbm1lbnRzEhVEZWxldGUgYW4gZW52aXJvbm1lbnSilyQLCgllbnY6d3JpdGWC0+STAiYqJC92MS97bmFtZT1wcm9qZWN0cy8qL2Vudmlyb25tZW50cy8qfRKqAgoZTGlzdEVudmlyb25tZW50Q29tcG9uZW50cxI8LmFkbWlyYWwuYXBpLmVudmlyb25tZW50LnYxLkxpc3RFbnZpcm9ubWVudENvbXBvbmVudHNSZXF1ZXN0Gj0uYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuTGlzdEVudmlyb25tZW50Q29tcG9uZW50c1Jlc3BvbnNlIo8BukdFCgxFbnZpcm9ubWVudHMSNUxpc3QgbGl2ZSBjb21wb25lbnRzIGluIG9uZSBlbnZpcm9ubWVudCBvciBhY3Jvc3MgYWxsopckCgoIZW52OnJlYWSC0+STAjMSMS92MS97cGFyZW50PXByb2plY3RzLyovZW52aXJvbm1lbnRzLyp9L2NvbXBvbmVudHMShwIKF0dldEVudmlyb25tZW50Q29tcG9uZW50EjouYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuR2V0RW52aXJvbm1lbnRDb21wb25lbnRSZXF1ZXN0GjsuYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuR2V0RW52aXJvbm1lbnRDb21wb25lbnRSZXNwb25zZSJzukcpCgxFbnZpcm9ubWVudHMSGVJldHJpZXZlIGEgbGl2ZSBjb21wb25lbnSilyQKCghlbnY6cmVhZILT5JMCMxIxL3YxL3tuYW1lPXByb2plY3RzLyovZW52aXJvbm1lbnRzLyovY29tcG9uZW50cy8qfRKqAgodR2V0RW52aXJvbm1lbnRDb21wb25lbnRWYWx1ZXMSQC5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5HZXRFbnZpcm9ubWVudENvbXBvbmVudFZhbHVlc1JlcXVlc3QaQS5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MS5HZXRFbnZpcm9ubWVudENvbXBvbmVudFZhbHVlc1Jlc3BvbnNlIoMBukcyCgxFbnZpcm9ubWVudHMSIlJldHJpZXZlIGEgbGl2ZSBjb21wb25lbnQncyB2YWx1ZXOilyQKCghlbnY6cmVhZILT5JMCOhI4L3YxL3tuYW1lPXByb2plY3RzLyovZW52aXJvbm1lbnRzLyovY29tcG9uZW50cy8qfS92YWx1ZXNC/wEKHmNvbS5hZG1pcmFsLmFwaS5lbnZpcm9ubWVudC52MUIQRW52aXJvbm1lbnRQcm90b1ABWkBnby5hZG1pcmFsLmlvL3Nkay9wcm90by9hZG1pcmFsL2FwaS9lbnZpcm9ubWVudC92MTtlbnZpcm9ubWVudHYxogIDQUFFqgIaQWRtaXJhbC5BcGkuRW52aXJvbm1lbnQuVjHKAhpBZG1pcmFsXEFwaVxFbnZpcm9ubWVudFxWMeICJkFkbWlyYWxcQXBpXEVudmlyb25tZW50XFYxXEdQQk1ldGFkYXRh6gIdQWRtaXJhbDo6QXBpOjpFbnZpcm9ubWVudDo6VjFiBnByb3RvMw", [file_admiral_api_changeset_v1_changeset, file_admiral_api_registry_v1_registry, file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_field_mask, file_google_protobuf_struct, file_google_protobuf_timestamp]);
 
 /**
  * Environment is a named place a project deploys to (dev, staging,
@@ -33,27 +34,36 @@ export const file_admiral_api_environment_v1_environment: GenFile = /*@__PURE__*
  */
 export type Environment = Message<"admiral.api.environment.v1.Environment"> & {
   /**
-   * Unique identifier for the environment.
+   * The environment's name, `projects/{project}/environments/{environment}`,
+   * such as `projects/payments-api/environments/dev`. Identifies the
+   * environment on update.
    *
-   * @generated from field: string id = 1;
+   * @generated from field: string name = 3;
    */
-  id: string;
+  name: string;
 
   /**
-   * The project this environment belongs to.
+   * `env-` and twelve base36 characters. Never changes and is never reused,
+   * so it is what a reference to the environment holds.
+   *
+   * @generated from field: string uid = 1;
+   */
+  uid: string;
+
+  /**
+   * The project's uid, which survives a rename of the project.
    *
    * @generated from field: string project_id = 2;
    */
   projectId: string;
 
   /**
-   * URL-safe, human-readable identifier (e.g., "prod", "staging-us-east").
-   * Unique within the project. Lowercase alphanumeric and hyphens only,
-   * must start with a letter and end with an alphanumeric character (1-63 chars).
+   * A label for people, such as "Production". Optional; clients show the id
+   * when it is unset.
    *
-   * @generated from field: string name = 3;
+   * @generated from field: optional string display_name = 25;
    */
-  name: string;
+  displayName?: string | undefined;
 
   /**
    * Optional longer-form description of the environment's purpose
@@ -73,27 +83,6 @@ export type Environment = Message<"admiral.api.environment.v1.Environment"> & {
   labels: { [key: string]: string };
 
   /**
-   * The user or agent who created this environment (server-populated from token).
-   *
-   * @generated from field: admiral.common.v1.ActorRef created_by = 10;
-   */
-  createdBy?: ActorRef | undefined;
-
-  /**
-   * When the environment was created.
-   *
-   * @generated from field: google.protobuf.Timestamp created_at = 11;
-   */
-  createdAt?: Timestamp | undefined;
-
-  /**
-   * When the environment was last updated.
-   *
-   * @generated from field: google.protobuf.Timestamp updated_at = 12;
-   */
-  updatedAt?: Timestamp | undefined;
-
-  /**
    * The agents this environment deploys through, each with how this
    * environment uses it. Several of one kind are allowed: an IAM agent beside
    * an ordinary one, say. A component runs on the assignment its settings
@@ -111,30 +100,6 @@ export type Environment = Message<"admiral.api.environment.v1.Environment"> & {
    * @generated from field: admiral.api.environment.v1.ApprovalRule approval = 19;
    */
   approval?: ApprovalRule | undefined;
-
-  /**
-   * Moves each time an apply changes the environment. A change set records
-   * the generation it was cut from.
-   *
-   * @generated from field: int64 generation = 15;
-   */
-  generation: bigint;
-
-  /**
-   * Set while a partial apply holds the environment. Nothing else applies
-   * until the holding change set is reverted or accepted.
-   *
-   * @generated from field: admiral.api.environment.v1.Hold hold = 20;
-   */
-  hold?: Hold | undefined;
-
-  /**
-   * The apply that produced the current generation. Absent until the first
-   * apply changes the environment.
-   *
-   * @generated from field: admiral.api.environment.v1.LastApply last_apply = 21;
-   */
-  lastApply?: LastApply | undefined;
 
   /**
    * Where its Terraform components' state lives. Admiral writes it into every
@@ -166,6 +131,60 @@ export type Environment = Message<"admiral.api.environment.v1.Environment"> & {
    * @generated from field: admiral.api.environment.v1.Tracking tracking = 24;
    */
   tracking?: Tracking | undefined;
+
+  /**
+   * Moves each time an apply changes the environment. A change set records
+   * the generation it was cut from.
+   *
+   * @generated from field: int64 generation = 15;
+   */
+  generation: bigint;
+
+  /**
+   * Set while a partial apply holds the environment. Nothing else applies
+   * until the holding change set is reverted or accepted.
+   *
+   * @generated from field: admiral.api.environment.v1.Hold hold = 20;
+   */
+  hold?: Hold | undefined;
+
+  /**
+   * The apply that produced the current generation. Absent until the first
+   * apply changes the environment.
+   *
+   * @generated from field: admiral.api.environment.v1.LastApply last_apply = 21;
+   */
+  lastApply?: LastApply | undefined;
+
+  /**
+   * Changes whenever the environment does. Send it back on update, rename or
+   * delete to refuse the change if someone else changed the environment
+   * first.
+   *
+   * @generated from field: string etag = 26;
+   */
+  etag: string;
+
+  /**
+   * The user or agent who created this environment.
+   *
+   * @generated from field: admiral.common.v1.ActorRef created_by = 10;
+   */
+  createdBy?: ActorRef | undefined;
+
+  /**
+   * When the environment was created.
+   *
+   * @generated from field: google.protobuf.Timestamp created_at = 11;
+   */
+  createdAt?: Timestamp | undefined;
+
+  /**
+   * When the environment was last updated.
+   *
+   * @generated from field: google.protobuf.Timestamp updated_at = 12;
+   */
+  updatedAt?: Timestamp | undefined;
 };
 
 /**
@@ -179,8 +198,8 @@ export const EnvironmentSchema: GenMessage<Environment> = /*@__PURE__*/
  * Tracking is an environment's policy for following publishes. When a newly
  * published version of a component the environment runs matches, the
  * environment's draft change set for that component opens or is updated to
- * that version and plans. Tracking never applies; an apply comes from a
- * person, a deploy or a promotion.
+ * that version and plans. Tracking never applies; an apply comes from
+ * ApplyRun, or from a merged pull request when `after_merge` is APPLY.
  *
  * @generated from message admiral.api.environment.v1.Tracking
  */
@@ -215,14 +234,14 @@ export enum Tracking_Kind {
   /**
    * @generated from enum value: KIND_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  KIND_UNSPECIFIED = 0,
 
   /**
    * The pattern is a branch name or glob (`main`, `release/*`). A branch
    * is a floating tag the publisher applies, so the match is the version
    * the tag points at.
    *
-   * @generated from enum value: KIND_BRANCH = 1;
+   * @generated from enum value: BRANCH = 1;
    */
   BRANCH = 1,
 
@@ -230,7 +249,7 @@ export enum Tracking_Kind {
    * The pattern is a glob over the component's tags (`v*`, `stable-*`).
    * The newest matching tag by publish time wins.
    *
-   * @generated from enum value: KIND_TAG = 2;
+   * @generated from enum value: TAG = 2;
    */
   TAG = 2,
 
@@ -240,7 +259,7 @@ export enum Tracking_Kind {
    * matching version wins. A pre-release matches only a range that names
    * one.
    *
-   * @generated from enum value: KIND_RANGE = 3;
+   * @generated from enum value: RANGE = 3;
    */
   RANGE = 3,
 }
@@ -256,7 +275,7 @@ export const Tracking_KindSchema: GenEnum<Tracking_Kind> = /*@__PURE__*/
  * request merges and the merge publishes the same bytes: APPLY, the
  * default, applies it with no second step; WAIT leaves it planned for a
  * person. A merge that publishes different bytes re-plans either way,
- * with no approvals (records: a reviewed plan applies after merge).
+ * with no approvals.
  *
  * @generated from enum admiral.api.environment.v1.Tracking.AfterMerge
  */
@@ -266,15 +285,15 @@ export enum Tracking_AfterMerge {
    *
    * @generated from enum value: AFTER_MERGE_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  AFTER_MERGE_UNSPECIFIED = 0,
 
   /**
-   * @generated from enum value: AFTER_MERGE_APPLY = 1;
+   * @generated from enum value: APPLY = 1;
    */
   APPLY = 1,
 
   /**
-   * @generated from enum value: AFTER_MERGE_WAIT = 2;
+   * @generated from enum value: WAIT = 2;
    */
   WAIT = 2,
 }
@@ -453,8 +472,7 @@ export type Hold = Message<"admiral.api.environment.v1.Hold"> & {
   heldAt?: Timestamp | undefined;
 
   /**
-   * The run whose apply took the hold. Hints are built from this run, never
-   * from the change set's latest run.
+   * The run whose apply left the hold.
    *
    * @generated from field: string run_id = 3;
    */
@@ -518,18 +536,40 @@ export const LastApplySchema: GenMessage<LastApply> = /*@__PURE__*/
  */
 export type CreateEnvironmentRequest = Message<"admiral.api.environment.v1.CreateEnvironmentRequest"> & {
   /**
-   * The project the environment belongs to.
+   * The project to create the environment in, `projects/{project}`, by its
+   * id or its uid.
    *
-   * @generated from field: string project_id = 1;
+   * @generated from field: string parent = 1;
    */
-  projectId: string;
+  parent: string;
 
   /**
-   * The environment to create. Server-populated fields are ignored.
+   * The new environment's id, the last segment of its name. Lowercase
+   * letters, digits and hyphens, starting with a letter and ending with a
+   * letter or digit, 1 to 63 characters. Unique within the project, so two
+   * projects may each have a `prod`. It may not have the shape of a uid
+   * (`env-` and twelve characters).
+   *
+   * @generated from field: string environment_id = 3;
+   */
+  environmentId: string;
+
+  /**
+   * The environment to create. Output-only fields and `name` are ignored.
    *
    * @generated from field: admiral.api.environment.v1.Environment environment = 2;
    */
   environment?: Environment | undefined;
+
+  /**
+   * A UUID the client generates once per create and sends again on every
+   * retry. A repeat within 24 hours returns the first result and creates
+   * nothing. The same id with a different request is refused with
+   * INVALID_ARGUMENT. Without one, every call creates.
+   *
+   * @generated from field: string request_id = 4;
+   */
+  requestId: string;
 };
 
 /**
@@ -567,11 +607,12 @@ export const CreateEnvironmentResponseSchema: GenMessage<CreateEnvironmentRespon
  */
 export type GetEnvironmentRequest = Message<"admiral.api.environment.v1.GetEnvironmentRequest"> & {
   /**
-   * The unique identifier of the environment.
+   * The environment's name, `projects/{project}/environments/{environment}`,
+   * by ids or uids. With the environment's uid the project may be `-`.
    *
-   * @generated from field: string environment_id = 1;
+   * @generated from field: string name = 1;
    */
-  environmentId: string;
+  name: string;
 };
 
 /**
@@ -609,26 +650,13 @@ export const GetEnvironmentResponseSchema: GenMessage<GetEnvironmentResponse> = 
  */
 export type ListEnvironmentsRequest = Message<"admiral.api.environment.v1.ListEnvironmentsRequest"> & {
   /**
-   * The project to list environments of. Omitted lists every
-   * environment the caller can see, across projects.
+   * The project to list environments of, `projects/{project}`.
+   * `projects/-` lists every environment the caller can see, across
+   * projects.
    *
-   * @generated from field: optional string project_id = 4;
+   * @generated from field: string parent = 4;
    */
-  projectId?: string | undefined;
-
-  /**
-   * Filter expression to narrow results. Uses the Admiral filter DSL (see the
-   * API documentation for the full operator and predicate reference).
-   *
-   * Filterable fields:
-   *   - `name`: filter by environment name.
-   *   - `labels.key`: filter by label key.
-   *
-   * Example: `field['name'] = 'prod' AND field['labels.region'] = 'us-east-1'`
-   *
-   * @generated from field: string filter = 1;
-   */
-  filter: string;
+  parent: string;
 
   /**
    * Maximum number of environments to return per page. Defaults to 50 when
@@ -644,6 +672,19 @@ export type ListEnvironmentsRequest = Message<"admiral.api.environment.v1.ListEn
    * @generated from field: string page_token = 3;
    */
   pageToken: string;
+
+  /**
+   * An AIP-160 filter expression. Filterable fields are `name`,
+   * `display_name`, `description` and `labels.<key>`.
+   *
+   * Example: `labels.region = "us-east-1" AND name = "projects/payments-api/environments/prod"`
+   *
+   * `uid` is filterable too: `uid = "a" OR uid = "b"` reads up to 100 of
+   * them by uid in one call.
+   *
+   * @generated from field: string filter = 1;
+   */
+  filter: string;
 };
 
 /**
@@ -688,18 +729,18 @@ export const ListEnvironmentsResponseSchema: GenMessage<ListEnvironmentsResponse
  */
 export type UpdateEnvironmentRequest = Message<"admiral.api.environment.v1.UpdateEnvironmentRequest"> & {
   /**
-   * The environment with updated fields.
-   * Only fields specified in `update_mask` are updated.
+   * The environment with updated fields. Its `name` identifies the
+   * environment, and only the fields named in `update_mask` are applied. Its
+   * `etag`, when set, must match the environment's current one.
    *
    * @generated from field: admiral.api.environment.v1.Environment environment = 1;
    */
   environment?: Environment | undefined;
 
   /**
-   * The set of fields to update. Optional; if omitted, all populated fields
-   * are updated. Pass `*` for full replacement. Supported fields: `name`,
-   * `description`, `labels`, `agents`, `approval`, `infra_backend`,
-   * `infra_engine`, `tracking`.
+   * The fields to update: `display_name`, `description`, `labels`, `agents`,
+   * `approval`, `infra_backend`, `infra_engine` and `tracking`. Empty
+   * updates every field the request populates, and `*` replaces them all.
    *
    * @generated from field: google.protobuf.FieldMask update_mask = 2;
    */
@@ -735,17 +776,83 @@ export const UpdateEnvironmentResponseSchema: GenMessage<UpdateEnvironmentRespon
   messageDesc(file_admiral_api_environment_v1_environment, 14);
 
 /**
+ * RenameEnvironmentRequest gives an environment a new id.
+ *
+ * @generated from message admiral.api.environment.v1.RenameEnvironmentRequest
+ */
+export type RenameEnvironmentRequest = Message<"admiral.api.environment.v1.RenameEnvironmentRequest"> & {
+  /**
+   * The environment's current name, by ids or uids.
+   *
+   * @generated from field: string name = 1;
+   */
+  name: string;
+
+  /**
+   * The new id, under the same rules as CreateEnvironment's
+   * `environment_id`.
+   *
+   * @generated from field: string environment_id = 2;
+   */
+  environmentId: string;
+
+  /**
+   * When set, the rename is refused unless it matches the environment's
+   * current etag.
+   *
+   * @generated from field: string etag = 3;
+   */
+  etag: string;
+};
+
+/**
+ * Describes the message admiral.api.environment.v1.RenameEnvironmentRequest.
+ * Use `create(RenameEnvironmentRequestSchema)` to create a new message.
+ */
+export const RenameEnvironmentRequestSchema: GenMessage<RenameEnvironmentRequest> = /*@__PURE__*/
+  messageDesc(file_admiral_api_environment_v1_environment, 15);
+
+/**
+ * RenameEnvironmentResponse contains the renamed environment.
+ *
+ * @generated from message admiral.api.environment.v1.RenameEnvironmentResponse
+ */
+export type RenameEnvironmentResponse = Message<"admiral.api.environment.v1.RenameEnvironmentResponse"> & {
+  /**
+   * The environment under its new name.
+   *
+   * @generated from field: admiral.api.environment.v1.Environment environment = 1;
+   */
+  environment?: Environment | undefined;
+};
+
+/**
+ * Describes the message admiral.api.environment.v1.RenameEnvironmentResponse.
+ * Use `create(RenameEnvironmentResponseSchema)` to create a new message.
+ */
+export const RenameEnvironmentResponseSchema: GenMessage<RenameEnvironmentResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_environment_v1_environment, 16);
+
+/**
  * DeleteEnvironmentRequest identifies an environment to delete.
  *
  * @generated from message admiral.api.environment.v1.DeleteEnvironmentRequest
  */
 export type DeleteEnvironmentRequest = Message<"admiral.api.environment.v1.DeleteEnvironmentRequest"> & {
   /**
-   * The unique identifier of the environment to delete.
+   * The environment's name, by ids or uids.
    *
-   * @generated from field: string environment_id = 1;
+   * @generated from field: string name = 1;
    */
-  environmentId: string;
+  name: string;
+
+  /**
+   * When set, the delete is refused unless it matches the environment's
+   * current etag.
+   *
+   * @generated from field: string etag = 3;
+   */
+  etag: string;
 };
 
 /**
@@ -753,7 +860,7 @@ export type DeleteEnvironmentRequest = Message<"admiral.api.environment.v1.Delet
  * Use `create(DeleteEnvironmentRequestSchema)` to create a new message.
  */
 export const DeleteEnvironmentRequestSchema: GenMessage<DeleteEnvironmentRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_environment_v1_environment, 15);
+  messageDesc(file_admiral_api_environment_v1_environment, 17);
 
 /**
  * DeleteEnvironmentResponse is empty on success.
@@ -768,7 +875,7 @@ export type DeleteEnvironmentResponse = Message<"admiral.api.environment.v1.Dele
  * Use `create(DeleteEnvironmentResponseSchema)` to create a new message.
  */
 export const DeleteEnvironmentResponseSchema: GenMessage<DeleteEnvironmentResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_environment_v1_environment, 16);
+  messageDesc(file_admiral_api_environment_v1_environment, 18);
 
 /**
  * EnvironmentComponentOutput is one output of a live component.
@@ -799,7 +906,7 @@ export type EnvironmentComponentOutput = Message<"admiral.api.environment.v1.Env
  * Use `create(EnvironmentComponentOutputSchema)` to create a new message.
  */
 export const EnvironmentComponentOutputSchema: GenMessage<EnvironmentComponentOutput> = /*@__PURE__*/
-  messageDesc(file_admiral_api_environment_v1_environment, 17);
+  messageDesc(file_admiral_api_environment_v1_environment, 19);
 
 /**
  * EnvironmentComponent is one component live in an environment: the version
@@ -809,14 +916,18 @@ export const EnvironmentComponentOutputSchema: GenMessage<EnvironmentComponentOu
  */
 export type EnvironmentComponent = Message<"admiral.api.environment.v1.EnvironmentComponent"> & {
   /**
-   * Component name, unique within the environment.
+   * The component's name,
+   * `projects/{project}/environments/{environment}/components/{component}`,
+   * such as `projects/payments-api/environments/dev/components/web`. The last
+   * segment is the component's name in the environment, the one a change set
+   * edit names.
    *
    * @generated from field: string name = 1;
    */
   name: string;
 
   /**
-   * The environment it is live in.
+   * The uid of the environment it is live in.
    *
    * @generated from field: string environment_id = 12;
    */
@@ -825,9 +936,9 @@ export type EnvironmentComponent = Message<"admiral.api.environment.v1.Environme
   /**
    * What its version is: Terraform, Helm or manifests.
    *
-   * @generated from field: admiral.api.registry.v1.ComponentKind kind = 5;
+   * @generated from field: admiral.api.registry.v1.Component.Kind kind = 5;
    */
-  kind: ComponentKind;
+  kind: Component_Kind;
 
   /**
    * The registry version it runs.
@@ -877,6 +988,15 @@ export type EnvironmentComponent = Message<"admiral.api.environment.v1.Environme
    * @generated from field: string unhealthy_reason = 16;
    */
   unhealthyReason: string;
+
+  /**
+   * The paths of the values the environment sets on it, one per leaf. A list
+   * counts as one value. The values themselves come from
+   * GetEnvironmentComponentValues.
+   *
+   * @generated from field: repeated admiral.api.environment.v1.ValuePath value_paths = 17;
+   */
+  valuePaths: ValuePath[];
 };
 
 /**
@@ -884,36 +1004,24 @@ export type EnvironmentComponent = Message<"admiral.api.environment.v1.Environme
  * Use `create(EnvironmentComponentSchema)` to create a new message.
  */
 export const EnvironmentComponentSchema: GenMessage<EnvironmentComponent> = /*@__PURE__*/
-  messageDesc(file_admiral_api_environment_v1_environment, 18);
+  messageDesc(file_admiral_api_environment_v1_environment, 20);
 
 /**
  * ListEnvironmentComponentsRequest lists live components in one environment
- * or across all of them.
+ * or across environments.
  *
  * @generated from message admiral.api.environment.v1.ListEnvironmentComponentsRequest
  */
 export type ListEnvironmentComponentsRequest = Message<"admiral.api.environment.v1.ListEnvironmentComponentsRequest"> & {
   /**
-   * The environment to list. Omitted lists across every environment.
+   * The environment to list, `projects/{project}/environments/{environment}`.
+   * Either segment may be `-`: `projects/-/environments/-` lists across every
+   * environment, and `projects/payments-api/environments/-` across one
+   * project's.
    *
-   * @generated from field: optional string environment_id = 5;
+   * @generated from field: string parent = 5;
    */
-  environmentId?: string | undefined;
-
-  /**
-   * Filter expression to narrow results. Uses the Admiral filter DSL.
-   *
-   * Filterable fields:
-   *   - `name`: filter by component name.
-   *   - `kind`: filter by component kind.
-   *   - `component_id`: the registry component (`cmp-`) it runs.
-   *   - `version_id`: the registry version (`ver-`) it runs.
-   *
-   * Example: `field['component_id'] = 'cmp-7q2k9m4x8p1c' AND field['version_id'] = 'ver-3k9x2m7qpl0a'`
-   *
-   * @generated from field: string filter = 2;
-   */
-  filter: string;
+  parent: string;
 
   /**
    * Maximum number of components to return per page. Defaults to 50 when
@@ -929,6 +1037,17 @@ export type ListEnvironmentComponentsRequest = Message<"admiral.api.environment.
    * @generated from field: string page_token = 4;
    */
   pageToken: string;
+
+  /**
+   * An AIP-160 filter expression. Filterable fields are `name`, `kind`,
+   * `version.component_id` (the registry component, `cmp-`, it runs) and
+   * `version.version_id` (the registry version, `ver-`, it runs).
+   *
+   * Example: `version.component_id = "cmp-7q2k9m4x8p1c" AND version.version_id = "ver-3k9x2m7qpl0a"`
+   *
+   * @generated from field: string filter = 2;
+   */
+  filter: string;
 };
 
 /**
@@ -936,7 +1055,7 @@ export type ListEnvironmentComponentsRequest = Message<"admiral.api.environment.
  * Use `create(ListEnvironmentComponentsRequestSchema)` to create a new message.
  */
 export const ListEnvironmentComponentsRequestSchema: GenMessage<ListEnvironmentComponentsRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_environment_v1_environment, 19);
+  messageDesc(file_admiral_api_environment_v1_environment, 21);
 
 /**
  * ListEnvironmentComponentsResponse is a page of live components.
@@ -972,23 +1091,86 @@ export type ListEnvironmentComponentsResponse = Message<"admiral.api.environment
  * Use `create(ListEnvironmentComponentsResponseSchema)` to create a new message.
  */
 export const ListEnvironmentComponentsResponseSchema: GenMessage<ListEnvironmentComponentsResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_environment_v1_environment, 20);
+  messageDesc(file_admiral_api_environment_v1_environment, 22);
 
 /**
  * GetEnvironmentComponentValuesRequest names one live component.
+ * ValuePath is the path to one value in a component's values, key by key.
  *
+ * @generated from message admiral.api.environment.v1.ValuePath
+ */
+export type ValuePath = Message<"admiral.api.environment.v1.ValuePath"> & {
+  /**
+   * The keys from the root to the value.
+   *
+   * @generated from field: repeated admiral.api.changeset.v1.PathSegment path_segments = 1;
+   */
+  pathSegments: PathSegment[];
+};
+
+/**
+ * Describes the message admiral.api.environment.v1.ValuePath.
+ * Use `create(ValuePathSchema)` to create a new message.
+ */
+export const ValuePathSchema: GenMessage<ValuePath> = /*@__PURE__*/
+  messageDesc(file_admiral_api_environment_v1_environment, 23);
+
+/**
+ * GetEnvironmentComponentRequest names one live component.
+ *
+ * @generated from message admiral.api.environment.v1.GetEnvironmentComponentRequest
+ */
+export type GetEnvironmentComponentRequest = Message<"admiral.api.environment.v1.GetEnvironmentComponentRequest"> & {
+  /**
+   * The component's name,
+   * `projects/{project}/environments/{environment}/components/{component}`.
+   * With the environment's uid the project may be `-`.
+   *
+   * @generated from field: string name = 1;
+   */
+  name: string;
+};
+
+/**
+ * Describes the message admiral.api.environment.v1.GetEnvironmentComponentRequest.
+ * Use `create(GetEnvironmentComponentRequestSchema)` to create a new message.
+ */
+export const GetEnvironmentComponentRequestSchema: GenMessage<GetEnvironmentComponentRequest> = /*@__PURE__*/
+  messageDesc(file_admiral_api_environment_v1_environment, 24);
+
+/**
+ * GetEnvironmentComponentResponse contains the live component.
+ *
+ * @generated from message admiral.api.environment.v1.GetEnvironmentComponentResponse
+ */
+export type GetEnvironmentComponentResponse = Message<"admiral.api.environment.v1.GetEnvironmentComponentResponse"> & {
+  /**
+   * The live component.
+   *
+   * @generated from field: admiral.api.environment.v1.EnvironmentComponent component = 1;
+   */
+  component?: EnvironmentComponent | undefined;
+};
+
+/**
+ * Describes the message admiral.api.environment.v1.GetEnvironmentComponentResponse.
+ * Use `create(GetEnvironmentComponentResponseSchema)` to create a new message.
+ */
+export const GetEnvironmentComponentResponseSchema: GenMessage<GetEnvironmentComponentResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_environment_v1_environment, 25);
+
+/**
  * @generated from message admiral.api.environment.v1.GetEnvironmentComponentValuesRequest
  */
 export type GetEnvironmentComponentValuesRequest = Message<"admiral.api.environment.v1.GetEnvironmentComponentValuesRequest"> & {
   /**
-   * @generated from field: string environment_id = 1;
+   * The component's name,
+   * `projects/{project}/environments/{environment}/components/{component}`.
+   * With the environment's uid the project may be `-`.
+   *
+   * @generated from field: string name = 1;
    */
-  environmentId: string;
-
-  /**
-   * @generated from field: string component = 2;
-   */
-  component: string;
+  name: string;
 
   /**
    * Return the whole tree it receives, not only the values set on it.
@@ -1003,7 +1185,7 @@ export type GetEnvironmentComponentValuesRequest = Message<"admiral.api.environm
  * Use `create(GetEnvironmentComponentValuesRequestSchema)` to create a new message.
  */
 export const GetEnvironmentComponentValuesRequestSchema: GenMessage<GetEnvironmentComponentValuesRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_environment_v1_environment, 21);
+  messageDesc(file_admiral_api_environment_v1_environment, 26);
 
 /**
  * GetEnvironmentComponentValuesResponse is the component's values tree.
@@ -1038,7 +1220,7 @@ export type GetEnvironmentComponentValuesResponse = Message<"admiral.api.environ
  * Use `create(GetEnvironmentComponentValuesResponseSchema)` to create a new message.
  */
 export const GetEnvironmentComponentValuesResponseSchema: GenMessage<GetEnvironmentComponentValuesResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_environment_v1_environment, 22);
+  messageDesc(file_admiral_api_environment_v1_environment, 27);
 
 /**
  * EnvironmentAPI manages environments within a project.
@@ -1046,11 +1228,23 @@ export const GetEnvironmentComponentValuesResponseSchema: GenMessage<GetEnvironm
  * An environment is a named place a project deploys to (dev, staging,
  * prod). What it runs changes only through change sets.
  *
+ * An environment's name is `projects/{project}/environments/{environment}`.
+ * The last segment is the environment's id, such as
+ * `projects/payments-api/environments/dev`, and its `uid` addresses it too,
+ * as `projects/-/environments/env-01je3n6r1k8w`. An id can be renamed with
+ * RenameEnvironment. A client that keeps a reference to an environment keeps
+ * its `uid`, which never changes.
+ *
  * @generated from service admiral.api.environment.v1.EnvironmentAPI
  */
 export const EnvironmentAPI: GenService<{
   /**
-   * CreateEnvironment creates a new environment for the specified project.
+   * CreateEnvironment creates an environment in a project, with the id given
+   * in `environment_id`.
+   *
+   *   - NOT_FOUND when the project does not exist.
+   *   - ALREADY_EXISTS when the project already has an environment with that
+   *     id.
    *
    * Scope: `env:write`
    *
@@ -1062,7 +1256,9 @@ export const EnvironmentAPI: GenService<{
     output: typeof CreateEnvironmentResponseSchema;
   },
   /**
-   * GetEnvironment retrieves an environment by ID.
+   * GetEnvironment returns an environment by name.
+   *
+   *   - NOT_FOUND when no environment has that name.
    *
    * Scope: `env:read`
    *
@@ -1074,9 +1270,8 @@ export const EnvironmentAPI: GenService<{
     output: typeof GetEnvironmentResponseSchema;
   },
   /**
-   * ListEnvironments returns a paginated list of environments, in one
-   * project or across all of them. Use the filter to narrow by name or
-   * labels.
+   * ListEnvironments pages through the environments in one project, or in
+   * every project with `projects/-`, oldest first.
    *
    * Scope: `env:read`
    *
@@ -1088,8 +1283,12 @@ export const EnvironmentAPI: GenService<{
     output: typeof ListEnvironmentsResponseSchema;
   },
   /**
-   * UpdateEnvironment updates an environment's mutable fields.
-   * Use the `update_mask` to specify which fields to update.
+   * UpdateEnvironment changes the fields named in `update_mask`. An
+   * environment's id is changed with RenameEnvironment, not here.
+   *
+   *   - INVALID_ARGUMENT when the mask names a field that can't be updated.
+   *   - ABORTED when `etag` is set and the environment changed since it was
+   *     read.
    *
    * Scope: `env:write`
    *
@@ -1101,11 +1300,38 @@ export const EnvironmentAPI: GenService<{
     output: typeof UpdateEnvironmentResponseSchema;
   },
   /**
+   * RenameEnvironment gives an environment a new id. Its `uid`, what it runs
+   * and its change sets stay the same. Afterwards the old name is not found,
+   * and a new environment in the project may take the old id.
+   *
+   * A Terraform workspace on Admiral's hosted state is named
+   * `<project>_<environment>_<component>`, so a `cloud` block that names the
+   * old id stops resolving too. Name the workspace `<environment uid>_<component>`,
+   * such as `env-01je3n6r1k8w_web`, to keep it working across renames.
+   *
+   *   - ALREADY_EXISTS when another environment in the project has the new
+   *     id.
+   *   - ABORTED when `etag` is set and the environment changed since it was
+   *     read.
+   *
+   * Scope: `env:write`
+   *
+   * @generated from rpc admiral.api.environment.v1.EnvironmentAPI.RenameEnvironment
+   */
+  renameEnvironment: {
+    methodKind: "unary";
+    input: typeof RenameEnvironmentRequestSchema;
+    output: typeof RenameEnvironmentResponseSchema;
+  },
+  /**
    * DeleteEnvironment permanently deletes an environment and discards its
-   * open change sets. Fails with FAILED_PRECONDITION while the environment
-   * manages anything: a live component, a running apply, or a hold. Apply a
-   * change set that destroys or orphans every component first. This action
-   * cannot be undone.
+   * open change sets. This action cannot be undone.
+   *
+   *   - FAILED_PRECONDITION while the environment manages anything: a live
+   *     component, a running apply, or a hold. Apply a change set that
+   *     destroys or orphans every component first.
+   *   - ABORTED when `etag` is set and the environment changed since it was
+   *     read.
    *
    * Scope: `env:write`
    *
@@ -1118,8 +1344,9 @@ export const EnvironmentAPI: GenService<{
   },
   /**
    * ListEnvironmentComponents returns live components: the version each runs
-   * and the apply that last changed it. In one environment, or, without one,
-   * across every environment, which is how "who runs this component, at which
+   * and the apply that last changed it, sorted by environment and then name.
+   * In one environment, or with `-` for the environment, the project or both,
+   * across environments, which is how "who runs this component, at which
    * version" is answered. Only environments the caller can read are listed;
    * the rest are counted.
    *
@@ -1133,10 +1360,26 @@ export const EnvironmentAPI: GenService<{
     output: typeof ListEnvironmentComponentsResponseSchema;
   },
   /**
+   * GetEnvironmentComponent returns one live component by name.
+   *
+   *   - NOT_FOUND when no live component has that name.
+   *
+   * Scope: `env:read`
+   *
+   * @generated from rpc admiral.api.environment.v1.EnvironmentAPI.GetEnvironmentComponent
+   */
+  getEnvironmentComponent: {
+    methodKind: "unary";
+    input: typeof GetEnvironmentComponentRequestSchema;
+    output: typeof GetEnvironmentComponentResponseSchema;
+  },
+  /**
    * GetEnvironmentComponentValues returns the values a live component runs
    * with, without opening a change set: by default only the values set on
    * it, with `effective` the whole tree it receives, each value labelled with
    * where it came from.
+   *
+   *   - NOT_FOUND when no live component has that name.
    *
    * Scope: `env:read`
    *

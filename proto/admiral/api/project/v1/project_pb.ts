@@ -11,6 +11,7 @@ import { file_buf_validate_validate } from "../../../../buf/validate/validate_pb
 import { file_gnostic_openapi_v3_annotations } from "../../../../gnostic/openapi/v3/annotations_pb.js";
 import { file_google_api_annotations } from "../../../../google/api/annotations_pb.js";
 import { file_google_api_field_behavior } from "../../../../google/api/field_behavior_pb.js";
+import { file_google_api_resource } from "../../../../google/api/resource_pb.js";
 import type { FieldMask, Timestamp } from "@bufbuild/protobuf/wkt";
 import { file_google_protobuf_field_mask, file_google_protobuf_timestamp } from "@bufbuild/protobuf/wkt";
 import type { Message } from "@bufbuild/protobuf";
@@ -19,7 +20,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/project/v1/project.proto.
  */
 export const file_admiral_api_project_v1_project: GenFile = /*@__PURE__*/
-  fileDesc("CiRhZG1pcmFsL2FwaS9wcm9qZWN0L3YxL3Byb2plY3QucHJvdG8SFmFkbWlyYWwuYXBpLnByb2plY3QudjEiswMKB1Byb2plY3QSKAoCaWQYASABKAlCHOBBA7pIFtgBAXIRMg9ecHJqLVswLTlhLXpdKyQSOgoEbmFtZRgCIAEoCUIsukgpcicQARg/MiFeW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSHQoLZGVzY3JpcHRpb24YAyABKAlCCLpIBXIDGIAIElQKBmxhYmVscxgEIAMoCzIrLmFkbWlyYWwuYXBpLnByb2plY3QudjEuUHJvamVjdC5MYWJlbHNFbnRyeUIXukgUmgEREEAiBnIEEAEYPyoFcgMYgAISNAoKY3JlYXRlZF9ieRgFIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmQgPgQQMSMwoKY3JlYXRlZF9hdBgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxIzCgp1cGRhdGVkX2F0GAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDGi0KC0xhYmVsc0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgCIAEoCToCOAEigAEKFENyZWF0ZVByb2plY3RSZXF1ZXN0EjsKB3Byb2plY3QYBCABKAsyHy5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxLlByb2plY3RCCeBBArpIA8gBAUoECAEQAkoECAIQA0oECAMQBFIEbmFtZVILZGVzY3JpcHRpb25SBmxhYmVscyJJChVDcmVhdGVQcm9qZWN0UmVzcG9uc2USMAoHcHJvamVjdBgBIAEoCzIfLmFkbWlyYWwuYXBpLnByb2plY3QudjEuUHJvamVjdCJCChFHZXRQcm9qZWN0UmVxdWVzdBItCgpwcm9qZWN0X2lkGAEgASgJQhngQQK6SBNyETIPXnByai1bMC05YS16XSskIkYKEkdldFByb2plY3RSZXNwb25zZRIwCgdwcm9qZWN0GAEgASgLMh8uYWRtaXJhbC5hcGkucHJvamVjdC52MS5Qcm9qZWN0ImEKE0xpc3RQcm9qZWN0c1JlcXVlc3QSGAoGZmlsdGVyGAEgASgJQgi6SAVyAxiACBIcCglwYWdlX3NpemUYAiABKAVCCbpIBhoEGGQoABISCgpwYWdlX3Rva2VuGAMgASgJImIKFExpc3RQcm9qZWN0c1Jlc3BvbnNlEjEKCHByb2plY3RzGAEgAygLMh8uYWRtaXJhbC5hcGkucHJvamVjdC52MS5Qcm9qZWN0EhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSKEAQoUVXBkYXRlUHJvamVjdFJlcXVlc3QSOwoHcHJvamVjdBgBIAEoCzIfLmFkbWlyYWwuYXBpLnByb2plY3QudjEuUHJvamVjdEIJ4EECukgDyAEBEi8KC3VwZGF0ZV9tYXNrGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFzayJJChVVcGRhdGVQcm9qZWN0UmVzcG9uc2USMAoHcHJvamVjdBgBIAEoCzIfLmFkbWlyYWwuYXBpLnByb2plY3QudjEuUHJvamVjdCJSChREZWxldGVQcm9qZWN0UmVxdWVzdBItCgpwcm9qZWN0X2lkGAEgASgJQhngQQK6SBNyETIPXnByai1bMC05YS16XSskSgQIAhADUgVmb3JjZSIXChVEZWxldGVQcm9qZWN0UmVzcG9uc2UyvQcKClByb2plY3RBUEkStwEKDUNyZWF0ZVByb2plY3QSLC5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxLkNyZWF0ZVByb2plY3RSZXF1ZXN0Gi0uYWRtaXJhbC5hcGkucHJvamVjdC52MS5DcmVhdGVQcm9qZWN0UmVzcG9uc2UiSbpHHAoIUHJvamVjdHMSEENyZWF0ZSBhIHByb2plY3SilyQPCg1wcm9qZWN0OndyaXRlgtPkkwIROgEqIgwvdjEvcHJvamVjdHMSuQEKCkdldFByb2plY3QSKS5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxLkdldFByb2plY3RSZXF1ZXN0GiouYWRtaXJhbC5hcGkucHJvamVjdC52MS5HZXRQcm9qZWN0UmVzcG9uc2UiVLpHHgoIUHJvamVjdHMSElJldHJpZXZlIGEgcHJvamVjdKKXJA4KDHByb2plY3Q6cmVhZILT5JMCGxIZL3YxL3Byb2plY3RzL3twcm9qZWN0X2lkfRKtAQoMTGlzdFByb2plY3RzEisuYWRtaXJhbC5hcGkucHJvamVjdC52MS5MaXN0UHJvamVjdHNSZXF1ZXN0GiwuYWRtaXJhbC5hcGkucHJvamVjdC52MS5MaXN0UHJvamVjdHNSZXNwb25zZSJCukcZCghQcm9qZWN0cxINTGlzdCBwcm9qZWN0c6KXJA4KDHByb2plY3Q6cmVhZILT5JMCDhIML3YxL3Byb2plY3RzEsQBCg1VcGRhdGVQcm9qZWN0EiwuYWRtaXJhbC5hcGkucHJvamVjdC52MS5VcGRhdGVQcm9qZWN0UmVxdWVzdBotLmFkbWlyYWwuYXBpLnByb2plY3QudjEuVXBkYXRlUHJvamVjdFJlc3BvbnNlIla6RxwKCFByb2plY3RzEhBVcGRhdGUgYSBwcm9qZWN0opckDwoNcHJvamVjdDp3cml0ZYLT5JMCHjoBKjIZL3YxL3Byb2plY3RzL3twcm9qZWN0LmlkfRLBAQoNRGVsZXRlUHJvamVjdBIsLmFkbWlyYWwuYXBpLnByb2plY3QudjEuRGVsZXRlUHJvamVjdFJlcXVlc3QaLS5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxLkRlbGV0ZVByb2plY3RSZXNwb25zZSJTukccCghQcm9qZWN0cxIQRGVsZXRlIGEgcHJvamVjdKKXJA8KDXByb2plY3Q6d3JpdGWC0+STAhsqGS92MS9wcm9qZWN0cy97cHJvamVjdF9pZH1C3wEKGmNvbS5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxQgxQcm9qZWN0UHJvdG9QAVo4Z28uYWRtaXJhbC5pby9zZGsvcHJvdG8vYWRtaXJhbC9hcGkvcHJvamVjdC92MTtwcm9qZWN0djGiAgNBQVCqAhZBZG1pcmFsLkFwaS5Qcm9qZWN0LlYxygIWQWRtaXJhbFxBcGlcUHJvamVjdFxWMeICIkFkbWlyYWxcQXBpXFByb2plY3RcVjFcR1BCTWV0YWRhdGHqAhlBZG1pcmFsOjpBcGk6OlByb2plY3Q6OlYxYgZwcm90bzM", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_protobuf_field_mask, file_google_protobuf_timestamp]);
+  fileDesc("CiRhZG1pcmFsL2FwaS9wcm9qZWN0L3YxL3Byb2plY3QucHJvdG8SFmFkbWlyYWwuYXBpLnByb2plY3QudjEiyAQKB1Byb2plY3QSRQoEbmFtZRgCIAEoCUI34EEIukgx2AEBciwyKl5wcm9qZWN0cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIpCgN1aWQYASABKAlCHOBBA7pIFtgBAXIRMg9ecHJqLVswLTlhLXpdKyQSIwoMZGlzcGxheV9uYW1lGAggASgJQgi6SAVyAxiAAUgAiAEBEh0KC2Rlc2NyaXB0aW9uGAMgASgJQgi6SAVyAxiACBJUCgZsYWJlbHMYBCADKAsyKy5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxLlByb2plY3QuTGFiZWxzRW50cnlCF7pIFJoBERBAIgZyBBABGD8qBXIDGIACEhEKBGV0YWcYCSABKAlCA+BBAxI0CgpjcmVhdGVkX2J5GAUgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxIzCgpjcmVhdGVkX2F0GAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnVwZGF0ZWRfYXQYByABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMaLQoLTGFiZWxzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ATo+6kE7ChJhZG1pcmFsLmlvL1Byb2plY3QSEnByb2plY3RzL3twcm9qZWN0fSoIcHJvamVjdHMyB3Byb2plY3RCDwoNX2Rpc3BsYXlfbmFtZSLEAwoUQ3JlYXRlUHJvamVjdFJlcXVlc3QSrwEKCnByb2plY3RfaWQYBSABKAlCmgHgQQK6SJMBugFnChJwcm9qZWN0X2lkLm5vdF91aWQSLGEgcHJvamVjdCBpZCBtYXkgbm90IGhhdmUgdGhlIHNoYXBlIG9mIGEgdWlkGiMhdGhpcy5tYXRjaGVzKCdecHJqLVswLTlhLXpdezEyfSQnKXInEAEYPzIhXlthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEjsKB3Byb2plY3QYBCABKAsyHy5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxLlByb2plY3RCCeBBArpIA8gBARKPAQoKcmVxdWVzdF9pZBgGIAEoCUJ74EEBukh1ugFqChNyZXF1ZXN0X2lkLm5vdF96ZXJvEiNyZXF1ZXN0X2lkIG1heSBub3QgYmUgdGhlIHplcm8gVVVJRBoudGhpcyAhPSAnMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAwJ9gBAXIDsAEBSgQIARACSgQIAhADSgQIAxAEUgRuYW1lUgtkZXNjcmlwdGlvblIGbGFiZWxzIkkKFUNyZWF0ZVByb2plY3RSZXNwb25zZRIwCgdwcm9qZWN0GAEgASgLMh8uYWRtaXJhbC5hcGkucHJvamVjdC52MS5Qcm9qZWN0Im4KEUdldFByb2plY3RSZXF1ZXN0ElkKBG5hbWUYASABKAlCS+BBAvpBFAoSYWRtaXJhbC5pby9Qcm9qZWN0ukguciwyKl5wcm9qZWN0cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JCJGChJHZXRQcm9qZWN0UmVzcG9uc2USMAoHcHJvamVjdBgBIAEoCzIfLmFkbWlyYWwuYXBpLnByb2plY3QudjEuUHJvamVjdCJhChNMaXN0UHJvamVjdHNSZXF1ZXN0EhwKCXBhZ2Vfc2l6ZRgCIAEoBUIJukgGGgQYZCgAEhIKCnBhZ2VfdG9rZW4YAyABKAkSGAoGZmlsdGVyGAEgASgJQgi6SAVyAxiAICJiChRMaXN0UHJvamVjdHNSZXNwb25zZRIxCghwcm9qZWN0cxgBIAMoCzIfLmFkbWlyYWwuYXBpLnByb2plY3QudjEuUHJvamVjdBIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkihAEKFFVwZGF0ZVByb2plY3RSZXF1ZXN0EjsKB3Byb2plY3QYASABKAsyHy5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxLlByb2plY3RCCeBBArpIA8gBARIvCgt1cGRhdGVfbWFzaxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2siSQoVVXBkYXRlUHJvamVjdFJlc3BvbnNlEjAKB3Byb2plY3QYASABKAsyHy5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxLlByb2plY3QisQIKFFJlbmFtZVByb2plY3RSZXF1ZXN0ElkKBG5hbWUYASABKAlCS+BBAvpBFAoSYWRtaXJhbC5pby9Qcm9qZWN0ukguciwyKl5wcm9qZWN0cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBKvAQoKcHJvamVjdF9pZBgCIAEoCUKaAeBBArpIkwG6AWcKEnByb2plY3RfaWQubm90X3VpZBIsYSBwcm9qZWN0IGlkIG1heSBub3QgaGF2ZSB0aGUgc2hhcGUgb2YgYSB1aWQaIyF0aGlzLm1hdGNoZXMoJ15wcmotWzAtOWEtel17MTJ9JCcpcicQARg/MiFeW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSDAoEZXRhZxgDIAEoCSJJChVSZW5hbWVQcm9qZWN0UmVzcG9uc2USMAoHcHJvamVjdBgBIAEoCzIfLmFkbWlyYWwuYXBpLnByb2plY3QudjEuUHJvamVjdCKMAQoURGVsZXRlUHJvamVjdFJlcXVlc3QSWQoEbmFtZRgBIAEoCUJL4EEC+kEUChJhZG1pcmFsLmlvL1Byb2plY3S6SC5yLDIqXnByb2plY3RzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEgwKBGV0YWcYAyABKAlKBAgCEANSBWZvcmNlIhcKFURlbGV0ZVByb2plY3RSZXNwb25zZTKPCQoKUHJvamVjdEFQSRK9AQoNQ3JlYXRlUHJvamVjdBIsLmFkbWlyYWwuYXBpLnByb2plY3QudjEuQ3JlYXRlUHJvamVjdFJlcXVlc3QaLS5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxLkNyZWF0ZVByb2plY3RSZXNwb25zZSJPukccCghQcm9qZWN0cxIQQ3JlYXRlIGEgcHJvamVjdKKXJA8KDXByb2plY3Q6d3JpdGWC0+STAhc6B3Byb2plY3QiDC92MS9wcm9qZWN0cxK1AQoKR2V0UHJvamVjdBIpLmFkbWlyYWwuYXBpLnByb2plY3QudjEuR2V0UHJvamVjdFJlcXVlc3QaKi5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxLkdldFByb2plY3RSZXNwb25zZSJQukceCghQcm9qZWN0cxISUmV0cmlldmUgYSBwcm9qZWN0opckDgoMcHJvamVjdDpyZWFkgtPkkwIXEhUvdjEve25hbWU9cHJvamVjdHMvKn0SrQEKDExpc3RQcm9qZWN0cxIrLmFkbWlyYWwuYXBpLnByb2plY3QudjEuTGlzdFByb2plY3RzUmVxdWVzdBosLmFkbWlyYWwuYXBpLnByb2plY3QudjEuTGlzdFByb2plY3RzUmVzcG9uc2UiQrpHGQoIUHJvamVjdHMSDUxpc3QgcHJvamVjdHOilyQOCgxwcm9qZWN0OnJlYWSC0+STAg4SDC92MS9wcm9qZWN0cxLOAQoNVXBkYXRlUHJvamVjdBIsLmFkbWlyYWwuYXBpLnByb2plY3QudjEuVXBkYXRlUHJvamVjdFJlcXVlc3QaLS5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxLlVwZGF0ZVByb2plY3RSZXNwb25zZSJgukccCghQcm9qZWN0cxIQVXBkYXRlIGEgcHJvamVjdKKXJA8KDXByb2plY3Q6d3JpdGWC0+STAig6B3Byb2plY3QyHS92MS97cHJvamVjdC5uYW1lPXByb2plY3RzLyp9EscBCg1SZW5hbWVQcm9qZWN0EiwuYWRtaXJhbC5hcGkucHJvamVjdC52MS5SZW5hbWVQcm9qZWN0UmVxdWVzdBotLmFkbWlyYWwuYXBpLnByb2plY3QudjEuUmVuYW1lUHJvamVjdFJlc3BvbnNlIlm6RxwKCFByb2plY3RzEhBSZW5hbWUgYSBwcm9qZWN0opckDwoNcHJvamVjdDp3cml0ZYLT5JMCIToBKiIcL3YxL3tuYW1lPXByb2plY3RzLyp9L3JlbmFtZRK9AQoNRGVsZXRlUHJvamVjdBIsLmFkbWlyYWwuYXBpLnByb2plY3QudjEuRGVsZXRlUHJvamVjdFJlcXVlc3QaLS5hZG1pcmFsLmFwaS5wcm9qZWN0LnYxLkRlbGV0ZVByb2plY3RSZXNwb25zZSJPukccCghQcm9qZWN0cxIQRGVsZXRlIGEgcHJvamVjdKKXJA8KDXByb2plY3Q6d3JpdGWC0+STAhcqFS92MS97bmFtZT1wcm9qZWN0cy8qfULfAQoaY29tLmFkbWlyYWwuYXBpLnByb2plY3QudjFCDFByb2plY3RQcm90b1ABWjhnby5hZG1pcmFsLmlvL3Nkay9wcm90by9hZG1pcmFsL2FwaS9wcm9qZWN0L3YxO3Byb2plY3R2MaICA0FBUKoCFkFkbWlyYWwuQXBpLlByb2plY3QuVjHKAhZBZG1pcmFsXEFwaVxQcm9qZWN0XFYx4gIiQWRtaXJhbFxBcGlcUHJvamVjdFxWMVxHUEJNZXRhZGF0YeoCGUFkbWlyYWw6OkFwaTo6UHJvamVjdDo6VjFiBnByb3RvMw", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_field_mask, file_google_protobuf_timestamp]);
 
 /**
  * Project represents a deployable unit within an organization. A project
@@ -29,20 +30,28 @@ export const file_admiral_api_project_v1_project: GenFile = /*@__PURE__*/
  */
 export type Project = Message<"admiral.api.project.v1.Project"> & {
   /**
-   * Unique identifier for the project.
-   *
-   * @generated from field: string id = 1;
-   */
-  id: string;
-
-  /**
-   * URL-safe, human-readable identifier (e.g., "inventory-api"). Unique within
-   * the organization. Lowercase alphanumeric and hyphens only, must start with a
-   * letter and end with an alphanumeric character (1-63 chars).
+   * The project's name, `projects/{project}`, such as
+   * `projects/payments-api`. Identifies the project on update.
    *
    * @generated from field: string name = 2;
    */
   name: string;
+
+  /**
+   * `prj-` and twelve base36 characters. Never changes and is never reused,
+   * so it is what a reference to the project holds.
+   *
+   * @generated from field: string uid = 1;
+   */
+  uid: string;
+
+  /**
+   * A label for people, such as "Payments API". Optional; clients show the
+   * id when it is unset.
+   *
+   * @generated from field: optional string display_name = 8;
+   */
+  displayName?: string | undefined;
 
   /**
    * Optional longer-form description of the project's purpose
@@ -61,7 +70,15 @@ export type Project = Message<"admiral.api.project.v1.Project"> & {
   labels: { [key: string]: string };
 
   /**
-   * The user or agent who created this project (server-populated from token).
+   * Changes whenever the project does. Send it back on update, rename or
+   * delete to refuse the change if someone else changed the project first.
+   *
+   * @generated from field: string etag = 9;
+   */
+  etag: string;
+
+  /**
+   * The user or agent who created this project.
    *
    * @generated from field: admiral.common.v1.ActorRef created_by = 5;
    */
@@ -96,11 +113,31 @@ export const ProjectSchema: GenMessage<Project> = /*@__PURE__*/
  */
 export type CreateProjectRequest = Message<"admiral.api.project.v1.CreateProjectRequest"> & {
   /**
-   * The project to create. Server-populated fields are ignored.
+   * The new project's id, the last segment of its name. Lowercase letters,
+   * digits and hyphens, starting with a letter and ending with a letter or
+   * digit, 1 to 63 characters. It may not have the shape of a uid
+   * (`prj-` and twelve characters).
+   *
+   * @generated from field: string project_id = 5;
+   */
+  projectId: string;
+
+  /**
+   * The project to create. Output-only fields and `name` are ignored.
    *
    * @generated from field: admiral.api.project.v1.Project project = 4;
    */
   project?: Project | undefined;
+
+  /**
+   * A UUID the client generates once per create and sends again on every
+   * retry. A repeat within 24 hours returns the first result and creates
+   * nothing. The same id with a different request is refused with
+   * INVALID_ARGUMENT. Without one, every call creates.
+   *
+   * @generated from field: string request_id = 6;
+   */
+  requestId: string;
 };
 
 /**
@@ -138,11 +175,11 @@ export const CreateProjectResponseSchema: GenMessage<CreateProjectResponse> = /*
  */
 export type GetProjectRequest = Message<"admiral.api.project.v1.GetProjectRequest"> & {
   /**
-   * The unique identifier of the project.
+   * The project's name, `projects/{project}`, by its id or its uid.
    *
-   * @generated from field: string project_id = 1;
+   * @generated from field: string name = 1;
    */
-  projectId: string;
+  name: string;
 };
 
 /**
@@ -180,20 +217,6 @@ export const GetProjectResponseSchema: GenMessage<GetProjectResponse> = /*@__PUR
  */
 export type ListProjectsRequest = Message<"admiral.api.project.v1.ListProjectsRequest"> & {
   /**
-   * Filter expression to narrow results. Uses the Admiral filter DSL (see the
-   * API documentation for the full operator and predicate reference).
-   *
-   * Filterable fields:
-   *   - `name`: filter by project name.
-   *   - `labels.key`: filter by label key.
-   *
-   * Example: `field['name'] = 'inventory-api' AND field['labels.team'] = 'logistics'`
-   *
-   * @generated from field: string filter = 1;
-   */
-  filter: string;
-
-  /**
    * Maximum number of projects to return per page. Defaults to 50 when
    * omitted or 0; must not exceed 100.
    *
@@ -207,6 +230,19 @@ export type ListProjectsRequest = Message<"admiral.api.project.v1.ListProjectsRe
    * @generated from field: string page_token = 3;
    */
   pageToken: string;
+
+  /**
+   * An AIP-160 filter expression. Filterable fields are `name`,
+   * `display_name` and `labels.<key>`.
+   *
+   * Example: `labels.team = "logistics" AND name = "projects/inventory-api"`
+   *
+   * `uid` is filterable too: `uid = "a" OR uid = "b"` reads up to 100 of
+   * them by uid in one call.
+   *
+   * @generated from field: string filter = 1;
+   */
+  filter: string;
 };
 
 /**
@@ -251,17 +287,18 @@ export const ListProjectsResponseSchema: GenMessage<ListProjectsResponse> = /*@_
  */
 export type UpdateProjectRequest = Message<"admiral.api.project.v1.UpdateProjectRequest"> & {
   /**
-   * The project with updated fields. Its `id` identifies the project;
-   * only fields named in `update_mask` are applied.
+   * The project with updated fields. Its `name` identifies the project, and
+   * only the fields named in `update_mask` are applied. Its `etag`, when
+   * set, must match the project's current one.
    *
    * @generated from field: admiral.api.project.v1.Project project = 1;
    */
   project?: Project | undefined;
 
   /**
-   * The set of fields to update. Optional; if omitted, all populated fields
-   * are updated. Pass `*` for full replacement. Supported fields: `name`,
-   * `description`, `labels`.
+   * The fields to update: `display_name`, `description` and `labels`.
+   * Empty updates every field the request populates, and `*` replaces them
+   * all.
    *
    * @generated from field: google.protobuf.FieldMask update_mask = 2;
    */
@@ -297,17 +334,82 @@ export const UpdateProjectResponseSchema: GenMessage<UpdateProjectResponse> = /*
   messageDesc(file_admiral_api_project_v1_project, 8);
 
 /**
+ * RenameProjectRequest gives a project a new id.
+ *
+ * @generated from message admiral.api.project.v1.RenameProjectRequest
+ */
+export type RenameProjectRequest = Message<"admiral.api.project.v1.RenameProjectRequest"> & {
+  /**
+   * The project's current name, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
+   */
+  name: string;
+
+  /**
+   * The new id, under the same rules as CreateProject's `project_id`.
+   *
+   * @generated from field: string project_id = 2;
+   */
+  projectId: string;
+
+  /**
+   * When set, the rename is refused unless it matches the project's current
+   * etag.
+   *
+   * @generated from field: string etag = 3;
+   */
+  etag: string;
+};
+
+/**
+ * Describes the message admiral.api.project.v1.RenameProjectRequest.
+ * Use `create(RenameProjectRequestSchema)` to create a new message.
+ */
+export const RenameProjectRequestSchema: GenMessage<RenameProjectRequest> = /*@__PURE__*/
+  messageDesc(file_admiral_api_project_v1_project, 9);
+
+/**
+ * RenameProjectResponse contains the renamed project.
+ *
+ * @generated from message admiral.api.project.v1.RenameProjectResponse
+ */
+export type RenameProjectResponse = Message<"admiral.api.project.v1.RenameProjectResponse"> & {
+  /**
+   * The project under its new name.
+   *
+   * @generated from field: admiral.api.project.v1.Project project = 1;
+   */
+  project?: Project | undefined;
+};
+
+/**
+ * Describes the message admiral.api.project.v1.RenameProjectResponse.
+ * Use `create(RenameProjectResponseSchema)` to create a new message.
+ */
+export const RenameProjectResponseSchema: GenMessage<RenameProjectResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_project_v1_project, 10);
+
+/**
  * DeleteProjectRequest identifies a project to delete.
  *
  * @generated from message admiral.api.project.v1.DeleteProjectRequest
  */
 export type DeleteProjectRequest = Message<"admiral.api.project.v1.DeleteProjectRequest"> & {
   /**
-   * The unique identifier of the project to delete.
+   * The project's name, by its id or its uid.
    *
-   * @generated from field: string project_id = 1;
+   * @generated from field: string name = 1;
    */
-  projectId: string;
+  name: string;
+
+  /**
+   * When set, the delete is refused unless it matches the project's current
+   * etag.
+   *
+   * @generated from field: string etag = 3;
+   */
+  etag: string;
 };
 
 /**
@@ -315,7 +417,7 @@ export type DeleteProjectRequest = Message<"admiral.api.project.v1.DeleteProject
  * Use `create(DeleteProjectRequestSchema)` to create a new message.
  */
 export const DeleteProjectRequestSchema: GenMessage<DeleteProjectRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_project_v1_project, 9);
+  messageDesc(file_admiral_api_project_v1_project, 11);
 
 /**
  * DeleteProjectResponse is empty on success.
@@ -330,7 +432,7 @@ export type DeleteProjectResponse = Message<"admiral.api.project.v1.DeleteProjec
  * Use `create(DeleteProjectResponseSchema)` to create a new message.
  */
 export const DeleteProjectResponseSchema: GenMessage<DeleteProjectResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_project_v1_project, 10);
+  messageDesc(file_admiral_api_project_v1_project, 12);
 
 /**
  * ProjectAPI manages projects within an organization.
@@ -338,11 +440,21 @@ export const DeleteProjectResponseSchema: GenMessage<DeleteProjectResponse> = /*
  * A project is the fundamental unit in Admiral. It groups the
  * environments one system is deployed to, such as dev, staging and prod.
  *
+ * A project's name is `projects/{project}`. The segment is the project's id,
+ * such as `projects/payments-api`, and its `uid` addresses it too, as
+ * `projects/prj-01jd8x4q2m7a`. An id can be renamed with RenameProject.
+ * A client that keeps a reference to a project keeps its `uid`, which never
+ * changes.
+ *
  * @generated from service admiral.api.project.v1.ProjectAPI
  */
 export const ProjectAPI: GenService<{
   /**
-   * CreateProject creates a new project within the caller's organization.
+   * CreateProject creates a project in the caller's organization, with the
+   * id given in `project_id`.
+   *
+   *   - ALREADY_EXISTS when the organization already has a project with
+   *     that id.
    *
    * Scope: `project:write`
    *
@@ -354,7 +466,9 @@ export const ProjectAPI: GenService<{
     output: typeof CreateProjectResponseSchema;
   },
   /**
-   * GetProject retrieves a project by ID.
+   * GetProject returns a project by name.
+   *
+   *   - NOT_FOUND when no project has that name.
    *
    * Scope: `project:read`
    *
@@ -366,8 +480,8 @@ export const ProjectAPI: GenService<{
     output: typeof GetProjectResponseSchema;
   },
   /**
-   * ListProjects returns a paginated list of projects within the
-   * caller's organization.
+   * ListProjects pages through the projects in the caller's organization,
+   * ordered by id.
    *
    * Scope: `project:read`
    *
@@ -379,8 +493,11 @@ export const ProjectAPI: GenService<{
     output: typeof ListProjectsResponseSchema;
   },
   /**
-   * UpdateProject updates a project's mutable fields.
-   * Use the `update_mask` to specify which fields to update.
+   * UpdateProject changes the fields named in `update_mask`. A project's id
+   * is changed with RenameProject, not here.
+   *
+   *   - INVALID_ARGUMENT when the mask names a field that can't be updated.
+   *   - ABORTED when `etag` is set and the project changed since it was read.
    *
    * Scope: `project:write`
    *
@@ -392,10 +509,34 @@ export const ProjectAPI: GenService<{
     output: typeof UpdateProjectResponseSchema;
   },
   /**
-   * DeleteProject permanently deletes a project. Fails with
-   * FAILED_PRECONDITION while the project has environments: delete them
-   * first, each of which refuses while it manages anything. This action
-   * cannot be undone.
+   * RenameProject gives a project a new id. Its `uid` and everything in it
+   * stay the same. Afterwards the old name is not found, and a new project
+   * may take the old id.
+   *
+   * A Terraform workspace on Admiral's hosted state is named
+   * `<project>_<environment>_<component>`, so a `cloud` block that names the
+   * old id stops resolving too. Name the workspace `<environment uid>_<component>`,
+   * such as `env-01je3n6r1k8w_web`, to keep it working across renames.
+   *
+   *   - ALREADY_EXISTS when another project has the new id.
+   *   - ABORTED when `etag` is set and the project changed since it was read.
+   *
+   * Scope: `project:write`
+   *
+   * @generated from rpc admiral.api.project.v1.ProjectAPI.RenameProject
+   */
+  renameProject: {
+    methodKind: "unary";
+    input: typeof RenameProjectRequestSchema;
+    output: typeof RenameProjectResponseSchema;
+  },
+  /**
+   * DeleteProject permanently deletes a project. This action cannot be
+   * undone.
+   *
+   *   - FAILED_PRECONDITION while the project has environments. Delete them
+   *     first, each of which refuses while it manages anything.
+   *   - ABORTED when `etag` is set and the project changed since it was read.
    *
    * Scope: `project:write`
    *

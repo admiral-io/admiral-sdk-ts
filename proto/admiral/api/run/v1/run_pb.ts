@@ -15,6 +15,7 @@ import { file_buf_validate_validate } from "../../../../buf/validate/validate_pb
 import { file_gnostic_openapi_v3_annotations } from "../../../../gnostic/openapi/v3/annotations_pb.js";
 import { file_google_api_annotations } from "../../../../google/api/annotations_pb.js";
 import { file_google_api_field_behavior } from "../../../../google/api/field_behavior_pb.js";
+import { file_google_api_resource } from "../../../../google/api/resource_pb.js";
 import type { Timestamp } from "@bufbuild/protobuf/wkt";
 import { file_google_protobuf_timestamp } from "@bufbuild/protobuf/wkt";
 import type { Message } from "@bufbuild/protobuf";
@@ -23,7 +24,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/run/v1/run.proto.
  */
 export const file_admiral_api_run_v1_run: GenFile = /*@__PURE__*/
-  fileDesc("ChxhZG1pcmFsL2FwaS9ydW4vdjEvcnVuLnByb3RvEhJhZG1pcmFsLmFwaS5ydW4udjEi5gkKA1J1bhIoCgJpZBgBIAEoCUIc4EEDukgW2AEBchEyD15ydW4tWzAtOWEtel0rJBI0Cg5lbnZpcm9ubWVudF9pZBgCIAEoCUIc4EEDukgW2AEBchEyD15lbnYtWzAtOWEtel0rJBItCgtyZXZpc2lvbl9pZBgDIAEoCUIWukgTchEyD15yZXYtWzAtOWEtel0rJEgAEi4KB2Rlc2lyZWQYBCABKAsyGy5hZG1pcmFsLmFwaS5ydW4udjEuRGVzaXJlZEgAEhoKDWNoYW5nZV9zZXRfaWQYBSABKAlCA+BBAxIzCgZzdGF0dXMYBiABKA4yHi5hZG1pcmFsLmFwaS5ydW4udjEuUnVuLlN0YXR1c0ID4EEDEjUKB3RyaWdnZXIYByABKA4yHy5hZG1pcmFsLmFwaS5ydW4udjEuUnVuLlRyaWdnZXJCA+BBAxI6Cgt3YWl0X3JlYXNvbhgIIAEoDjIgLmFkbWlyYWwuYXBpLmFnZW50LnYxLldhaXRSZWFzb25CA+BBAxIwCgRwbGFuGAkgASgLMh0uYWRtaXJhbC5hcGkucnVuLnYxLlBsYW5QaGFzZUID4EEDEjIKBWFwcGx5GAogASgLMh4uYWRtaXJhbC5hcGkucnVuLnYxLkFwcGx5UGhhc2VCA+BBAxI0CglhcHByb3ZhbHMYCyADKAsyHC5hZG1pcmFsLmFwaS5ydW4udjEuQXBwcm92YWxCA+BBAxI0CgpjcmVhdGVkX2J5GAwgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxIzCgpjcmVhdGVkX2F0GA0gASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjQKC2ZpbmlzaGVkX2F0GA4gASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEkgKEXJlcXVpcmVkX2FwcHJvdmFsGA8gASgLMiguYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuQXBwcm92YWxSdWxlQgPgQQMi1gIKBlN0YXR1cxIWChJTVEFUVVNfVU5TUEVDSUZJRUQQABIUChBTVEFUVVNfUFJFUEFSSU5HEAESEQoNU1RBVFVTX1FVRVVFRBACEhMKD1NUQVRVU19QTEFOTklORxADEhIKDlNUQVRVU19QTEFOTkVEEAQSFQoRU1RBVFVTX05PX0NIQU5HRVMQBRITCg9TVEFUVVNfQVBQTFlJTkcQBhISCg5TVEFUVVNfQVBQTElFRBAHEhIKDlNUQVRVU19QQVJUSUFMEAgSFQoRU1RBVFVTX1NVUEVSU0VERUQQCRIRCg1TVEFUVVNfRkFJTEVEEAoSFAoQU1RBVFVTX0NBTkNFTExFRBALEhAKDFNUQVRVU19DTEVBThAMEhIKDlNUQVRVU19EUklGVEVEEA0SEgoOU1RBVFVTX1VOS05PV04QDhIUChBTVEFUVVNfVU5IRUFMVEhZEA8icgoHVHJpZ2dlchIXChNUUklHR0VSX1VOU1BFQ0lGSUVEEAASEAoMVFJJR0dFUl9VU0VSEAESFAoQVFJJR0dFUl9TQ0hFRFVMRRADEhAKDFRSSUdHRVJfR0FURRAEIgQIAhACKg5UUklHR0VSX1JFQkFTRUIICgZzb3VyY2UisQIKB0Rlc2lyZWQSOgoEbW9kZRgBIAEoDjIgLmFkbWlyYWwuYXBpLnJ1bi52MS5EZXNpcmVkLk1vZGVCCrpIB4IBBBABIAASRAoKY29tcG9uZW50cxgCIAMoCUIwukgtkgEqEIACIiVyIzIhXlthLXpdKFthLXowLTktXXswLDUxfVthLXowLTldKT8kEhcKCmdlbmVyYXRpb24YAyABKANCA+BBAxJFChJkZXNpcmVkX2NvbXBvbmVudHMYBCADKAsyJC5hZG1pcmFsLmFwaS5ydW4udjEuRGVzaXJlZENvbXBvbmVudEID4EEDIkQKBE1vZGUSFAoQTU9ERV9VTlNQRUNJRklFRBAAEhQKEE1PREVfRFJJRlRfQ0hFQ0sQARIQCgxNT0RFX1JFQVBQTFkQAiI6ChBEZXNpcmVkQ29tcG9uZW50EhEKCWNvbXBvbmVudBgBIAEoCRITCgtyZXZpc2lvbl9pZBgCIAEoCSKTAgoJUGxhblBoYXNlEigKBGpvYnMYCCADKAsyGi5hZG1pcmFsLmFwaS5ydW4udjEuUnVuSm9iEhMKC3BsYW5fZGlnZXN0GAMgASgJEjcKCmNvbXBvbmVudHMYBCADKAsyIy5hZG1pcmFsLmFwaS5hZ2VudC52MS5Db21wb25lbnRQbGFuEg8KB21lc3NhZ2UYBSABKAkSLgoKc3RhcnRlZF9hdBgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASLwoLZmluaXNoZWRfYXQYByABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wSgQIARACSgQIAhADUgZqb2JfaWRSCGFnZW50X2lkIvkDCgpBcHBseVBoYXNlEigKBGpvYnMYCyADKAsyGi5hZG1pcmFsLmFwaS5ydW4udjEuUnVuSm9iEjYKCmNvbXBvbmVudHMYAiADKAsyIi5hZG1pcmFsLmFwaS5ydW4udjEuQ29tcG9uZW50QXBwbHkSDwoHbWVzc2FnZRgDIAEoCRIvCgphcHBsaWVkX2J5GAQgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWYSFwoKZ2VuZXJhdGlvbhgFIAEoA0gAiAEBEi4KCnN0YXJ0ZWRfYXQYBiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEi8KC2ZpbmlzaGVkX2F0GAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBIwCgthY2NlcHRlZF9ieRgIIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmEhcKD2FjY2VwdGVkX3JlYXNvbhgJIAEoCRIvCgthY2NlcHRlZF9hdBgKIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASNAoHcGxhbm5lZBgMIAMoCzIjLmFkbWlyYWwuYXBpLmFnZW50LnYxLkNvbXBvbmVudFBsYW5CDQoLX2dlbmVyYXRpb25KBAgBEAJSBmpvYl9pZCKhAgoGUnVuSm9iEiwKBmpvYl9pZBgBIAEoCUIc4EEDukgW2AEBchEyD15qb2ItWzAtOWEtel0rJBISCgpjb21wb25lbnRzGAIgAygJEjMKDWFzc2lnbm1lbnRfaWQYAyABKAlCHOBBA7pIFtgBAXIRMg9eYXNnLVswLTlhLXpdKyQSLgoIYWdlbnRfaWQYBCABKAlCHOBBA7pIFtgBAXIRMg9eYWd0LVswLTlhLXpdKyQSNAoGc3RhdHVzGAUgASgOMh8uYWRtaXJhbC5hcGkuYWdlbnQudjEuSm9iU3RhdHVzQgPgQQMSOgoLd2FpdF9yZWFzb24YBiABKA4yIC5hZG1pcmFsLmFwaS5hZ2VudC52MS5XYWl0UmVhc29uQgPgQQMioQIKDkNvbXBvbmVudEFwcGx5EhEKCWNvbXBvbmVudBgBIAEoCRI5CgZzdGF0dXMYAiABKA4yKS5hZG1pcmFsLmFwaS5ydW4udjEuQ29tcG9uZW50QXBwbHkuU3RhdHVzEg8KB21lc3NhZ2UYAyABKAkirwEKBlN0YXR1cxIWChJTVEFUVVNfVU5TUEVDSUZJRUQQABIRCg1TVEFUVVNfUVVFVUVEEAESEwoPU1RBVFVTX0FQUExZSU5HEAISFAoQU1RBVFVTX1NVQ0NFRURFRBADEhEKDVNUQVRVU19GQUlMRUQQBBISCg5TVEFUVVNfU0tJUFBFRBAFEhIKDlNUQVRVU19VTktOT1dOEAYSFAoQU1RBVFVTX1VOSEVBTFRIWRAHIsQBCghBcHByb3ZhbBITCgtwbGFuX2RpZ2VzdBgBIAEoCRIwCgthcHByb3ZlZF9ieRgCIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmEg4KBnJlYXNvbhgEIAEoCRIvCgthcHByb3ZlZF9hdBgFIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASGwoTY2FycmllZF9mcm9tX3J1bl9pZBgGIAEoCUoECAMQBFINc2VsZl9hcHByb3ZhbCL0AQoQQ3JlYXRlUnVuUmVxdWVzdBIxCg5lbnZpcm9ubWVudF9pZBgBIAEoCUIZukgW2AEBchEyD15lbnYtWzAtOWEtel0rJBIvCgNydW4YAiABKAsyFy5hZG1pcmFsLmFwaS5ydW4udjEuUnVuQgngQQK6SAPIAQE6fLpIeRp3ChZjcmVhdGVfcnVuLmVudmlyb25tZW50EiNhIGRlc2lyZWQgcnVuIG5hbWVzIGl0cyBlbnZpcm9ubWVudBo4aGFzKHRoaXMucnVuLmRlc2lyZWQpID8gdGhpcy5lbnZpcm9ubWVudF9pZCAhPSAnJyA6IHRydWUiOQoRQ3JlYXRlUnVuUmVzcG9uc2USJAoDcnVuGAEgASgLMhcuYWRtaXJhbC5hcGkucnVuLnYxLlJ1biI6Cg1HZXRSdW5SZXF1ZXN0EikKBnJ1bl9pZBgBIAEoCUIZ4EECukgTchEyD15ydW4tWzAtOWEtel0rJCI2Cg5HZXRSdW5SZXNwb25zZRIkCgNydW4YASABKAsyFy5hZG1pcmFsLmFwaS5ydW4udjEuUnVuIl0KD0xpc3RSdW5zUmVxdWVzdBIYCgZmaWx0ZXIYASABKAlCCLpIBXIDGIAIEhwKCXBhZ2Vfc2l6ZRgCIAEoBUIJukgGGgQYZCgAEhIKCnBhZ2VfdG9rZW4YAyABKAkiUgoQTGlzdFJ1bnNSZXNwb25zZRIlCgRydW5zGAEgAygLMhcuYWRtaXJhbC5hcGkucnVuLnYxLlJ1bhIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkijgEKEUFwcHJvdmVSdW5SZXF1ZXN0EikKBnJ1bl9pZBgBIAEoCUIZ4EECukgTchEyD15ydW4tWzAtOWEtel0rJBI0CgtwbGFuX2RpZ2VzdBgCIAEoCUIf4EECukgZchcyFV5zaGEyNTY6WzAtOWEtZl17NjR9JBIYCgZyZWFzb24YAyABKAlCCLpIBXIDGIAIIkQKEkFwcHJvdmVSdW5SZXNwb25zZRIuCghhcHByb3ZhbBgBIAEoCzIcLmFkbWlyYWwuYXBpLnJ1bi52MS5BcHByb3ZhbCJyCg9BcHBseVJ1blJlcXVlc3QSKQoGcnVuX2lkGAEgASgJQhngQQK6SBNyETIPXnJ1bi1bMC05YS16XSskEjQKC3BsYW5fZGlnZXN0GAIgASgJQh/gQQK6SBlyFzIVXnNoYTI1NjpbMC05YS1mXXs2NH0kIjgKEEFwcGx5UnVuUmVzcG9uc2USJAoDcnVuGAEgASgLMhcuYWRtaXJhbC5hcGkucnVuLnYxLlJ1biJcChBBY2NlcHRSdW5SZXF1ZXN0EikKBnJ1bl9pZBgBIAEoCUIZ4EECukgTchEyD15ydW4tWzAtOWEtel0rJBIdCgZyZWFzb24YAiABKAlCDeBBArpIB3IFEAEYgAgiOQoRQWNjZXB0UnVuUmVzcG9uc2USJAoDcnVuGAEgASgLMhcuYWRtaXJhbC5hcGkucnVuLnYxLlJ1biI9ChBDYW5jZWxSdW5SZXF1ZXN0EikKBnJ1bl9pZBgBIAEoCUIZ4EECukgTchEyD15ydW4tWzAtOWEtel0rJCI5ChFDYW5jZWxSdW5SZXNwb25zZRIkCgNydW4YASABKAsyFy5hZG1pcmFsLmFwaS5ydW4udjEuUnVuIkIKFUdldFJ1blBsYW5EaWZmUmVxdWVzdBIpCgZydW5faWQYASABKAlCGeBBArpIE3IRMg9ecnVuLVswLTlhLXpdKyQiRgoWR2V0UnVuUGxhbkRpZmZSZXNwb25zZRIsCgRkaWZmGAEgASgLMh4uYWRtaXJhbC5hcGkuYWdlbnQudjEuUGxhbkRpZmYyqQoKBlJ1bkFQSRKSAQoJQ3JlYXRlUnVuEiQuYWRtaXJhbC5hcGkucnVuLnYxLkNyZWF0ZVJ1blJlcXVlc3QaJS5hZG1pcmFsLmFwaS5ydW4udjEuQ3JlYXRlUnVuUmVzcG9uc2UiOLpHEwoEUnVucxILU3RhcnQgYSBydW6ilyQLCglydW46d3JpdGWC0+STAg06ASoiCC92MS9ydW5zEpEBCgZHZXRSdW4SIS5hZG1pcmFsLmFwaS5ydW4udjEuR2V0UnVuUmVxdWVzdBoiLmFkbWlyYWwuYXBpLnJ1bi52MS5HZXRSdW5SZXNwb25zZSJAukcWCgRSdW5zEg5SZXRyaWV2ZSBhIHJ1bqKXJAoKCHJ1bjpyZWFkgtPkkwITEhEvdjEvcnVucy97cnVuX2lkfRKJAQoITGlzdFJ1bnMSIy5hZG1pcmFsLmFwaS5ydW4udjEuTGlzdFJ1bnNSZXF1ZXN0GiQuYWRtaXJhbC5hcGkucnVuLnYxLkxpc3RSdW5zUmVzcG9uc2UiMrpHEQoEUnVucxIJTGlzdCBydW5zopckCgoIcnVuOnJlYWSC0+STAgoSCC92MS9ydW5zEq8BCgpBcHByb3ZlUnVuEiUuYWRtaXJhbC5hcGkucnVuLnYxLkFwcHJvdmVSdW5SZXF1ZXN0GiYuYWRtaXJhbC5hcGkucnVuLnYxLkFwcHJvdmVSdW5SZXNwb25zZSJSukccCgRSdW5zEhRBcHByb3ZlIGEgcnVuJ3MgcGxhbqKXJAsKCXJ1bjp3cml0ZYLT5JMCHjoBKiIZL3YxL3J1bnMve3J1bl9pZH0vYXBwcm92ZRKeAQoIQXBwbHlSdW4SIy5hZG1pcmFsLmFwaS5ydW4udjEuQXBwbHlSdW5SZXF1ZXN0GiQuYWRtaXJhbC5hcGkucnVuLnYxLkFwcGx5UnVuUmVzcG9uc2UiR7pHEwoEUnVucxILQXBwbHkgYSBydW6ilyQLCglydW46YXBwbHmC0+STAhw6ASoiFy92MS9ydW5zL3tydW5faWR9L2FwcGx5Eq0BCglBY2NlcHRSdW4SJC5hZG1pcmFsLmFwaS5ydW4udjEuQWNjZXB0UnVuUmVxdWVzdBolLmFkbWlyYWwuYXBpLnJ1bi52MS5BY2NlcHRSdW5SZXNwb25zZSJTukceCgRSdW5zEhZBY2NlcHQgYSBwYXJ0aWFsIGFwcGx5opckCwoJcnVuOmFwcGx5gtPkkwIdOgEqIhgvdjEvcnVucy97cnVuX2lkfS9hY2NlcHQSowEKCUNhbmNlbFJ1bhIkLmFkbWlyYWwuYXBpLnJ1bi52MS5DYW5jZWxSdW5SZXF1ZXN0GiUuYWRtaXJhbC5hcGkucnVuLnYxLkNhbmNlbFJ1blJlc3BvbnNlIkm6RxQKBFJ1bnMSDENhbmNlbCBhIHJ1bqKXJAsKCXJ1bjp3cml0ZYLT5JMCHToBKiIYL3YxL3J1bnMve3J1bl9pZH0vY2FuY2VsEsABCg5HZXRSdW5QbGFuRGlmZhIpLmFkbWlyYWwuYXBpLnJ1bi52MS5HZXRSdW5QbGFuRGlmZlJlcXVlc3QaKi5hZG1pcmFsLmFwaS5ydW4udjEuR2V0UnVuUGxhbkRpZmZSZXNwb25zZSJXukcjCgRSdW5zEhtSZXRyaWV2ZSBhIHJ1bidzIHBsYW4gZGlmZnOilyQKCghydW46cmVhZILT5JMCHRIbL3YxL3J1bnMve3J1bl9pZH0vcGxhbi9kaWZmQr8BChZjb20uYWRtaXJhbC5hcGkucnVuLnYxQghSdW5Qcm90b1ABWjBnby5hZG1pcmFsLmlvL3Nkay9wcm90by9hZG1pcmFsL2FwaS9ydW4vdjE7cnVudjGiAgNBQVKqAhJBZG1pcmFsLkFwaS5SdW4uVjHKAhJBZG1pcmFsXEFwaVxSdW5cVjHiAh5BZG1pcmFsXEFwaVxSdW5cVjFcR1BCTWV0YWRhdGHqAhVBZG1pcmFsOjpBcGk6OlJ1bjo6VjFiBnByb3RvMw", [file_admiral_api_agent_v1_agent, file_admiral_api_environment_v1_environment, file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_protobuf_timestamp]);
+  fileDesc("ChxhZG1pcmFsL2FwaS9ydW4vdjEvcnVuLnByb3RvEhJhZG1pcmFsLmFwaS5ydW4udjEiwAoKA1J1bhKFAQoEbmFtZRgQIAEoCUJ34EEIukhx2AEBcmwyal5wcm9qZWN0cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/L2Vudmlyb25tZW50cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/L3J1bnMvcnVuLVswLTlhLXpdKyQSKQoDdWlkGAEgASgJQhzgQQO6SBbYAQFyETIPXnJ1bi1bMC05YS16XSskEjQKDmVudmlyb25tZW50X2lkGAIgASgJQhzgQQO6SBbYAQFyETIPXmVudi1bMC05YS16XSskEi0KC3JldmlzaW9uX2lkGAMgASgJQha6SBNyETIPXnJldi1bMC05YS16XSskSAASLgoHZGVzaXJlZBgEIAEoCzIbLmFkbWlyYWwuYXBpLnJ1bi52MS5EZXNpcmVkSAASGgoNY2hhbmdlX3NldF9pZBgFIAEoCUID4EEDEjMKBnN0YXR1cxgGIAEoDjIeLmFkbWlyYWwuYXBpLnJ1bi52MS5SdW4uU3RhdHVzQgPgQQMSNQoHdHJpZ2dlchgHIAEoDjIfLmFkbWlyYWwuYXBpLnJ1bi52MS5SdW4uVHJpZ2dlckID4EEDEjoKC3dhaXRfcmVhc29uGAggASgOMiAuYWRtaXJhbC5hcGkuYWdlbnQudjEuV2FpdFJlYXNvbkID4EEDEjAKBHBsYW4YCSABKAsyHS5hZG1pcmFsLmFwaS5ydW4udjEuUGxhblBoYXNlQgPgQQMSMgoFYXBwbHkYCiABKAsyHi5hZG1pcmFsLmFwaS5ydW4udjEuQXBwbHlQaGFzZUID4EEDEkgKEXJlcXVpcmVkX2FwcHJvdmFsGA8gASgLMiguYWRtaXJhbC5hcGkuZW52aXJvbm1lbnQudjEuQXBwcm92YWxSdWxlQgPgQQMSNAoJYXBwcm92YWxzGAsgAygLMhwuYWRtaXJhbC5hcGkucnVuLnYxLkFwcHJvdmFsQgPgQQMSNAoLZmluaXNoZWRfYXQYDiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSNAoKY3JlYXRlZF9ieRgMIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmQgPgQQMSMwoKY3JlYXRlZF9hdBgNIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAyLtAQoGU3RhdHVzEhYKElNUQVRVU19VTlNQRUNJRklFRBAAEg0KCVBSRVBBUklORxABEgoKBlFVRVVFRBACEgwKCFBMQU5OSU5HEAMSCwoHUExBTk5FRBAEEg4KCk5PX0NIQU5HRVMQBRIMCghBUFBMWUlORxAGEgsKB0FQUExJRUQQBxILCgdQQVJUSUFMEAgSDgoKU1VQRVJTRURFRBAJEgoKBkZBSUxFRBAKEg0KCUNBTkNFTExFRBALEgkKBUNMRUFOEAwSCwoHRFJJRlRFRBANEgsKB1VOS05PV04QDhINCglVTkhFQUxUSFkQDyJSCgdUcmlnZ2VyEhcKE1RSSUdHRVJfVU5TUEVDSUZJRUQQABIICgRVU0VSEAESDAoIU0NIRURVTEUQAxIICgRHQVRFEAQiBAgCEAIqBlJFQkFTRTpY6kFVCg5hZG1pcmFsLmlvL1J1bhI4cHJvamVjdHMve3Byb2plY3R9L2Vudmlyb25tZW50cy97ZW52aXJvbm1lbnR9L3J1bnMve3J1bn0qBHJ1bnMyA3J1bkIICgZzb3VyY2UipwIKB0Rlc2lyZWQSOgoEbW9kZRgBIAEoDjIgLmFkbWlyYWwuYXBpLnJ1bi52MS5EZXNpcmVkLk1vZGVCCrpIB4IBBBABIAASRAoKY29tcG9uZW50cxgCIAMoCUIwukgtkgEqEIACIiVyIzIhXlthLXpdKFthLXowLTktXXswLDUxfVthLXowLTldKT8kEhcKCmdlbmVyYXRpb24YAyABKANCA+BBAxJFChJkZXNpcmVkX2NvbXBvbmVudHMYBCADKAsyJC5hZG1pcmFsLmFwaS5ydW4udjEuRGVzaXJlZENvbXBvbmVudEID4EEDIjoKBE1vZGUSFAoQTU9ERV9VTlNQRUNJRklFRBAAEg8KC0RSSUZUX0NIRUNLEAESCwoHUkVBUFBMWRACIjoKEERlc2lyZWRDb21wb25lbnQSEQoJY29tcG9uZW50GAEgASgJEhMKC3JldmlzaW9uX2lkGAIgASgJIpkCCglQbGFuUGhhc2USKAoEam9icxgIIAMoCzIaLmFkbWlyYWwuYXBpLnJ1bi52MS5SdW5Kb2ISEwoLcGxhbl9kaWdlc3QYAyABKAkSNwoKY29tcG9uZW50cxgEIAMoCzIjLmFkbWlyYWwuYXBpLmFnZW50LnYxLkNvbXBvbmVudFBsYW4SFQoNc3RhdHVzX3JlYXNvbhgFIAEoCRIuCgpzdGFydGVkX2F0GAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBIvCgtmaW5pc2hlZF9hdBgHIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBKBAgBEAJKBAgCEANSBmpvYl9pZFIIYWdlbnRfaWQiigQKCkFwcGx5UGhhc2USKAoEam9icxgLIAMoCzIaLmFkbWlyYWwuYXBpLnJ1bi52MS5SdW5Kb2ISNgoKY29tcG9uZW50cxgCIAMoCzIiLmFkbWlyYWwuYXBpLnJ1bi52MS5Db21wb25lbnRBcHBseRI/ChJwbGFubmVkX2NvbXBvbmVudHMYDCADKAsyIy5hZG1pcmFsLmFwaS5hZ2VudC52MS5Db21wb25lbnRQbGFuEhcKCmdlbmVyYXRpb24YBSABKANIAIgBARIVCg1zdGF0dXNfcmVhc29uGAMgASgJEi4KCnN0YXJ0ZWRfYXQYBiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEi8KC2ZpbmlzaGVkX2F0GAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBIvCgphcHBsaWVkX2J5GAQgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWYSMAoLYWNjZXB0ZWRfYnkYCCABKAsyGy5hZG1pcmFsLmNvbW1vbi52MS5BY3RvclJlZhIXCg9hY2NlcHRlZF9yZWFzb24YCSABKAkSLwoLYWNjZXB0ZWRfYXQYCiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQg0KC19nZW5lcmF0aW9uSgQIARACUgZqb2JfaWQioQIKBlJ1bkpvYhIsCgZqb2JfaWQYASABKAlCHOBBA7pIFtgBAXIRMg9eam9iLVswLTlhLXpdKyQSEgoKY29tcG9uZW50cxgCIAMoCRIuCghhZ2VudF9pZBgEIAEoCUIc4EEDukgW2AEBchEyD15hZ3QtWzAtOWEtel0rJBIzCg1hc3NpZ25tZW50X2lkGAMgASgJQhzgQQO6SBbYAQFyETIPXmFzZy1bMC05YS16XSskEjQKBnN0YXR1cxgFIAEoDjIfLmFkbWlyYWwuYXBpLmFnZW50LnYxLkpvYlN0YXR1c0ID4EEDEjoKC3dhaXRfcmVhc29uGAYgASgOMiAuYWRtaXJhbC5hcGkuYWdlbnQudjEuV2FpdFJlYXNvbkID4EEDIvUBCg5Db21wb25lbnRBcHBseRIRCgljb21wb25lbnQYASABKAkSOQoGc3RhdHVzGAIgASgOMikuYWRtaXJhbC5hcGkucnVuLnYxLkNvbXBvbmVudEFwcGx5LlN0YXR1cxIVCg1zdGF0dXNfcmVhc29uGAMgASgJIn4KBlN0YXR1cxIWChJTVEFUVVNfVU5TUEVDSUZJRUQQABIKCgZRVUVVRUQQARIMCghBUFBMWUlORxACEg0KCVNVQ0NFRURFRBADEgoKBkZBSUxFRBAEEgsKB1NLSVBQRUQQBRILCgdVTktOT1dOEAYSDQoJVU5IRUFMVEhZEAcixAEKCEFwcHJvdmFsEhMKC3BsYW5fZGlnZXN0GAEgASgJEg4KBnJlYXNvbhgEIAEoCRIbChNjYXJyaWVkX2Zyb21fcnVuX2lkGAYgASgJEjAKC2FwcHJvdmVkX2J5GAIgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWYSLwoLYXBwcm92ZWRfYXQYBSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wSgQIAxAEUg1zZWxmX2FwcHJvdmFsIuACChBDcmVhdGVSdW5SZXF1ZXN0EogBCgZwYXJlbnQYASABKAlCeOBBAvpBEBIOYWRtaXJhbC5pby9SdW66SF9yXTJbXnByb2plY3RzLyhbYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/fC0pL2Vudmlyb25tZW50cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIvCgNydW4YAiABKAsyFy5hZG1pcmFsLmFwaS5ydW4udjEuUnVuQgngQQK6SAPIAQESjwEKCnJlcXVlc3RfaWQYAyABKAlCe+BBAbpIdboBagoTcmVxdWVzdF9pZC5ub3RfemVybxIjcmVxdWVzdF9pZCBtYXkgbm90IGJlIHRoZSB6ZXJvIFVVSUQaLnRoaXMgIT0gJzAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCfYAQFyA7ABASI5ChFDcmVhdGVSdW5SZXNwb25zZRIkCgNydW4YASABKAsyFy5hZG1pcmFsLmFwaS5ydW4udjEuUnVuIrABCg1HZXRSdW5SZXF1ZXN0Ep4BCgRuYW1lGAEgASgJQo8B4EEC+kEQCg5hZG1pcmFsLmlvL1J1brpIdnJ0MnJecHJvamVjdHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkvZW52aXJvbm1lbnRzLyhbYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/fC0pL3J1bnMvcnVuLVswLTlhLXpdKyQiNgoOR2V0UnVuUmVzcG9uc2USJAoDcnVuGAEgASgLMhcuYWRtaXJhbC5hcGkucnVuLnYxLlJ1biLsAQoPTGlzdFJ1bnNSZXF1ZXN0EowBCgZwYXJlbnQYBCABKAlCfOBBAvpBEBIOYWRtaXJhbC5pby9SdW66SGNyYTJfXnByb2plY3RzLyhbYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/fC0pL2Vudmlyb25tZW50cy8oW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pP3wtKSQSHAoJcGFnZV9zaXplGAIgASgFQgm6SAYaBBhkKAASEgoKcGFnZV90b2tlbhgDIAEoCRIYCgZmaWx0ZXIYASABKAlCCLpIBXIDGIAgIlIKEExpc3RSdW5zUmVzcG9uc2USJQoEcnVucxgBIAMoCzIXLmFkbWlyYWwuYXBpLnJ1bi52MS5SdW4SFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJIoQCChFBcHByb3ZlUnVuUmVxdWVzdBKeAQoEbmFtZRgBIAEoCUKPAeBBAvpBEAoOYWRtaXJhbC5pby9SdW66SHZydDJyXnByb2plY3RzLyhbYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/fC0pL2Vudmlyb25tZW50cy8oW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pP3wtKS9ydW5zL3J1bi1bMC05YS16XSskEjQKC3BsYW5fZGlnZXN0GAIgASgJQh/gQQK6SBlyFzIVXnNoYTI1NjpbMC05YS1mXXs2NH0kEhgKBnJlYXNvbhgDIAEoCUIIukgFcgMYgAgiRAoSQXBwcm92ZVJ1blJlc3BvbnNlEi4KCGFwcHJvdmFsGAEgASgLMhwuYWRtaXJhbC5hcGkucnVuLnYxLkFwcHJvdmFsIugBCg9BcHBseVJ1blJlcXVlc3QSngEKBG5hbWUYASABKAlCjwHgQQL6QRAKDmFkbWlyYWwuaW8vUnVuukh2cnQycl5wcm9qZWN0cy8oW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pP3wtKS9lbnZpcm9ubWVudHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkvcnVucy9ydW4tWzAtOWEtel0rJBI0CgtwbGFuX2RpZ2VzdBgCIAEoCUIf4EECukgZchcyFV5zaGEyNTY6WzAtOWEtZl17NjR9JCI4ChBBcHBseVJ1blJlc3BvbnNlEiQKA3J1bhgBIAEoCzIXLmFkbWlyYWwuYXBpLnJ1bi52MS5SdW4i0gEKEEFjY2VwdFJ1blJlcXVlc3QSngEKBG5hbWUYASABKAlCjwHgQQL6QRAKDmFkbWlyYWwuaW8vUnVuukh2cnQycl5wcm9qZWN0cy8oW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pP3wtKS9lbnZpcm9ubWVudHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkvcnVucy9ydW4tWzAtOWEtel0rJBIdCgZyZWFzb24YAiABKAlCDeBBArpIB3IFEAEYgAgiOQoRQWNjZXB0UnVuUmVzcG9uc2USJAoDcnVuGAEgASgLMhcuYWRtaXJhbC5hcGkucnVuLnYxLlJ1biKzAQoQQ2FuY2VsUnVuUmVxdWVzdBKeAQoEbmFtZRgBIAEoCUKPAeBBAvpBEAoOYWRtaXJhbC5pby9SdW66SHZydDJyXnByb2plY3RzLyhbYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/fC0pL2Vudmlyb25tZW50cy8oW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pP3wtKS9ydW5zL3J1bi1bMC05YS16XSskIjkKEUNhbmNlbFJ1blJlc3BvbnNlEiQKA3J1bhgBIAEoCzIXLmFkbWlyYWwuYXBpLnJ1bi52MS5SdW4ixgEKFUdldFJ1blBsYW5EaWZmUmVxdWVzdBKsAQoEbmFtZRgBIAEoCUKdAeBBAvpBFQoTYWRtaXJhbC5pby9QbGFuRGlmZrpIf3J9MntecHJvamVjdHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkvZW52aXJvbm1lbnRzLyhbYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/fC0pL3J1bnMvcnVuLVswLTlhLXpdKy9wbGFuRGlmZiQiRgoWR2V0UnVuUGxhbkRpZmZSZXNwb25zZRIsCgRkaWZmGAEgASgLMh4uYWRtaXJhbC5hcGkuYWdlbnQudjEuUGxhbkRpZmYyjAwKBlJ1bkFQSRK3AQoJQ3JlYXRlUnVuEiQuYWRtaXJhbC5hcGkucnVuLnYxLkNyZWF0ZVJ1blJlcXVlc3QaJS5hZG1pcmFsLmFwaS5ydW4udjEuQ3JlYXRlUnVuUmVzcG9uc2UiXbpHEwoEUnVucxILU3RhcnQgYSBydW6ilyQLCglydW46d3JpdGWC0+STAjI6A3J1biIrL3YxL3twYXJlbnQ9cHJvamVjdHMvKi9lbnZpcm9ubWVudHMvKn0vcnVucxKrAQoGR2V0UnVuEiEuYWRtaXJhbC5hcGkucnVuLnYxLkdldFJ1blJlcXVlc3QaIi5hZG1pcmFsLmFwaS5ydW4udjEuR2V0UnVuUmVzcG9uc2UiWrpHFgoEUnVucxIOUmV0cmlldmUgYSBydW6ilyQKCghydW46cmVhZILT5JMCLRIrL3YxL3tuYW1lPXByb2plY3RzLyovZW52aXJvbm1lbnRzLyovcnVucy8qfRKsAQoITGlzdFJ1bnMSIy5hZG1pcmFsLmFwaS5ydW4udjEuTGlzdFJ1bnNSZXF1ZXN0GiQuYWRtaXJhbC5hcGkucnVuLnYxLkxpc3RSdW5zUmVzcG9uc2UiVbpHEQoEUnVucxIJTGlzdCBydW5zopckCgoIcnVuOnJlYWSC0+STAi0SKy92MS97cGFyZW50PXByb2plY3RzLyovZW52aXJvbm1lbnRzLyp9L3J1bnMSyQEKCkFwcHJvdmVSdW4SJS5hZG1pcmFsLmFwaS5ydW4udjEuQXBwcm92ZVJ1blJlcXVlc3QaJi5hZG1pcmFsLmFwaS5ydW4udjEuQXBwcm92ZVJ1blJlc3BvbnNlImy6RxwKBFJ1bnMSFEFwcHJvdmUgYSBydW4ncyBwbGFuopckCwoJcnVuOndyaXRlgtPkkwI4OgEqIjMvdjEve25hbWU9cHJvamVjdHMvKi9lbnZpcm9ubWVudHMvKi9ydW5zLyp9L2FwcHJvdmUSuAEKCEFwcGx5UnVuEiMuYWRtaXJhbC5hcGkucnVuLnYxLkFwcGx5UnVuUmVxdWVzdBokLmFkbWlyYWwuYXBpLnJ1bi52MS5BcHBseVJ1blJlc3BvbnNlImG6RxMKBFJ1bnMSC0FwcGx5IGEgcnVuopckCwoJcnVuOmFwcGx5gtPkkwI2OgEqIjEvdjEve25hbWU9cHJvamVjdHMvKi9lbnZpcm9ubWVudHMvKi9ydW5zLyp9L2FwcGx5EscBCglBY2NlcHRSdW4SJC5hZG1pcmFsLmFwaS5ydW4udjEuQWNjZXB0UnVuUmVxdWVzdBolLmFkbWlyYWwuYXBpLnJ1bi52MS5BY2NlcHRSdW5SZXNwb25zZSJtukceCgRSdW5zEhZBY2NlcHQgYSBwYXJ0aWFsIGFwcGx5opckCwoJcnVuOmFwcGx5gtPkkwI3OgEqIjIvdjEve25hbWU9cHJvamVjdHMvKi9lbnZpcm9ubWVudHMvKi9ydW5zLyp9L2FjY2VwdBK9AQoJQ2FuY2VsUnVuEiQuYWRtaXJhbC5hcGkucnVuLnYxLkNhbmNlbFJ1blJlcXVlc3QaJS5hZG1pcmFsLmFwaS5ydW4udjEuQ2FuY2VsUnVuUmVzcG9uc2UiY7pHFAoEUnVucxIMQ2FuY2VsIGEgcnVuopckCwoJcnVuOndyaXRlgtPkkwI3OgEqIjIvdjEve25hbWU9cHJvamVjdHMvKi9lbnZpcm9ubWVudHMvKi9ydW5zLyp9L2NhbmNlbBLZAQoOR2V0UnVuUGxhbkRpZmYSKS5hZG1pcmFsLmFwaS5ydW4udjEuR2V0UnVuUGxhbkRpZmZSZXF1ZXN0GiouYWRtaXJhbC5hcGkucnVuLnYxLkdldFJ1blBsYW5EaWZmUmVzcG9uc2UicLpHIwoEUnVucxIbUmV0cmlldmUgYSBydW4ncyBwbGFuIGRpZmZzopckCgoIcnVuOnJlYWSC0+STAjYSNC92MS97bmFtZT1wcm9qZWN0cy8qL2Vudmlyb25tZW50cy8qL3J1bnMvKi9wbGFuRGlmZn1CrwIKFmNvbS5hZG1pcmFsLmFwaS5ydW4udjFCCFJ1blByb3RvUAFaMGdvLmFkbWlyYWwuaW8vc2RrL3Byb3RvL2FkbWlyYWwvYXBpL3J1bi92MTtydW52MaICA0FBUqoCEkFkbWlyYWwuQXBpLlJ1bi5WMcoCEkFkbWlyYWxcQXBpXFJ1blxWMeICHkFkbWlyYWxcQXBpXFJ1blxWMVxHUEJNZXRhZGF0YeoCFUFkbWlyYWw6OkFwaTo6UnVuOjpWMepBbQoTYWRtaXJhbC5pby9QbGFuRGlmZhJBcHJvamVjdHMve3Byb2plY3R9L2Vudmlyb25tZW50cy97ZW52aXJvbm1lbnR9L3J1bnMve3J1bn0vcGxhbkRpZmYqCXBsYW5EaWZmczIIcGxhbkRpZmZiBnByb3RvMw", [file_admiral_api_agent_v1_agent, file_admiral_api_environment_v1_environment, file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
 
 /**
  * Run is one plan of an environment, and the apply of that plan when it is
@@ -33,11 +34,28 @@ export const file_admiral_api_run_v1_run: GenFile = /*@__PURE__*/
  */
 export type Run = Message<"admiral.api.run.v1.Run"> & {
   /**
-   * @generated from field: string id = 1;
+   * The run's name,
+   * `projects/{project}/environments/{environment}/runs/{run}`, such as
+   * `projects/payments-api/environments/dev/runs/run-01jh2c8v5n4r`. The last
+   * segment is the run's uid, and the others carry the project's and the
+   * environment's current ids.
+   *
+   * @generated from field: string name = 16;
    */
-  id: string;
+  name: string;
 
   /**
+   * `run-` and twelve base36 characters. Never changes and is never reused,
+   * so it is what a reference to the run holds.
+   *
+   * @generated from field: string uid = 1;
+   */
+  uid: string;
+
+  /**
+   * The uid of the environment the run belongs to, which survives a rename
+   * of the environment.
+   *
    * @generated from field: string environment_id = 2;
    */
   environmentId: string;
@@ -103,12 +121,27 @@ export type Run = Message<"admiral.api.run.v1.Run"> & {
   apply?: ApplyPhase | undefined;
 
   /**
+   * What an apply needs from people: the environment's rule combined with the
+   * rule of every agent the run touches, fixed when the plan finishes so an
+   * edited rule never changes a run under its reviewers. Absent before then,
+   * and when nothing is required.
+   *
+   * @generated from field: admiral.api.environment.v1.ApprovalRule required_approval = 15;
+   */
+  requiredApproval?: ApprovalRule | undefined;
+
+  /**
    * Approvals of this run's plan, including ones carried from an earlier run
    * of the same revision.
    *
    * @generated from field: repeated admiral.api.run.v1.Approval approvals = 11;
    */
   approvals: Approval[];
+
+  /**
+   * @generated from field: google.protobuf.Timestamp finished_at = 14;
+   */
+  finishedAt?: Timestamp | undefined;
 
   /**
    * @generated from field: admiral.common.v1.ActorRef created_by = 12;
@@ -119,21 +152,6 @@ export type Run = Message<"admiral.api.run.v1.Run"> & {
    * @generated from field: google.protobuf.Timestamp created_at = 13;
    */
   createdAt?: Timestamp | undefined;
-
-  /**
-   * @generated from field: google.protobuf.Timestamp finished_at = 14;
-   */
-  finishedAt?: Timestamp | undefined;
-
-  /**
-   * What an apply needs from people: the environment's rule combined with the
-   * rule of every agent the run touches, fixed when the plan finishes so an
-   * edited rule never changes a run under its reviewers. Absent before then,
-   * and when nothing is required.
-   *
-   * @generated from field: admiral.api.environment.v1.ApprovalRule required_approval = 15;
-   */
-  requiredApproval?: ApprovalRule | undefined;
 };
 
 /**
@@ -154,48 +172,48 @@ export enum Run_Status {
   /**
    * @generated from enum value: STATUS_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  STATUS_UNSPECIFIED = 0,
 
   /**
    * The revision is being rendered into its artifact.
    *
-   * @generated from enum value: STATUS_PREPARING = 1;
+   * @generated from enum value: PREPARING = 1;
    */
   PREPARING = 1,
 
   /**
    * Waiting for an agent; `wait_reason` says why.
    *
-   * @generated from enum value: STATUS_QUEUED = 2;
+   * @generated from enum value: QUEUED = 2;
    */
   QUEUED = 2,
 
   /**
-   * @generated from enum value: STATUS_PLANNING = 3;
+   * @generated from enum value: PLANNING = 3;
    */
   PLANNING = 3,
 
   /**
    * The plan has changes and can be approved and applied.
    *
-   * @generated from enum value: STATUS_PLANNED = 4;
+   * @generated from enum value: PLANNED = 4;
    */
   PLANNED = 4,
 
   /**
    * The plan found nothing to change.
    *
-   * @generated from enum value: STATUS_NO_CHANGES = 5;
+   * @generated from enum value: NO_CHANGES = 5;
    */
   NO_CHANGES = 5,
 
   /**
-   * @generated from enum value: STATUS_APPLYING = 6;
+   * @generated from enum value: APPLYING = 6;
    */
   APPLYING = 6,
 
   /**
-   * @generated from enum value: STATUS_APPLIED = 7;
+   * @generated from enum value: APPLIED = 7;
    */
   APPLIED = 7,
 
@@ -203,40 +221,40 @@ export enum Run_Status {
    * The apply stopped partway; the environment is held until this run is
    * accepted, or, for a change set run, its change set is reverted.
    *
-   * @generated from enum value: STATUS_PARTIAL = 8;
+   * @generated from enum value: PARTIAL = 8;
    */
   PARTIAL = 8,
 
   /**
    * A newer plan replaced this one before it was applied.
    *
-   * @generated from enum value: STATUS_SUPERSEDED = 9;
+   * @generated from enum value: SUPERSEDED = 9;
    */
   SUPERSEDED = 9,
 
   /**
    * The plan or the apply failed; the phase says which.
    *
-   * @generated from enum value: STATUS_FAILED = 10;
+   * @generated from enum value: FAILED = 10;
    */
   FAILED = 10,
 
   /**
-   * @generated from enum value: STATUS_CANCELLED = 11;
+   * @generated from enum value: CANCELLED = 11;
    */
   CANCELLED = 11,
 
   /**
    * A drift check found the environment as desired.
    *
-   * @generated from enum value: STATUS_CLEAN = 12;
+   * @generated from enum value: CLEAN = 12;
    */
   CLEAN = 12,
 
   /**
    * A drift check found changes made outside Admiral.
    *
-   * @generated from enum value: STATUS_DRIFTED = 13;
+   * @generated from enum value: DRIFTED = 13;
    */
   DRIFTED = 13,
 
@@ -245,7 +263,7 @@ export enum Run_Status {
    * not known. The environment is held as for PARTIAL: plan to see what
    * landed, then revert or accept.
    *
-   * @generated from enum value: STATUS_UNKNOWN = 14;
+   * @generated from enum value: UNKNOWN = 14;
    */
   UNKNOWN = 14,
 
@@ -254,7 +272,7 @@ export enum Run_Status {
    * Nothing was left unwritten, so the environment is not held: fix forward
    * in a new change set, or revert.
    *
-   * @generated from enum value: STATUS_UNHEALTHY = 15;
+   * @generated from enum value: UNHEALTHY = 15;
    */
   UNHEALTHY = 15,
 }
@@ -274,26 +292,26 @@ export enum Run_Trigger {
   /**
    * @generated from enum value: TRIGGER_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  TRIGGER_UNSPECIFIED = 0,
 
   /**
    * A person or an API call.
    *
-   * @generated from enum value: TRIGGER_USER = 1;
+   * @generated from enum value: USER = 1;
    */
   USER = 1,
 
   /**
    * A drift check on the environment's schedule.
    *
-   * @generated from enum value: TRIGGER_SCHEDULE = 3;
+   * @generated from enum value: SCHEDULE = 3;
    */
   SCHEDULE = 3,
 
   /**
    * A drift check the environment requires right before an apply.
    *
-   * @generated from enum value: TRIGGER_GATE = 4;
+   * @generated from enum value: GATE = 4;
    */
   GATE = 4,
 }
@@ -356,12 +374,12 @@ export enum Desired_Mode {
   /**
    * @generated from enum value: MODE_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  MODE_UNSPECIFIED = 0,
 
   /**
    * Check for drift: a refresh-only plan of every component, never applied.
    *
-   * @generated from enum value: MODE_DRIFT_CHECK = 1;
+   * @generated from enum value: DRIFT_CHECK = 1;
    */
   DRIFT_CHECK = 1,
 
@@ -370,7 +388,7 @@ export enum Desired_Mode {
    * was approved before, so the environment's rule does not apply; the rule
    * of each agent it touches still does, since it uses their credentials.
    *
-   * @generated from enum value: MODE_REAPPLY = 2;
+   * @generated from enum value: REAPPLY = 2;
    */
   REAPPLY = 2,
 }
@@ -436,9 +454,9 @@ export type PlanPhase = Message<"admiral.api.run.v1.PlanPhase"> & {
   /**
    * Why the plan failed, when it did.
    *
-   * @generated from field: string message = 5;
+   * @generated from field: string status_reason = 5;
    */
-  message: string;
+  statusReason: string;
 
   /**
    * @generated from field: google.protobuf.Timestamp started_at = 6;
@@ -475,16 +493,13 @@ export type ApplyPhase = Message<"admiral.api.run.v1.ApplyPhase"> & {
   components: ComponentApply[];
 
   /**
-   * Why the apply failed or stopped, when it did.
+   * The components the reviewed plan deferred, planned by the apply once what
+   * each waited on had applied. Each names its changes and plan file as a
+   * plan does; `GetRunPlanDiff` carries their diffs beside the reviewed ones.
    *
-   * @generated from field: string message = 3;
+   * @generated from field: repeated admiral.api.agent.v1.ComponentPlan planned_components = 12;
    */
-  message: string;
-
-  /**
-   * @generated from field: admiral.common.v1.ActorRef applied_by = 4;
-   */
-  appliedBy?: ActorRef | undefined;
+  plannedComponents: ComponentPlan[];
 
   /**
    * The environment's generation this apply left; absent when it changed
@@ -495,6 +510,13 @@ export type ApplyPhase = Message<"admiral.api.run.v1.ApplyPhase"> & {
   generation?: bigint | undefined;
 
   /**
+   * Why the apply failed or stopped, when it did.
+   *
+   * @generated from field: string status_reason = 3;
+   */
+  statusReason: string;
+
+  /**
    * @generated from field: google.protobuf.Timestamp started_at = 6;
    */
   startedAt?: Timestamp | undefined;
@@ -503,6 +525,11 @@ export type ApplyPhase = Message<"admiral.api.run.v1.ApplyPhase"> & {
    * @generated from field: google.protobuf.Timestamp finished_at = 7;
    */
   finishedAt?: Timestamp | undefined;
+
+  /**
+   * @generated from field: admiral.common.v1.ActorRef applied_by = 4;
+   */
+  appliedBy?: ActorRef | undefined;
 
   /**
    * Set when a partial apply was accepted as the environment's new state.
@@ -520,15 +547,6 @@ export type ApplyPhase = Message<"admiral.api.run.v1.ApplyPhase"> & {
    * @generated from field: google.protobuf.Timestamp accepted_at = 10;
    */
   acceptedAt?: Timestamp | undefined;
-
-  /**
-   * The components the reviewed plan deferred, planned by the apply once what
-   * each waited on had applied. Each names its changes and plan file as a
-   * plan does; `GetRunPlanDiff` carries their diffs beside the reviewed ones.
-   *
-   * @generated from field: repeated admiral.api.agent.v1.ComponentPlan planned = 12;
-   */
-  planned: ComponentPlan[];
 };
 
 /**
@@ -556,14 +574,14 @@ export type RunJob = Message<"admiral.api.run.v1.RunJob"> & {
   components: string[];
 
   /**
-   * @generated from field: string assignment_id = 3;
-   */
-  assignmentId: string;
-
-  /**
    * @generated from field: string agent_id = 4;
    */
   agentId: string;
+
+  /**
+   * @generated from field: string assignment_id = 3;
+   */
+  assignmentId: string;
 
   /**
    * Where the job stands, and why it waits while QUEUED.
@@ -602,9 +620,11 @@ export type ComponentApply = Message<"admiral.api.run.v1.ComponentApply"> & {
   status: ComponentApply_Status;
 
   /**
-   * @generated from field: string message = 3;
+   * Why the component's apply failed, when it did.
+   *
+   * @generated from field: string status_reason = 3;
    */
-  message: string;
+  statusReason: string;
 };
 
 /**
@@ -623,34 +643,34 @@ export enum ComponentApply_Status {
   /**
    * @generated from enum value: STATUS_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  STATUS_UNSPECIFIED = 0,
 
   /**
    * Not reached yet.
    *
-   * @generated from enum value: STATUS_QUEUED = 1;
+   * @generated from enum value: QUEUED = 1;
    */
   QUEUED = 1,
 
   /**
-   * @generated from enum value: STATUS_APPLYING = 2;
+   * @generated from enum value: APPLYING = 2;
    */
   APPLYING = 2,
 
   /**
-   * @generated from enum value: STATUS_SUCCEEDED = 3;
+   * @generated from enum value: SUCCEEDED = 3;
    */
   SUCCEEDED = 3,
 
   /**
-   * @generated from enum value: STATUS_FAILED = 4;
+   * @generated from enum value: FAILED = 4;
    */
   FAILED = 4,
 
   /**
    * Not attempted: the apply stopped before reaching it.
    *
-   * @generated from enum value: STATUS_SKIPPED = 5;
+   * @generated from enum value: SKIPPED = 5;
    */
   SKIPPED = 5,
 
@@ -658,14 +678,14 @@ export enum ComponentApply_Status {
    * The apply ended without a report, so whether this component changed is
    * not known.
    *
-   * @generated from enum value: STATUS_UNKNOWN = 6;
+   * @generated from enum value: UNKNOWN = 6;
    */
   UNKNOWN = 6,
 
   /**
    * Every object was written, and it did not become healthy. It landed.
    *
-   * @generated from enum value: STATUS_UNHEALTHY = 7;
+   * @generated from enum value: UNHEALTHY = 7;
    */
   UNHEALTHY = 7,
 }
@@ -688,26 +708,27 @@ export type Approval = Message<"admiral.api.run.v1.Approval"> & {
   planDigest: string;
 
   /**
-   * @generated from field: admiral.common.v1.ActorRef approved_by = 2;
-   */
-  approvedBy?: ActorRef | undefined;
-
-  /**
    * @generated from field: string reason = 4;
    */
   reason: string;
 
   /**
-   * @generated from field: google.protobuf.Timestamp approved_at = 5;
-   */
-  approvedAt?: Timestamp | undefined;
-
-  /**
-   * The run it was given on, when it was carried from an earlier run.
+   * The uid of the run it was given on, when it was carried from an earlier
+   * run.
    *
    * @generated from field: string carried_from_run_id = 6;
    */
   carriedFromRunId: string;
+
+  /**
+   * @generated from field: admiral.common.v1.ActorRef approved_by = 2;
+   */
+  approvedBy?: ActorRef | undefined;
+
+  /**
+   * @generated from field: google.protobuf.Timestamp approved_at = 5;
+   */
+  approvedAt?: Timestamp | undefined;
 };
 
 /**
@@ -724,12 +745,14 @@ export const ApprovalSchema: GenMessage<Approval> = /*@__PURE__*/
  */
 export type CreateRunRequest = Message<"admiral.api.run.v1.CreateRunRequest"> & {
   /**
-   * The environment, for a desired run. A revision's run takes its
-   * environment from the change set.
+   * The environment to run in,
+   * `projects/{project}/environments/{environment}`, by its id or its uid.
+   * `-` may stand for the project. A revision's run names the environment of
+   * the revision's change set.
    *
-   * @generated from field: string environment_id = 1;
+   * @generated from field: string parent = 1;
    */
-  environmentId: string;
+  parent: string;
 
   /**
    * The run to start: its `revision_id`, or `desired` with a mode.
@@ -737,6 +760,16 @@ export type CreateRunRequest = Message<"admiral.api.run.v1.CreateRunRequest"> & 
    * @generated from field: admiral.api.run.v1.Run run = 2;
    */
   run?: Run | undefined;
+
+  /**
+   * A UUID the client generates once per create and sends again on every
+   * retry. A repeat within 24 hours returns the first result and creates
+   * nothing. The same id with a different request is refused with
+   * INVALID_ARGUMENT. Without one, every call creates.
+   *
+   * @generated from field: string request_id = 3;
+   */
+  requestId: string;
 };
 
 /**
@@ -768,9 +801,11 @@ export const CreateRunResponseSchema: GenMessage<CreateRunResponse> = /*@__PURE_
  */
 export type GetRunRequest = Message<"admiral.api.run.v1.GetRunRequest"> & {
   /**
-   * @generated from field: string run_id = 1;
+   * The run's name. `-` may stand for the project and the environment.
+   *
+   * @generated from field: string name = 1;
    */
-  runId: string;
+  name: string;
 };
 
 /**
@@ -802,31 +837,44 @@ export const GetRunResponseSchema: GenMessage<GetRunResponse> = /*@__PURE__*/
  */
 export type ListRunsRequest = Message<"admiral.api.run.v1.ListRunsRequest"> & {
   /**
-   * Filter expression to narrow results. Uses the Admiral filter DSL.
+   * The environment whose runs to list,
+   * `projects/{project}/environments/{environment}`. `-` reads across
+   * parents: `projects/payments-api/environments/-` lists the runs of every
+   * environment in the project, and `projects/-/environments/-` the runs of
+   * every environment the caller can read.
    *
-   * Filterable fields:
-   *   - `id`: runs by id, for fetching several at once (`field['id'] IN [...]`).
-   *   - `environment_id`: runs of one environment.
-   *   - `change_set_id`: runs of one change set.
-   *   - `status`: filter by run status.
-   *   - `kind`: `change_set`, `drift_check` or `reapply`, which is what
-   *     started the run (a revision, or `desired` with its mode).
-   *
-   * Example: `field['environment_id'] = 'env-7q2k9m4x8p1c' AND field['kind'] = 'change_set'`
-   *
-   * @generated from field: string filter = 1;
+   * @generated from field: string parent = 4;
    */
-  filter: string;
+  parent: string;
 
   /**
+   * Maximum number of runs to return per page. Defaults to 50 when omitted
+   * or 0; must not exceed 100.
+   *
    * @generated from field: int32 page_size = 2;
    */
   pageSize: number;
 
   /**
+   * Opaque pagination token from a previous response.
+   *
    * @generated from field: string page_token = 3;
    */
   pageToken: string;
+
+  /**
+   * An AIP-160 filter expression. Filterable fields:
+   *   - `uid`: runs by uid, for fetching several at once.
+   *   - `change_set_id`: the runs of one change set.
+   *   - `status`: the run's status, such as `PLANNED`.
+   *   - `kind`: `"change_set"`, `"drift_check"` or `"reapply"`, which is
+   *     what started the run (a revision, or `desired` with its mode).
+   *
+   * Example: `status = PLANNED AND kind = "change_set"`
+   *
+   * @generated from field: string filter = 1;
+   */
+  filter: string;
 };
 
 /**
@@ -863,9 +911,11 @@ export const ListRunsResponseSchema: GenMessage<ListRunsResponse> = /*@__PURE__*
  */
 export type ApproveRunRequest = Message<"admiral.api.run.v1.ApproveRunRequest"> & {
   /**
-   * @generated from field: string run_id = 1;
+   * The run's name. `-` may stand for the project and the environment.
+   *
+   * @generated from field: string name = 1;
    */
-  runId: string;
+  name: string;
 
   /**
    * The plan being approved; refused unless it is the run's plan.
@@ -911,9 +961,11 @@ export const ApproveRunResponseSchema: GenMessage<ApproveRunResponse> = /*@__PUR
  */
 export type ApplyRunRequest = Message<"admiral.api.run.v1.ApplyRunRequest"> & {
   /**
-   * @generated from field: string run_id = 1;
+   * The run's name. `-` may stand for the project and the environment.
+   *
+   * @generated from field: string name = 1;
    */
-  runId: string;
+  name: string;
 
   /**
    * The plan being applied; refused unless it is the run's plan.
@@ -952,11 +1004,15 @@ export const ApplyRunResponseSchema: GenMessage<ApplyRunResponse> = /*@__PURE__*
  */
 export type AcceptRunRequest = Message<"admiral.api.run.v1.AcceptRunRequest"> & {
   /**
-   * @generated from field: string run_id = 1;
+   * The run's name. `-` may stand for the project and the environment.
+   *
+   * @generated from field: string name = 1;
    */
-  runId: string;
+  name: string;
 
   /**
+   * Why the partial apply is taken as the environment's new state.
+   *
    * @generated from field: string reason = 2;
    */
   reason: string;
@@ -991,9 +1047,11 @@ export const AcceptRunResponseSchema: GenMessage<AcceptRunResponse> = /*@__PURE_
  */
 export type CancelRunRequest = Message<"admiral.api.run.v1.CancelRunRequest"> & {
   /**
-   * @generated from field: string run_id = 1;
+   * The run's name. `-` may stand for the project and the environment.
+   *
+   * @generated from field: string name = 1;
    */
-  runId: string;
+  name: string;
 };
 
 /**
@@ -1025,9 +1083,13 @@ export const CancelRunResponseSchema: GenMessage<CancelRunResponse> = /*@__PURE_
  */
 export type GetRunPlanDiffRequest = Message<"admiral.api.run.v1.GetRunPlanDiffRequest"> & {
   /**
-   * @generated from field: string run_id = 1;
+   * The plan diff's name,
+   * `projects/{project}/environments/{environment}/runs/{run}/planDiff`.
+   * `-` may stand for the project and the environment.
+   *
+   * @generated from field: string name = 1;
    */
-  runId: string;
+  name: string;
 };
 
 /**
@@ -1068,16 +1130,24 @@ export const GetRunPlanDiffResponseSchema: GenMessage<GetRunPlanDiffResponse> = 
  * Every plan is a new run, so a change set's runs are the history of how it
  * reached what was approved.
  *
+ * A run's name is `projects/{project}/environments/{environment}/runs/{run}`,
+ * such as `projects/payments-api/environments/dev/runs/run-01jh2c8v5n4r`.
+ * The last segment is the run's uid. Because a uid is unique, `-` may stand
+ * for the project and the environment when a run is addressed, as in
+ * `projects/-/environments/-/runs/run-01jh2c8v5n4r`.
+ *
  * @generated from service admiral.api.run.v1.RunAPI
  */
 export const RunAPI: GenService<{
   /**
-   * CreateRun starts a run. For a change set revision it prepares the
-   * revision if needed, then plans it. For what is desired it checks for
-   * drift or plans a reapply.
+   * CreateRun starts a run in the environment named by `parent`. For a
+   * change set revision it prepares the revision if needed, then plans it.
+   * For what is desired it checks for drift or plans a reapply.
    *
-   * FAILED_PRECONDITION when the revision is not its change set's head, or
-   * the change set is not open.
+   *   - NOT_FOUND when the environment or the revision does not exist.
+   *   - INVALID_ARGUMENT when the revision belongs to another environment.
+   *   - FAILED_PRECONDITION when the revision is not its change set's head,
+   *     or the change set is not open.
    *
    * Scope: `run:write`
    *
@@ -1092,6 +1162,8 @@ export const RunAPI: GenService<{
    * GetRun returns a run: where it is, its plan and apply phases, and its
    * approvals.
    *
+   *   - NOT_FOUND when no run has that name.
+   *
    * Scope: `run:read`
    *
    * @generated from rpc admiral.api.run.v1.RunAPI.GetRun
@@ -1102,8 +1174,8 @@ export const RunAPI: GenService<{
     output: typeof GetRunResponseSchema;
   },
   /**
-   * ListRuns lists runs, newest first. Without a `kind` in the filter it
-   * lists change set runs.
+   * ListRuns lists the runs of an environment, newest first. Without a
+   * `kind` in the filter it lists change set runs.
    *
    * Scope: `run:read`
    *
@@ -1123,8 +1195,9 @@ export const RunAPI: GenService<{
    * resource the same action and the same new value for each attribute the
    * apply changes.
    *
-   * FAILED_PRECONDITION when `plan_digest` is not the run's plan, or the run
-   * is not PLANNED.
+   *   - NOT_FOUND when no run has that name.
+   *   - FAILED_PRECONDITION when `plan_digest` is not the run's plan, or the
+   *     run is not PLANNED.
    *
    * Scope: `run:write`
    *
@@ -1142,9 +1215,10 @@ export const RunAPI: GenService<{
    * checked by digest, and the engine refuses a saved plan once the state has
    * moved.
    *
-   * FAILED_PRECONDITION when the run is not PLANNED, an approval in
-   * `required_approval` is missing, the change set is behind, the environment is held, or the run is a
-   * drift check.
+   *   - NOT_FOUND when no run has that name.
+   *   - FAILED_PRECONDITION when the run is not PLANNED, an approval in
+   *     `required_approval` is missing, the change set is behind, the
+   *     environment is held, or the run is a drift check.
    *
    * Scope: `run:apply`
    *
@@ -1160,6 +1234,10 @@ export const RunAPI: GenService<{
    * releases the hold. It is recorded with its reason, and a change set run's
    * change set becomes APPLIED.
    *
+   *   - NOT_FOUND when no run has that name.
+   *   - FAILED_PRECONDITION when the run's change set does not hold its
+   *     environment, or the change set is applying again.
+   *
    * Scope: `run:apply`
    *
    * @generated from rpc admiral.api.run.v1.RunAPI.AcceptRun
@@ -1173,6 +1251,9 @@ export const RunAPI: GenService<{
    * CancelRun stops a run that is preparing, queued, planning or applying.
    * An apply already changing the environment stops at the next component
    * and ends PARTIAL.
+   *
+   *   - NOT_FOUND when no run has that name.
+   *   - FAILED_PRECONDITION when the run has finished applying.
    *
    * Scope: `run:write`
    *
@@ -1188,8 +1269,10 @@ export const RunAPI: GenService<{
    * drift and errors. The agent redacts every value the component marks
    * sensitive before it uploads: a Kubernetes Secret's `data` and
    * `stringData`, a Terraform value declared `sensitive`. A failed plan's
-   * diff holds its errors, every one it found. FAILED_PRECONDITION until the
-   * plan has finished.
+   * diff holds its errors, every one it found.
+   *
+   *   - NOT_FOUND when no run has that name.
+   *   - FAILED_PRECONDITION until the plan has finished.
    *
    * Scope: `run:read`
    *

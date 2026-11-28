@@ -9,6 +9,7 @@ import { file_buf_validate_validate } from "../../../../buf/validate/validate_pb
 import { file_gnostic_openapi_v3_annotations } from "../../../../gnostic/openapi/v3/annotations_pb.js";
 import { file_google_api_annotations } from "../../../../google/api/annotations_pb.js";
 import { file_google_api_field_behavior } from "../../../../google/api/field_behavior_pb.js";
+import { file_google_api_resource } from "../../../../google/api/resource_pb.js";
 import type { FieldMask, Timestamp } from "@bufbuild/protobuf/wkt";
 import { file_google_protobuf_field_mask, file_google_protobuf_timestamp } from "@bufbuild/protobuf/wkt";
 import type { Message } from "@bufbuild/protobuf";
@@ -17,7 +18,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/organization/v1/organization.proto.
  */
 export const file_admiral_api_organization_v1_organization: GenFile = /*@__PURE__*/
-  fileDesc("Ci5hZG1pcmFsL2FwaS9vcmdhbml6YXRpb24vdjEvb3JnYW5pemF0aW9uLnByb3RvEhthZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEi9wMKDE9yZ2FuaXphdGlvbhIoCgJpZBgBIAEoCUIc4EEDukgW2AEBchEyD15vcmctWzAtOWEtel0rJBIRCgRzbHVnGAIgASgJQgPgQQMSHgoMZGlzcGxheV9uYW1lGAMgASgJQgi6SAVyAxiAAhJFCgZzdGF0dXMYBCABKA4yMC5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuT3JnYW5pemF0aW9uLlN0YXR1c0ID4EEDEhwKCmF2YXRhcl91cmwYCCABKAlCA+BBA0gAiAEBEjMKCmNyZWF0ZWRfYXQYBiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSMwoKdXBkYXRlZF9hdBgHIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAyJfCgZTdGF0dXMSFgoSU1RBVFVTX1VOU1BFQ0lGSUVEEAASEQoNU1RBVFVTX0FDVElWRRACEhQKEFNUQVRVU19TVVNQRU5ERUQQAyIECAEQASoOU1RBVFVTX1BFTkRJTkdCDQoLX2F2YXRhcl91cmxKBAgFEAZKBAgJEApKBAgKEAtSBmxhYmVsc1IWc291cmNlX2NyZWF0aW9uX3BvbGljeVIZY29tcG9uZW50X2NyZWF0aW9uX3BvbGljeSIYChZHZXRPcmdhbml6YXRpb25SZXF1ZXN0IloKF0dldE9yZ2FuaXphdGlvblJlc3BvbnNlEj8KDG9yZ2FuaXphdGlvbhgBIAEoCzIpLmFkbWlyYWwuYXBpLm9yZ2FuaXphdGlvbi52MS5Pcmdhbml6YXRpb24iugEKGVVwZGF0ZU9yZ2FuaXphdGlvblJlcXVlc3QSSgoMb3JnYW5pemF0aW9uGAQgASgLMikuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLk9yZ2FuaXphdGlvbkIJ4EECukgDyAEBEi8KC3VwZGF0ZV9tYXNrGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFza0oECAEQAkoECAIQA1IMZGlzcGxheV9uYW1lUgZsYWJlbHMiXQoaVXBkYXRlT3JnYW5pemF0aW9uUmVzcG9uc2USPwoMb3JnYW5pemF0aW9uGAEgASgLMikuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLk9yZ2FuaXphdGlvbjLfAwoPT3JnYW5pemF0aW9uQVBJEtwBCg9HZXRPcmdhbml6YXRpb24SMy5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuR2V0T3JnYW5pemF0aW9uUmVxdWVzdBo0LmFkbWlyYWwuYXBpLm9yZ2FuaXphdGlvbi52MS5HZXRPcmdhbml6YXRpb25SZXNwb25zZSJeukcsCgxPcmdhbml6YXRpb24SHEdldCB0aGUgY3VycmVudCBvcmdhbml6YXRpb26ilyQTChFvcmdhbml6YXRpb246cmVhZILT5JMCEhIQL3YxL29yZ2FuaXphdGlvbhLsAQoSVXBkYXRlT3JnYW5pemF0aW9uEjYuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLlVwZGF0ZU9yZ2FuaXphdGlvblJlcXVlc3QaNy5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuVXBkYXRlT3JnYW5pemF0aW9uUmVzcG9uc2UiZbpHLwoMT3JnYW5pemF0aW9uEh9VcGRhdGUgdGhlIGN1cnJlbnQgb3JnYW5pemF0aW9uopckFAoSb3JnYW5pemF0aW9uOndyaXRlgtPkkwIVOgEqMhAvdjEvb3JnYW5pemF0aW9uQocCCh9jb20uYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxQhFPcmdhbml6YXRpb25Qcm90b1ABWkJnby5hZG1pcmFsLmlvL3Nkay9wcm90by9hZG1pcmFsL2FwaS9vcmdhbml6YXRpb24vdjE7b3JnYW5pemF0aW9udjGiAgNBQU+qAhtBZG1pcmFsLkFwaS5Pcmdhbml6YXRpb24uVjHKAhtBZG1pcmFsXEFwaVxPcmdhbml6YXRpb25cVjHiAidBZG1pcmFsXEFwaVxPcmdhbml6YXRpb25cVjFcR1BCTWV0YWRhdGHqAh5BZG1pcmFsOjpBcGk6Ok9yZ2FuaXphdGlvbjo6VjFiBnByb3RvMw", [file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_protobuf_field_mask, file_google_protobuf_timestamp]);
+  fileDesc("Ci5hZG1pcmFsL2FwaS9vcmdhbml6YXRpb24vdjEvb3JnYW5pemF0aW9uLnByb3RvEhthZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEiiAUKDE9yZ2FuaXphdGlvbhJKCgRuYW1lGAIgASgJQjzgQQi6SDbYAQFyMTIvXm9yZ2FuaXphdGlvbnMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSKQoDdWlkGAEgASgJQhzgQQO6SBbYAQFyETIPXm9yZy1bMC05YS16XSskEh4KDGRpc3BsYXlfbmFtZRgDIAEoCUIIukgFcgMYgAISHAoKYXZhdGFyX3VybBgIIAEoCUID4EEDSACIAQESRQoGc3RhdHVzGAQgASgOMjAuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLk9yZ2FuaXphdGlvbi5TdGF0dXNCA+BBAxIRCgRldGFnGAsgASgJQgPgQQMSMwoKY3JlYXRlZF9hdBgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxIzCgp1cGRhdGVkX2F0GAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDIkoKBlN0YXR1cxIWChJTVEFUVVNfVU5TUEVDSUZJRUQQABIKCgZBQ1RJVkUQAhINCglTVVNQRU5ERUQQAyIECAEQASoHUEVORElORzpX6kFUChdhZG1pcmFsLmlvL09yZ2FuaXphdGlvbhIcb3JnYW5pemF0aW9ucy97b3JnYW5pemF0aW9ufSoNb3JnYW5pemF0aW9uczIMb3JnYW5pemF0aW9uQg0KC19hdmF0YXJfdXJsSgQIBRAGSgQICRAKSgQIChALUgZsYWJlbHNSFnNvdXJjZV9jcmVhdGlvbl9wb2xpY3lSGWNvbXBvbmVudF9jcmVhdGlvbl9wb2xpY3kiGAoWR2V0T3JnYW5pemF0aW9uUmVxdWVzdCJaChdHZXRPcmdhbml6YXRpb25SZXNwb25zZRI/Cgxvcmdhbml6YXRpb24YASABKAsyKS5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuT3JnYW5pemF0aW9uIroBChlVcGRhdGVPcmdhbml6YXRpb25SZXF1ZXN0EkoKDG9yZ2FuaXphdGlvbhgEIAEoCzIpLmFkbWlyYWwuYXBpLm9yZ2FuaXphdGlvbi52MS5Pcmdhbml6YXRpb25CCeBBArpIA8gBARIvCgt1cGRhdGVfbWFzaxgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2tKBAgBEAJKBAgCEANSDGRpc3BsYXlfbmFtZVIGbGFiZWxzIl0KGlVwZGF0ZU9yZ2FuaXphdGlvblJlc3BvbnNlEj8KDG9yZ2FuaXphdGlvbhgBIAEoCzIpLmFkbWlyYWwuYXBpLm9yZ2FuaXphdGlvbi52MS5Pcmdhbml6YXRpb24y6gMKD09yZ2FuaXphdGlvbkFQSRLcAQoPR2V0T3JnYW5pemF0aW9uEjMuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLkdldE9yZ2FuaXphdGlvblJlcXVlc3QaNC5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuR2V0T3JnYW5pemF0aW9uUmVzcG9uc2UiXrpHLAoMT3JnYW5pemF0aW9uEhxHZXQgdGhlIGN1cnJlbnQgb3JnYW5pemF0aW9uopckEwoRb3JnYW5pemF0aW9uOnJlYWSC0+STAhISEC92MS9vcmdhbml6YXRpb24S9wEKElVwZGF0ZU9yZ2FuaXphdGlvbhI2LmFkbWlyYWwuYXBpLm9yZ2FuaXphdGlvbi52MS5VcGRhdGVPcmdhbml6YXRpb25SZXF1ZXN0GjcuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLlVwZGF0ZU9yZ2FuaXphdGlvblJlc3BvbnNlInC6Ry8KDE9yZ2FuaXphdGlvbhIfVXBkYXRlIHRoZSBjdXJyZW50IG9yZ2FuaXphdGlvbqKXJBQKEm9yZ2FuaXphdGlvbjp3cml0ZYLT5JMCIDoMb3JnYW5pemF0aW9uMhAvdjEvb3JnYW5pemF0aW9uQocCCh9jb20uYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxQhFPcmdhbml6YXRpb25Qcm90b1ABWkJnby5hZG1pcmFsLmlvL3Nkay9wcm90by9hZG1pcmFsL2FwaS9vcmdhbml6YXRpb24vdjE7b3JnYW5pemF0aW9udjGiAgNBQU+qAhtBZG1pcmFsLkFwaS5Pcmdhbml6YXRpb24uVjHKAhtBZG1pcmFsXEFwaVxPcmdhbml6YXRpb25cVjHiAidBZG1pcmFsXEFwaVxPcmdhbml6YXRpb25cVjFcR1BCTWV0YWRhdGHqAh5BZG1pcmFsOjpBcGk6Ok9yZ2FuaXphdGlvbjo6VjFiBnByb3RvMw", [file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_field_mask, file_google_protobuf_timestamp]);
 
 /**
  * Organization is the account as its own members see it: its identity, its lifecycle
@@ -28,18 +29,20 @@ export const file_admiral_api_organization_v1_organization: GenFile = /*@__PURE_
  */
 export type Organization = Message<"admiral.api.organization.v1.Organization"> & {
   /**
-   * Unique identifier.
+   * The organization's name, `organizations/{organization}`, such as
+   * `organizations/acme`. Unique across Admiral and fixed at creation. Update
+   * ignores it, because it acts on the caller's own organization.
    *
-   * @generated from field: string id = 1;
+   * @generated from field: string name = 2;
    */
-  id: string;
+  name: string;
 
   /**
-   * URL-safe identifier, unique across Admiral. Fixed at creation.
+   * `org-` and twelve base36 characters. Never changes and is never reused.
    *
-   * @generated from field: string slug = 2;
+   * @generated from field: string uid = 1;
    */
-  slug: string;
+  uid: string;
 
   /**
    * Human-readable name.
@@ -49,6 +52,14 @@ export type Organization = Message<"admiral.api.organization.v1.Organization"> &
   displayName: string;
 
   /**
+   * The organization's logo, shown on its sign-in page and in the console.
+   * Absent when none is set.
+   *
+   * @generated from field: optional string avatar_url = 8;
+   */
+  avatarUrl?: string | undefined;
+
+  /**
    * Lifecycle state.
    *
    * @generated from field: admiral.api.organization.v1.Organization.Status status = 4;
@@ -56,12 +67,12 @@ export type Organization = Message<"admiral.api.organization.v1.Organization"> &
   status: Organization_Status;
 
   /**
-   * The organization's logo, shown on its sign-in page and in the console.
-   * Absent when none is set.
+   * Changes whenever the organization does. Send it back on update to refuse
+   * the change if someone else changed the organization first.
    *
-   * @generated from field: optional string avatar_url = 8;
+   * @generated from field: string etag = 11;
    */
-  avatarUrl?: string | undefined;
+  etag: string;
 
   /**
    * @generated from field: google.protobuf.Timestamp created_at = 6;
@@ -93,19 +104,19 @@ export enum Organization_Status {
    *
    * @generated from enum value: STATUS_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  STATUS_UNSPECIFIED = 0,
 
   /**
    * Normal operation.
    *
-   * @generated from enum value: STATUS_ACTIVE = 2;
+   * @generated from enum value: ACTIVE = 2;
    */
   ACTIVE = 2,
 
   /**
    * Access is withheld, typically for billing or abuse. Data is retained.
    *
-   * @generated from enum value: STATUS_SUSPENDED = 3;
+   * @generated from enum value: SUSPENDED = 3;
    */
   SUSPENDED = 3,
 }
@@ -156,15 +167,15 @@ export const GetOrganizationResponseSchema: GenMessage<GetOrganizationResponse> 
 export type UpdateOrganizationRequest = Message<"admiral.api.organization.v1.UpdateOrganizationRequest"> & {
   /**
    * The organization with updated fields. Only fields named in `update_mask` are
-   * applied.
+   * applied. Its `etag`, when set, must match the organization's current one.
    *
    * @generated from field: admiral.api.organization.v1.Organization organization = 4;
    */
   organization?: Organization | undefined;
 
   /**
-   * The set of fields to update. Optional; if omitted, all populated fields
-   * are updated. Supported fields: `display_name`.
+   * The fields to update: `display_name`. Empty updates every field the
+   * request populates.
    *
    * @generated from field: google.protobuf.FieldMask update_mask = 3;
    */
@@ -207,6 +218,10 @@ export const UpdateOrganizationResponseSchema: GenMessage<UpdateOrganizationResp
  * their token, so there is no id to pass, none to get wrong, and no way to
  * name another organization.
  *
+ * An organization's name is `organizations/{organization}`, such as
+ * `organizations/acme`. The segment is the id the organization signs in
+ * under, and its `uid` never changes.
+ *
  * @generated from service admiral.api.organization.v1.OrganizationAPI
  */
 export const OrganizationAPI: GenService<{
@@ -225,9 +240,13 @@ export const OrganizationAPI: GenService<{
   /**
    * UpdateOrganization updates the caller's own organization's mutable settings.
    *
-   * Only `display_name` is mutable. `slug` is part of the account's identity
-   * and `status` is set by lifecycle operations, neither of which an
+   * Only `display_name` is mutable. The id in `name` is part of the account's
+   * identity and `status` is set by lifecycle operations, neither of which an
    * organization performs on itself. The logo is set in the console.
+   *
+   *   - INVALID_ARGUMENT when the mask names a field that can't be updated.
+   *   - ABORTED when `etag` is set and the organization changed since it was
+   *     read.
    *
    * Scope: `organization:write`
    *

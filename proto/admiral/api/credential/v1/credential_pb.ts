@@ -11,6 +11,7 @@ import { file_buf_validate_validate } from "../../../../buf/validate/validate_pb
 import { file_gnostic_openapi_v3_annotations } from "../../../../gnostic/openapi/v3/annotations_pb.js";
 import { file_google_api_annotations } from "../../../../google/api/annotations_pb.js";
 import { file_google_api_field_behavior } from "../../../../google/api/field_behavior_pb.js";
+import { file_google_api_resource } from "../../../../google/api/resource_pb.js";
 import type { FieldMask, Timestamp } from "@bufbuild/protobuf/wkt";
 import { file_google_protobuf_field_mask, file_google_protobuf_timestamp } from "@bufbuild/protobuf/wkt";
 import type { Message } from "@bufbuild/protobuf";
@@ -19,7 +20,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/credential/v1/credential.proto.
  */
 export const file_admiral_api_credential_v1_credential: GenFile = /*@__PURE__*/
-  fileDesc("CiphZG1pcmFsL2FwaS9jcmVkZW50aWFsL3YxL2NyZWRlbnRpYWwucHJvdG8SGWFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEiUAoKU1NIS2V5QXV0aBIhCgtwcml2YXRlX2tleRgBIAEoCUIM4EEEukgGcgQYgIABEh8KCnBhc3NwaHJhc2UYAiABKAlCC+BBBLpIBXIDGIAIIkgKCUJhc2ljQXV0aBIcCgh1c2VybmFtZRgBIAEoCUIKukgHcgUQARiAAhIdCghwYXNzd29yZBgCIAEoCUIL4EEEukgFcgMYgCAiLQoPQmVhcmVyVG9rZW5BdXRoEhoKBXRva2VuGAEgASgJQgvgQQS6SAVyAxiAICKOAQoNR2l0SHViQXBwQXV0aBIXCgZhcHBfaWQYASABKANCB7pIBCICIAASIAoPaW5zdGFsbGF0aW9uX2lkGAIgASgDQge6SAQiAiAAEiEKC3ByaXZhdGVfa2V5GAMgASgJQgzgQQS6SAZyBBiAgAESHwoHYXBpX3VybBgEIAEoCUIOukgL2AEBcgYYgASIAQEikQIKCkF1dGhDb25maWcSOAoHc3NoX2tleRgBIAEoCzIlLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuU1NIS2V5QXV0aEgAEjoKCmJhc2ljX2F1dGgYAiABKAsyJC5hZG1pcmFsLmFwaS5jcmVkZW50aWFsLnYxLkJhc2ljQXV0aEgAEkIKDGJlYXJlcl90b2tlbhgDIAEoCzIqLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQmVhcmVyVG9rZW5BdXRoSAASPgoKZ2l0aHViX2FwcBgEIAEoCzIoLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuR2l0SHViQXBwQXV0aEgAQgkKB3ZhcmlhbnQi6wYKCkNyZWRlbnRpYWwSKQoCaWQYASABKAlCHeBBA7pIF9gBAXISMhBeY3JlZC1bMC05YS16XSskEjoKBG5hbWUYAiABKAlCLLpIKXInEAEYPzIhXlthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEh0KC2Rlc2NyaXB0aW9uGAMgASgJQgi6SAVyAxiACBI9CgR0eXBlGAQgASgOMiouYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5DcmVkZW50aWFsLlR5cGVCA+BBBRI/CgthdXRoX2NvbmZpZxgFIAEoCzIlLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQXV0aENvbmZpZ0ID4EEEEloKBmxhYmVscxgGIAMoCzIxLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQ3JlZGVudGlhbC5MYWJlbHNFbnRyeUIXukgUmgEREEAiBnIEEAEYPyoFcgMYgAISNAoKY3JlYXRlZF9ieRgHIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmQgPgQQMSMwoKY3JlYXRlZF9hdBgIIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxIzCgp1cGRhdGVkX2F0GAkgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEoMBCg1hbGxvd2VkX2hvc3RzGAogAygJQmy6SGmSAWYQIBgBImByXhiOAjJZXlthLXowLTldKFthLXowLTktXXswLDYyfVthLXowLTldKT8oXC5bYS16MC05XShbYS16MC05LV17MCw2Mn1bYS16MC05XSk/KSooOlswLTldezEsNX0pPyQSNQoMbGFzdF91c2VkX2F0GAsgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDGi0KC0xhYmVsc0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgCIAEoCToCOAEibwoEVHlwZRIUChBUWVBFX1VOU1BFQ0lGSUVEEAASEAoMVFlQRV9TU0hfS0VZEAESEwoPVFlQRV9CQVNJQ19BVVRIEAISFQoRVFlQRV9CRUFSRVJfVE9LRU4QAxITCg9UWVBFX0dJVEhVQl9BUFAQBCLAAQoXQ3JlYXRlQ3JlZGVudGlhbFJlcXVlc3QSRAoKY3JlZGVudGlhbBgHIAEoCzIlLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQ3JlZGVudGlhbEIJ4EECukgDyAEBSgQIARACSgQIAhADSgQIAxAESgQIBBAFSgQIBRAGSgQIBhAHUgRuYW1lUgtkZXNjcmlwdGlvblIEdHlwZVILYXV0aF9jb25maWdSBmxhYmVsc1INYWxsb3dlZF9ob3N0cyJVChhDcmVhdGVDcmVkZW50aWFsUmVzcG9uc2USOQoKY3JlZGVudGlhbBgBIAEoCzIlLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQ3JlZGVudGlhbCJJChRHZXRDcmVkZW50aWFsUmVxdWVzdBIxCg1jcmVkZW50aWFsX2lkGAEgASgJQhrgQQK6SBRyEjIQXmNyZWQtWzAtOWEtel0rJCJSChVHZXRDcmVkZW50aWFsUmVzcG9uc2USOQoKY3JlZGVudGlhbBgBIAEoCzIlLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQ3JlZGVudGlhbCJwChZMaXN0Q3JlZGVudGlhbHNSZXF1ZXN0EhgKBmZpbHRlchgBIAEoCUIIukgFcgMYgAgSHAoJcGFnZV9zaXplGAIgASgFQgm6SAYaBBhkKAASEgoKcGFnZV90b2tlbhgDIAEoCUoECAQQBVIEdHlwZSJuChdMaXN0Q3JlZGVudGlhbHNSZXNwb25zZRI6CgtjcmVkZW50aWFscxgBIAMoCzIlLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQ3JlZGVudGlhbBIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkikAEKF1VwZGF0ZUNyZWRlbnRpYWxSZXF1ZXN0EkQKCmNyZWRlbnRpYWwYASABKAsyJS5hZG1pcmFsLmFwaS5jcmVkZW50aWFsLnYxLkNyZWRlbnRpYWxCCeBBArpIA8gBARIvCgt1cGRhdGVfbWFzaxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2siVQoYVXBkYXRlQ3JlZGVudGlhbFJlc3BvbnNlEjkKCmNyZWRlbnRpYWwYASABKAsyJS5hZG1pcmFsLmFwaS5jcmVkZW50aWFsLnYxLkNyZWRlbnRpYWwiTAoXRGVsZXRlQ3JlZGVudGlhbFJlcXVlc3QSMQoNY3JlZGVudGlhbF9pZBgBIAEoCUIa4EECukgUchIyEF5jcmVkLVswLTlhLXpdKyQiGgoYRGVsZXRlQ3JlZGVudGlhbFJlc3BvbnNlMssICg1DcmVkZW50aWFsQVBJEtIBChBDcmVhdGVDcmVkZW50aWFsEjIuYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5DcmVhdGVDcmVkZW50aWFsUmVxdWVzdBozLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQ3JlYXRlQ3JlZGVudGlhbFJlc3BvbnNlIlW6RyIKC0NyZWRlbnRpYWxzEhNDcmVhdGUgYSBjcmVkZW50aWFsopckEgoQY3JlZGVudGlhbDp3cml0ZYLT5JMCFDoBKiIPL3YxL2NyZWRlbnRpYWxzEtIBCg1HZXRDcmVkZW50aWFsEi8uYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5HZXRDcmVkZW50aWFsUmVxdWVzdBowLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuR2V0Q3JlZGVudGlhbFJlc3BvbnNlIl66Rx8KC0NyZWRlbnRpYWxzEhBHZXQgYSBjcmVkZW50aWFsopckEQoPY3JlZGVudGlhbDpyZWFkgtPkkwIhEh8vdjEvY3JlZGVudGlhbHMve2NyZWRlbnRpYWxfaWR9EsgBCg9MaXN0Q3JlZGVudGlhbHMSMS5hZG1pcmFsLmFwaS5jcmVkZW50aWFsLnYxLkxpc3RDcmVkZW50aWFsc1JlcXVlc3QaMi5hZG1pcmFsLmFwaS5jcmVkZW50aWFsLnYxLkxpc3RDcmVkZW50aWFsc1Jlc3BvbnNlIk66Rx8KC0NyZWRlbnRpYWxzEhBMaXN0IGNyZWRlbnRpYWxzopckEQoPY3JlZGVudGlhbDpyZWFkgtPkkwIREg8vdjEvY3JlZGVudGlhbHMS4gEKEFVwZGF0ZUNyZWRlbnRpYWwSMi5hZG1pcmFsLmFwaS5jcmVkZW50aWFsLnYxLlVwZGF0ZUNyZWRlbnRpYWxSZXF1ZXN0GjMuYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5VcGRhdGVDcmVkZW50aWFsUmVzcG9uc2UiZbpHIgoLQ3JlZGVudGlhbHMSE1VwZGF0ZSBhIGNyZWRlbnRpYWyilyQSChBjcmVkZW50aWFsOndyaXRlgtPkkwIkOgEqMh8vdjEvY3JlZGVudGlhbHMve2NyZWRlbnRpYWwuaWR9Et8BChBEZWxldGVDcmVkZW50aWFsEjIuYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5EZWxldGVDcmVkZW50aWFsUmVxdWVzdBozLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuRGVsZXRlQ3JlZGVudGlhbFJlc3BvbnNlImK6RyIKC0NyZWRlbnRpYWxzEhNEZWxldGUgYSBjcmVkZW50aWFsopckEgoQY3JlZGVudGlhbDp3cml0ZYLT5JMCISofL3YxL2NyZWRlbnRpYWxzL3tjcmVkZW50aWFsX2lkfUL3AQodY29tLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjFCD0NyZWRlbnRpYWxQcm90b1ABWj5nby5hZG1pcmFsLmlvL3Nkay9wcm90by9hZG1pcmFsL2FwaS9jcmVkZW50aWFsL3YxO2NyZWRlbnRpYWx2MaICA0FBQ6oCGUFkbWlyYWwuQXBpLkNyZWRlbnRpYWwuVjHKAhlBZG1pcmFsXEFwaVxDcmVkZW50aWFsXFYx4gIlQWRtaXJhbFxBcGlcQ3JlZGVudGlhbFxWMVxHUEJNZXRhZGF0YeoCHEFkbWlyYWw6OkFwaTo6Q3JlZGVudGlhbDo6VjFiBnByb3RvMw", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_protobuf_field_mask, file_google_protobuf_timestamp]);
+  fileDesc("CiphZG1pcmFsL2FwaS9jcmVkZW50aWFsL3YxL2NyZWRlbnRpYWwucHJvdG8SGWFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEiUAoKU1NIS2V5QXV0aBIhCgtwcml2YXRlX2tleRgBIAEoCUIM4EEEukgGcgQYgIABEh8KCnBhc3NwaHJhc2UYAiABKAlCC+BBBLpIBXIDGIAIIkgKCUJhc2ljQXV0aBIcCgh1c2VybmFtZRgBIAEoCUIKukgHcgUQARiAAhIdCghwYXNzd29yZBgCIAEoCUIL4EEEukgFcgMYgCAiLQoPQmVhcmVyVG9rZW5BdXRoEhoKBXRva2VuGAEgASgJQgvgQQS6SAVyAxiAICKOAQoNR2l0SHViQXBwQXV0aBIXCgZhcHBfaWQYASABKANCB7pIBCICIAASIAoPaW5zdGFsbGF0aW9uX2lkGAIgASgDQge6SAQiAiAAEiEKC3ByaXZhdGVfa2V5GAMgASgJQgzgQQS6SAZyBBiAgAESHwoHYXBpX3VybBgEIAEoCUIOukgL2AEBcgYYgASIAQEikQIKCkF1dGhDb25maWcSOAoHc3NoX2tleRgBIAEoCzIlLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuU1NIS2V5QXV0aEgAEjoKCmJhc2ljX2F1dGgYAiABKAsyJC5hZG1pcmFsLmFwaS5jcmVkZW50aWFsLnYxLkJhc2ljQXV0aEgAEkIKDGJlYXJlcl90b2tlbhgDIAEoCzIqLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQmVhcmVyVG9rZW5BdXRoSAASPgoKZ2l0aHViX2FwcBgEIAEoCzIoLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuR2l0SHViQXBwQXV0aEgAQgkKB3ZhcmlhbnQi/gcKCkNyZWRlbnRpYWwSSAoEbmFtZRgCIAEoCUI64EEIukg02AEBci8yLV5jcmVkZW50aWFscy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIqCgN1aWQYASABKAlCHeBBA7pIF9gBAXISMhBeY3JlZC1bMC05YS16XSskEiMKDGRpc3BsYXlfbmFtZRgMIAEoCUIIukgFcgMYgAFIAIgBARIdCgtkZXNjcmlwdGlvbhgDIAEoCUIIukgFcgMYgAgSWgoGbGFiZWxzGAYgAygLMjEuYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5DcmVkZW50aWFsLkxhYmVsc0VudHJ5Qhe6SBSaAREQQCIGcgQQARg/KgVyAxiAAhI9CgR0eXBlGAQgASgOMiouYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5DcmVkZW50aWFsLlR5cGVCA+BBBRI/CgthdXRoX2NvbmZpZxgFIAEoCzIlLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQXV0aENvbmZpZ0ID4EEEEoMBCg1hbGxvd2VkX2hvc3RzGAogAygJQmy6SGmSAWYQIBgBImByXhiOAjJZXlthLXowLTldKFthLXowLTktXXswLDYyfVthLXowLTldKT8oXC5bYS16MC05XShbYS16MC05LV17MCw2Mn1bYS16MC05XSk/KSooOlswLTldezEsNX0pPyQSNQoMbGFzdF91c2VkX2F0GAsgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEhEKBGV0YWcYDSABKAlCA+BBAxI0CgpjcmVhdGVkX2J5GAcgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxIzCgpjcmVhdGVkX2F0GAggASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnVwZGF0ZWRfYXQYCSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMaLQoLTGFiZWxzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ASJbCgRUeXBlEhQKEFRZUEVfVU5TUEVDSUZJRUQQABILCgdTU0hfS0VZEAESDgoKQkFTSUNfQVVUSBACEhAKDEJFQVJFUl9UT0tFThADEg4KCkdJVEhVQl9BUFAQBDpN6kFKChVhZG1pcmFsLmlvL0NyZWRlbnRpYWwSGGNyZWRlbnRpYWxzL3tjcmVkZW50aWFsfSoLY3JlZGVudGlhbHMyCmNyZWRlbnRpYWxCDwoNX2Rpc3BsYXlfbmFtZSKOBAoXQ3JlYXRlQ3JlZGVudGlhbFJlcXVlc3QSuQEKDWNyZWRlbnRpYWxfaWQYCCABKAlCoQHgQQK6SJoBugFuChVjcmVkZW50aWFsX2lkLm5vdF91aWQSL2EgY3JlZGVudGlhbCBpZCBtYXkgbm90IGhhdmUgdGhlIHNoYXBlIG9mIGEgdWlkGiQhdGhpcy5tYXRjaGVzKCdeY3JlZC1bMC05YS16XXsxMn0kJylyJxABGD8yIV5bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBJECgpjcmVkZW50aWFsGAcgASgLMiUuYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5DcmVkZW50aWFsQgngQQK6SAPIAQESjwEKCnJlcXVlc3RfaWQYCSABKAlCe+BBAbpIdboBagoTcmVxdWVzdF9pZC5ub3RfemVybxIjcmVxdWVzdF9pZCBtYXkgbm90IGJlIHRoZSB6ZXJvIFVVSUQaLnRoaXMgIT0gJzAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCfYAQFyA7ABAUoECAEQAkoECAIQA0oECAMQBEoECAQQBUoECAUQBkoECAYQB1IEbmFtZVILZGVzY3JpcHRpb25SBHR5cGVSC2F1dGhfY29uZmlnUgZsYWJlbHNSDWFsbG93ZWRfaG9zdHMiVQoYQ3JlYXRlQ3JlZGVudGlhbFJlc3BvbnNlEjkKCmNyZWRlbnRpYWwYASABKAsyJS5hZG1pcmFsLmFwaS5jcmVkZW50aWFsLnYxLkNyZWRlbnRpYWwidwoUR2V0Q3JlZGVudGlhbFJlcXVlc3QSXwoEbmFtZRgBIAEoCUJR4EEC+kEXChVhZG1pcmFsLmlvL0NyZWRlbnRpYWy6SDFyLzItXmNyZWRlbnRpYWxzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kIlIKFUdldENyZWRlbnRpYWxSZXNwb25zZRI5CgpjcmVkZW50aWFsGAEgASgLMiUuYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5DcmVkZW50aWFsInAKFkxpc3RDcmVkZW50aWFsc1JlcXVlc3QSHAoJcGFnZV9zaXplGAIgASgFQgm6SAYaBBhkKAASEgoKcGFnZV90b2tlbhgDIAEoCRIYCgZmaWx0ZXIYASABKAlCCLpIBXIDGIAgSgQIBBAFUgR0eXBlIm4KF0xpc3RDcmVkZW50aWFsc1Jlc3BvbnNlEjoKC2NyZWRlbnRpYWxzGAEgAygLMiUuYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5DcmVkZW50aWFsEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSKQAQoXVXBkYXRlQ3JlZGVudGlhbFJlcXVlc3QSRAoKY3JlZGVudGlhbBgBIAEoCzIlLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQ3JlZGVudGlhbEIJ4EECukgDyAEBEi8KC3VwZGF0ZV9tYXNrGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFzayJVChhVcGRhdGVDcmVkZW50aWFsUmVzcG9uc2USOQoKY3JlZGVudGlhbBgBIAEoCzIlLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQ3JlZGVudGlhbCLEAgoXUmVuYW1lQ3JlZGVudGlhbFJlcXVlc3QSXwoEbmFtZRgBIAEoCUJR4EEC+kEXChVhZG1pcmFsLmlvL0NyZWRlbnRpYWy6SDFyLzItXmNyZWRlbnRpYWxzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kErkBCg1jcmVkZW50aWFsX2lkGAIgASgJQqEB4EECukiaAboBbgoVY3JlZGVudGlhbF9pZC5ub3RfdWlkEi9hIGNyZWRlbnRpYWwgaWQgbWF5IG5vdCBoYXZlIHRoZSBzaGFwZSBvZiBhIHVpZBokIXRoaXMubWF0Y2hlcygnXmNyZWQtWzAtOWEtel17MTJ9JCcpcicQARg/MiFeW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSDAoEZXRhZxgDIAEoCSJVChhSZW5hbWVDcmVkZW50aWFsUmVzcG9uc2USOQoKY3JlZGVudGlhbBgBIAEoCzIlLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQ3JlZGVudGlhbCKIAQoXRGVsZXRlQ3JlZGVudGlhbFJlcXVlc3QSXwoEbmFtZRgBIAEoCUJR4EEC+kEXChVhZG1pcmFsLmlvL0NyZWRlbnRpYWy6SDFyLzItXmNyZWRlbnRpYWxzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEgwKBGV0YWcYAiABKAkiGgoYRGVsZXRlQ3JlZGVudGlhbFJlc3BvbnNlMrgKCg1DcmVkZW50aWFsQVBJEtsBChBDcmVhdGVDcmVkZW50aWFsEjIuYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5DcmVhdGVDcmVkZW50aWFsUmVxdWVzdBozLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuQ3JlYXRlQ3JlZGVudGlhbFJlc3BvbnNlIl66RyIKC0NyZWRlbnRpYWxzEhNDcmVhdGUgYSBjcmVkZW50aWFsopckEgoQY3JlZGVudGlhbDp3cml0ZYLT5JMCHToKY3JlZGVudGlhbCIPL3YxL2NyZWRlbnRpYWxzEssBCg1HZXRDcmVkZW50aWFsEi8uYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5HZXRDcmVkZW50aWFsUmVxdWVzdBowLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuR2V0Q3JlZGVudGlhbFJlc3BvbnNlIle6Rx8KC0NyZWRlbnRpYWxzEhBHZXQgYSBjcmVkZW50aWFsopckEQoPY3JlZGVudGlhbDpyZWFkgtPkkwIaEhgvdjEve25hbWU9Y3JlZGVudGlhbHMvKn0SyAEKD0xpc3RDcmVkZW50aWFscxIxLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuTGlzdENyZWRlbnRpYWxzUmVxdWVzdBoyLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuTGlzdENyZWRlbnRpYWxzUmVzcG9uc2UiTrpHHwoLQ3JlZGVudGlhbHMSEExpc3QgY3JlZGVudGlhbHOilyQRCg9jcmVkZW50aWFsOnJlYWSC0+STAhESDy92MS9jcmVkZW50aWFscxLvAQoQVXBkYXRlQ3JlZGVudGlhbBIyLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuVXBkYXRlQ3JlZGVudGlhbFJlcXVlc3QaMy5hZG1pcmFsLmFwaS5jcmVkZW50aWFsLnYxLlVwZGF0ZUNyZWRlbnRpYWxSZXNwb25zZSJyukciCgtDcmVkZW50aWFscxITVXBkYXRlIGEgY3JlZGVudGlhbKKXJBIKEGNyZWRlbnRpYWw6d3JpdGWC0+STAjE6CmNyZWRlbnRpYWwyIy92MS97Y3JlZGVudGlhbC5uYW1lPWNyZWRlbnRpYWxzLyp9EuIBChBSZW5hbWVDcmVkZW50aWFsEjIuYWRtaXJhbC5hcGkuY3JlZGVudGlhbC52MS5SZW5hbWVDcmVkZW50aWFsUmVxdWVzdBozLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuUmVuYW1lQ3JlZGVudGlhbFJlc3BvbnNlImW6RyIKC0NyZWRlbnRpYWxzEhNSZW5hbWUgYSBjcmVkZW50aWFsopckEgoQY3JlZGVudGlhbDp3cml0ZYLT5JMCJDoBKiIfL3YxL3tuYW1lPWNyZWRlbnRpYWxzLyp9L3JlbmFtZRLYAQoQRGVsZXRlQ3JlZGVudGlhbBIyLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjEuRGVsZXRlQ3JlZGVudGlhbFJlcXVlc3QaMy5hZG1pcmFsLmFwaS5jcmVkZW50aWFsLnYxLkRlbGV0ZUNyZWRlbnRpYWxSZXNwb25zZSJbukciCgtDcmVkZW50aWFscxITRGVsZXRlIGEgY3JlZGVudGlhbKKXJBIKEGNyZWRlbnRpYWw6d3JpdGWC0+STAhoqGC92MS97bmFtZT1jcmVkZW50aWFscy8qfUL3AQodY29tLmFkbWlyYWwuYXBpLmNyZWRlbnRpYWwudjFCD0NyZWRlbnRpYWxQcm90b1ABWj5nby5hZG1pcmFsLmlvL3Nkay9wcm90by9hZG1pcmFsL2FwaS9jcmVkZW50aWFsL3YxO2NyZWRlbnRpYWx2MaICA0FBQ6oCGUFkbWlyYWwuQXBpLkNyZWRlbnRpYWwuVjHKAhlBZG1pcmFsXEFwaVxDcmVkZW50aWFsXFYx4gIlQWRtaXJhbFxBcGlcQ3JlZGVudGlhbFxWMVxHUEJNZXRhZGF0YeoCHEFkbWlyYWw6OkFwaTo6Q3JlZGVudGlhbDo6VjFiBnByb3RvMw", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_field_mask, file_google_protobuf_timestamp]);
 
 /**
  * SSHKeyAuth is a PEM-encoded private key and its passphrase, if any.
@@ -192,21 +193,38 @@ export const AuthConfigSchema: GenMessage<AuthConfig> = /*@__PURE__*/
  */
 export type Credential = Message<"admiral.api.credential.v1.Credential"> & {
   /**
-   * @generated from field: string id = 1;
-   */
-  id: string;
-
-  /**
-   * Unique within the organization.
+   * The credential's name, `credentials/{credential}`, such as
+   * `credentials/ghcr-read`. Identifies the credential on update.
    *
    * @generated from field: string name = 2;
    */
   name: string;
 
   /**
+   * `cred-` and twelve base36 characters. Never changes and is never
+   * reused, so it is what a reference to the credential holds.
+   *
+   * @generated from field: string uid = 1;
+   */
+  uid: string;
+
+  /**
+   * A label for people, such as "GHCR read". Optional; clients show the id
+   * when it is unset.
+   *
+   * @generated from field: optional string display_name = 12;
+   */
+  displayName?: string | undefined;
+
+  /**
    * @generated from field: string description = 3;
    */
   description: string;
+
+  /**
+   * @generated from field: map<string, string> labels = 6;
+   */
+  labels: { [key: string]: string };
 
   /**
    * Immutable after creation.
@@ -221,26 +239,6 @@ export type Credential = Message<"admiral.api.credential.v1.Credential"> & {
    * @generated from field: admiral.api.credential.v1.AuthConfig auth_config = 5;
    */
   authConfig?: AuthConfig | undefined;
-
-  /**
-   * @generated from field: map<string, string> labels = 6;
-   */
-  labels: { [key: string]: string };
-
-  /**
-   * @generated from field: admiral.common.v1.ActorRef created_by = 7;
-   */
-  createdBy?: ActorRef | undefined;
-
-  /**
-   * @generated from field: google.protobuf.Timestamp created_at = 8;
-   */
-  createdAt?: Timestamp | undefined;
-
-  /**
-   * @generated from field: google.protobuf.Timestamp updated_at = 9;
-   */
-  updatedAt?: Timestamp | undefined;
 
   /**
    * Hosts this credential may be presented to, as a guard: set means
@@ -262,6 +260,30 @@ export type Credential = Message<"admiral.api.credential.v1.Credential"> & {
    * @generated from field: google.protobuf.Timestamp last_used_at = 11;
    */
   lastUsedAt?: Timestamp | undefined;
+
+  /**
+   * Changes whenever the credential does. Send it back on update, rename or
+   * delete to refuse the change if someone else changed the credential
+   * first.
+   *
+   * @generated from field: string etag = 13;
+   */
+  etag: string;
+
+  /**
+   * @generated from field: admiral.common.v1.ActorRef created_by = 7;
+   */
+  createdBy?: ActorRef | undefined;
+
+  /**
+   * @generated from field: google.protobuf.Timestamp created_at = 8;
+   */
+  createdAt?: Timestamp | undefined;
+
+  /**
+   * @generated from field: google.protobuf.Timestamp updated_at = 9;
+   */
+  updatedAt?: Timestamp | undefined;
 };
 
 /**
@@ -283,12 +305,12 @@ export enum Credential_Type {
   /**
    * @generated from enum value: TYPE_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  TYPE_UNSPECIFIED = 0,
 
   /**
    * An SSH private key, for git over ssh.
    *
-   * @generated from enum value: TYPE_SSH_KEY = 1;
+   * @generated from enum value: SSH_KEY = 1;
    */
   SSH_KEY = 1,
 
@@ -296,7 +318,7 @@ export enum Credential_Type {
    * A username and password: git over https, a Helm repository, an OCI
    * registry.
    *
-   * @generated from enum value: TYPE_BASIC_AUTH = 2;
+   * @generated from enum value: BASIC_AUTH = 2;
    */
   BASIC_AUTH = 2,
 
@@ -306,7 +328,7 @@ export enum Credential_Type {
    * with the `x-access-token` username to git over https, which is how
    * GitHub and GitLab take a token.
    *
-   * @generated from enum value: TYPE_BEARER_TOKEN = 3;
+   * @generated from enum value: BEARER_TOKEN = 3;
    */
   BEARER_TOKEN = 3,
 
@@ -316,7 +338,7 @@ export enum Credential_Type {
    * fetch time and presents that as a bearer token. Works for github.com,
    * GitHub Enterprise Cloud and GitHub Enterprise Server.
    *
-   * @generated from enum value: TYPE_GITHUB_APP = 4;
+   * @generated from enum value: GITHUB_APP = 4;
    */
   GITHUB_APP = 4,
 }
@@ -334,13 +356,34 @@ export const Credential_TypeSchema: GenEnum<Credential_Type> = /*@__PURE__*/
  */
 export type CreateCredentialRequest = Message<"admiral.api.credential.v1.CreateCredentialRequest"> & {
   /**
-   * The credential to create: `name`, `type`, `auth_config`, and optionally
-   * `description`, `labels` and `allowed_hosts`. `type` and the populated
-   * `auth_config` variant must agree.
+   * The new credential's id, the last segment of its name. Lowercase
+   * letters, digits and hyphens, starting with a letter and ending with a
+   * letter or digit, 1 to 63 characters. It may not have the shape of a uid
+   * (`cred-` and twelve characters).
+   *
+   * @generated from field: string credential_id = 8;
+   */
+  credentialId: string;
+
+  /**
+   * The credential to create: `type`, `auth_config`, and optionally
+   * `display_name`, `description`, `labels` and `allowed_hosts`. `type` and
+   * the populated `auth_config` variant must agree. Output-only fields and
+   * `name` are ignored.
    *
    * @generated from field: admiral.api.credential.v1.Credential credential = 7;
    */
   credential?: Credential | undefined;
+
+  /**
+   * A UUID the client generates once per create and sends again on every
+   * retry. A repeat within 24 hours returns the first result and creates
+   * nothing. The same id with a different request is refused with
+   * INVALID_ARGUMENT. Without one, every call creates.
+   *
+   * @generated from field: string request_id = 9;
+   */
+  requestId: string;
 };
 
 /**
@@ -351,6 +394,8 @@ export const CreateCredentialRequestSchema: GenMessage<CreateCredentialRequest> 
   messageDesc(file_admiral_api_credential_v1_credential, 6);
 
 /**
+ * CreateCredentialResponse contains the created credential.
+ *
  * @generated from message admiral.api.credential.v1.CreateCredentialResponse
  */
 export type CreateCredentialResponse = Message<"admiral.api.credential.v1.CreateCredentialResponse"> & {
@@ -368,13 +413,17 @@ export const CreateCredentialResponseSchema: GenMessage<CreateCredentialResponse
   messageDesc(file_admiral_api_credential_v1_credential, 7);
 
 /**
+ * GetCredentialRequest identifies a credential to retrieve.
+ *
  * @generated from message admiral.api.credential.v1.GetCredentialRequest
  */
 export type GetCredentialRequest = Message<"admiral.api.credential.v1.GetCredentialRequest"> & {
   /**
-   * @generated from field: string credential_id = 1;
+   * The credential's name, `credentials/{credential}`, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
    */
-  credentialId: string;
+  name: string;
 };
 
 /**
@@ -385,6 +434,8 @@ export const GetCredentialRequestSchema: GenMessage<GetCredentialRequest> = /*@_
   messageDesc(file_admiral_api_credential_v1_credential, 8);
 
 /**
+ * GetCredentialResponse contains the requested credential.
+ *
  * @generated from message admiral.api.credential.v1.GetCredentialResponse
  */
 export type GetCredentialResponse = Message<"admiral.api.credential.v1.GetCredentialResponse"> & {
@@ -402,32 +453,39 @@ export const GetCredentialResponseSchema: GenMessage<GetCredentialResponse> = /*
   messageDesc(file_admiral_api_credential_v1_credential, 9);
 
 /**
+ * ListCredentialsRequest pages through the caller's organization's
+ * credentials.
+ *
  * @generated from message admiral.api.credential.v1.ListCredentialsRequest
  */
 export type ListCredentialsRequest = Message<"admiral.api.credential.v1.ListCredentialsRequest"> & {
   /**
-   * Filter expression to narrow results. Uses the Admiral filter DSL.
+   * Maximum number of credentials to return per page. Defaults to 50 when
+   * omitted or 0; must not exceed 100.
    *
-   * Filterable fields:
-   *   - `name`: filter by credential name.
-   *   - `type`: filter by credential type.
-   *   - `labels.key`: filter by label key.
-   *
-   * Example: `field['type'] = 'TYPE_GITHUB_APP'`
-   *
-   * @generated from field: string filter = 1;
-   */
-  filter: string;
-
-  /**
    * @generated from field: int32 page_size = 2;
    */
   pageSize: number;
 
   /**
+   * Opaque pagination token from a previous response.
+   *
    * @generated from field: string page_token = 3;
    */
   pageToken: string;
+
+  /**
+   * An AIP-160 filter expression. Filterable fields are `name`,
+   * `display_name`, `type` and `labels.<key>`.
+   *
+   * Example: `type = GITHUB_APP AND labels.team = "platform"`
+   *
+   * `uid` is filterable too: `uid = "a" OR uid = "b"` reads up to 100 of
+   * them by uid in one call.
+   *
+   * @generated from field: string filter = 1;
+   */
+  filter: string;
 };
 
 /**
@@ -438,6 +496,8 @@ export const ListCredentialsRequestSchema: GenMessage<ListCredentialsRequest> = 
   messageDesc(file_admiral_api_credential_v1_credential, 10);
 
 /**
+ * ListCredentialsResponse contains a page of credentials.
+ *
  * @generated from message admiral.api.credential.v1.ListCredentialsResponse
  */
 export type ListCredentialsResponse = Message<"admiral.api.credential.v1.ListCredentialsResponse"> & {
@@ -460,17 +520,24 @@ export const ListCredentialsResponseSchema: GenMessage<ListCredentialsResponse> 
   messageDesc(file_admiral_api_credential_v1_credential, 11);
 
 /**
+ * UpdateCredentialRequest contains the credential fields to update.
+ *
  * @generated from message admiral.api.credential.v1.UpdateCredentialRequest
  */
 export type UpdateCredentialRequest = Message<"admiral.api.credential.v1.UpdateCredentialRequest"> & {
   /**
+   * The credential with updated fields. Its `name` identifies the
+   * credential, and only the fields named in `update_mask` are applied. Its
+   * `etag`, when set, must match the credential's current one.
+   *
    * @generated from field: admiral.api.credential.v1.Credential credential = 1;
    */
   credential?: Credential | undefined;
 
   /**
-   * Paths from `description`, `labels`, `allowed_hosts`, `auth_config`.
-   * Empty means every updatable field the message carries.
+   * The fields to update: `display_name`, `description`, `labels`,
+   * `allowed_hosts` and `auth_config`. Empty updates every field the request
+   * populates, and `*` replaces them all.
    *
    * @generated from field: google.protobuf.FieldMask update_mask = 2;
    */
@@ -485,6 +552,8 @@ export const UpdateCredentialRequestSchema: GenMessage<UpdateCredentialRequest> 
   messageDesc(file_admiral_api_credential_v1_credential, 12);
 
 /**
+ * UpdateCredentialResponse contains the updated credential.
+ *
  * @generated from message admiral.api.credential.v1.UpdateCredentialResponse
  */
 export type UpdateCredentialResponse = Message<"admiral.api.credential.v1.UpdateCredentialResponse"> & {
@@ -502,13 +571,82 @@ export const UpdateCredentialResponseSchema: GenMessage<UpdateCredentialResponse
   messageDesc(file_admiral_api_credential_v1_credential, 13);
 
 /**
+ * RenameCredentialRequest gives a credential a new id.
+ *
+ * @generated from message admiral.api.credential.v1.RenameCredentialRequest
+ */
+export type RenameCredentialRequest = Message<"admiral.api.credential.v1.RenameCredentialRequest"> & {
+  /**
+   * The credential's current name, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
+   */
+  name: string;
+
+  /**
+   * The new id, under the same rules as CreateCredential's `credential_id`.
+   *
+   * @generated from field: string credential_id = 2;
+   */
+  credentialId: string;
+
+  /**
+   * When set, the rename is refused unless it matches the credential's
+   * current etag.
+   *
+   * @generated from field: string etag = 3;
+   */
+  etag: string;
+};
+
+/**
+ * Describes the message admiral.api.credential.v1.RenameCredentialRequest.
+ * Use `create(RenameCredentialRequestSchema)` to create a new message.
+ */
+export const RenameCredentialRequestSchema: GenMessage<RenameCredentialRequest> = /*@__PURE__*/
+  messageDesc(file_admiral_api_credential_v1_credential, 14);
+
+/**
+ * RenameCredentialResponse contains the renamed credential.
+ *
+ * @generated from message admiral.api.credential.v1.RenameCredentialResponse
+ */
+export type RenameCredentialResponse = Message<"admiral.api.credential.v1.RenameCredentialResponse"> & {
+  /**
+   * The credential under its new name.
+   *
+   * @generated from field: admiral.api.credential.v1.Credential credential = 1;
+   */
+  credential?: Credential | undefined;
+};
+
+/**
+ * Describes the message admiral.api.credential.v1.RenameCredentialResponse.
+ * Use `create(RenameCredentialResponseSchema)` to create a new message.
+ */
+export const RenameCredentialResponseSchema: GenMessage<RenameCredentialResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_credential_v1_credential, 15);
+
+/**
+ * DeleteCredentialRequest identifies a credential to delete.
+ *
  * @generated from message admiral.api.credential.v1.DeleteCredentialRequest
  */
 export type DeleteCredentialRequest = Message<"admiral.api.credential.v1.DeleteCredentialRequest"> & {
   /**
-   * @generated from field: string credential_id = 1;
+   * The credential's name, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
    */
-  credentialId: string;
+  name: string;
+
+  /**
+   * When set, the delete is refused unless it matches the credential's
+   * current etag.
+   *
+   * @generated from field: string etag = 2;
+   */
+  etag: string;
 };
 
 /**
@@ -516,9 +654,11 @@ export type DeleteCredentialRequest = Message<"admiral.api.credential.v1.DeleteC
  * Use `create(DeleteCredentialRequestSchema)` to create a new message.
  */
 export const DeleteCredentialRequestSchema: GenMessage<DeleteCredentialRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_credential_v1_credential, 14);
+  messageDesc(file_admiral_api_credential_v1_credential, 16);
 
 /**
+ * DeleteCredentialResponse is empty on success.
+ *
  * @generated from message admiral.api.credential.v1.DeleteCredentialResponse
  */
 export type DeleteCredentialResponse = Message<"admiral.api.credential.v1.DeleteCredentialResponse"> & {
@@ -529,7 +669,7 @@ export type DeleteCredentialResponse = Message<"admiral.api.credential.v1.Delete
  * Use `create(DeleteCredentialResponseSchema)` to create a new message.
  */
 export const DeleteCredentialResponseSchema: GenMessage<DeleteCredentialResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_credential_v1_credential, 15);
+  messageDesc(file_admiral_api_credential_v1_credential, 17);
 
 /**
  * CredentialAPI manages the credentials an organization registers for reaching
@@ -548,16 +688,24 @@ export const DeleteCredentialResponseSchema: GenMessage<DeleteCredentialResponse
  * decrypted only inside a publish, and never returned. Get and List return
  * metadata only.
  *
+ * A credential's name is `credentials/{credential}`, such as
+ * `credentials/ghcr-read`, and its `uid` addresses it too, as
+ * `credentials/cred-01jd8x4q2m7a`. An id can be renamed with
+ * RenameCredential. A source holds the credential's `uid`, so a rename
+ * leaves it bound.
+ *
  * @generated from service admiral.api.credential.v1.CredentialAPI
  */
 export const CredentialAPI: GenService<{
   /**
-   * CreateCredential registers a credential within the caller's organization.
+   * CreateCredential registers a credential in the caller's organization,
+   * with the id given in `credential_id`. The `type` and the populated
+   * `auth_config` variant must agree.
    *
-   * The `type` and the populated `auth_config` variant must agree.
-   *
-   * Needs permission to manage credentials, which organization admins hold by
-   * default; PERMISSION_DENIED otherwise.
+   *   - PERMISSION_DENIED without permission to manage credentials, which
+   *     organization admins hold by default.
+   *   - ALREADY_EXISTS when the organization already has a credential with
+   *     that id.
    *
    * Scope: `credential:write`
    *
@@ -569,8 +717,10 @@ export const CredentialAPI: GenService<{
     output: typeof CreateCredentialResponseSchema;
   },
   /**
-   * GetCredential retrieves a credential's metadata by id. The secret is
+   * GetCredential returns a credential's metadata by name. The secret is
    * never included.
+   *
+   *   - NOT_FOUND when no credential has that name.
    *
    * Scope: `credential:read`
    *
@@ -582,8 +732,8 @@ export const CredentialAPI: GenService<{
     output: typeof GetCredentialResponseSchema;
   },
   /**
-   * ListCredentials pages through the caller's organization's credentials.
-   * Secrets are never included.
+   * ListCredentials pages through the caller's organization's credentials,
+   * ordered by id. Secrets are never included.
    *
    * Scope: `credential:read`
    *
@@ -595,13 +745,17 @@ export const CredentialAPI: GenService<{
     output: typeof ListCredentialsResponseSchema;
   },
   /**
-   * UpdateCredential changes a credential's description, labels, allowed
-   * hosts, or secret. The name and type are immutable. A new secret
-   * replaces the old one whole; a rotation is an update with `auth_config`
-   * in the mask.
+   * UpdateCredential changes the fields named in `update_mask`: a
+   * credential's display name, description, labels, allowed hosts, or
+   * secret. The type is immutable, and the id changes with
+   * RenameCredential. A new secret replaces the old one whole; a rotation is
+   * an update with `auth_config` in the mask.
    *
-   * Needs permission to manage credentials, which organization admins hold by
-   * default; PERMISSION_DENIED otherwise.
+   *   - PERMISSION_DENIED without permission to manage credentials, which
+   *     organization admins hold by default.
+   *   - INVALID_ARGUMENT when the mask names a field that can't be updated.
+   *   - ABORTED when `etag` is set and the credential changed since it was
+   *     read.
    *
    * Scope: `credential:write`
    *
@@ -613,13 +767,35 @@ export const CredentialAPI: GenService<{
     output: typeof UpdateCredentialResponseSchema;
   },
   /**
+   * RenameCredential gives a credential a new id. Its `uid`, its secret and
+   * the sources that hold it stay the same. Afterwards the old name is not
+   * found, and a new credential may take the old id.
+   *
+   *   - PERMISSION_DENIED without permission to manage credentials, which
+   *     organization admins hold by default.
+   *   - ALREADY_EXISTS when another credential has the new id.
+   *   - ABORTED when `etag` is set and the credential changed since it was
+   *     read.
+   *
+   * Scope: `credential:write`
+   *
+   * @generated from rpc admiral.api.credential.v1.CredentialAPI.RenameCredential
+   */
+  renameCredential: {
+    methodKind: "unary";
+    input: typeof RenameCredentialRequestSchema;
+    output: typeof RenameCredentialResponseSchema;
+  },
+  /**
    * DeleteCredential removes a credential and destroys its secret. Versions
    * already published are unaffected, and their provenance keeps the
-   * credential's id and name as history. A source that held it moves to
+   * credential's uid and id as history. A source that held it moves to
    * NEEDS_ATTENTION.
    *
-   * Needs permission to manage credentials, which organization admins hold by
-   * default; PERMISSION_DENIED otherwise.
+   *   - PERMISSION_DENIED without permission to manage credentials, which
+   *     organization admins hold by default.
+   *   - ABORTED when `etag` is set and the credential changed since it was
+   *     read.
    *
    * Scope: `credential:write`
    *

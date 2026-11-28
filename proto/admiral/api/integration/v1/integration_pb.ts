@@ -11,6 +11,7 @@ import { file_buf_validate_validate } from "../../../../buf/validate/validate_pb
 import { file_gnostic_openapi_v3_annotations } from "../../../../gnostic/openapi/v3/annotations_pb.js";
 import { file_google_api_annotations } from "../../../../google/api/annotations_pb.js";
 import { file_google_api_field_behavior } from "../../../../google/api/field_behavior_pb.js";
+import { file_google_api_resource } from "../../../../google/api/resource_pb.js";
 import type { Timestamp } from "@bufbuild/protobuf/wkt";
 import { file_google_protobuf_timestamp } from "@bufbuild/protobuf/wkt";
 import type { Message } from "@bufbuild/protobuf";
@@ -19,37 +20,81 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/integration/v1/integration.proto.
  */
 export const file_admiral_api_integration_v1_integration: GenFile = /*@__PURE__*/
-  fileDesc("CixhZG1pcmFsL2FwaS9pbnRlZ3JhdGlvbi92MS9pbnRlZ3JhdGlvbi5wcm90bxIaYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEirgUKC0ludGVncmF0aW9uEigKAmlkGAEgASgJQhzgQQO6SBbYAQFyETIPXmludC1bMC05YS16XSskEkMKBG5hbWUYAyABKAlCNeBBA7pIL9gBAXIqEAEYPzIkXlthLXowLTldKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEj8KBGtpbmQYBCABKA4yLC5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5JbnRlZ3JhdGlvbi5LaW5kQgPgQQUSQwoGc3RhdHVzGAUgASgOMi4uYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuSW50ZWdyYXRpb24uU3RhdHVzQgPgQQMSGgoNc3RhdHVzX3JlYXNvbhgGIAEoCUID4EEDEkEKCHNldHRpbmdzGAcgASgLMi8uYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuSW50ZWdyYXRpb25TZXR0aW5ncxI0CgpjcmVhdGVkX2J5GBQgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxIzCgpjcmVhdGVkX2F0GBUgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnVwZGF0ZWRfYXQYFiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMiLQoES2luZBIUChBLSU5EX1VOU1BFQ0lGSUVEEAASDwoLS0lORF9HSVRIVUIQASJrCgZTdGF0dXMSFgoSU1RBVFVTX1VOU1BFQ0lGSUVEEAASFAoQU1RBVFVTX0NPTk5FQ1RFRBABEhoKFlNUQVRVU19ORUVEU19BVFRFTlRJT04QAhIXChNTVEFUVVNfRElTQ09OTkVDVEVEEANKBAgCEANSCXRlbmFudF9pZCJmChNJbnRlZ3JhdGlvblNldHRpbmdzEkcKBmdpdGh1YhgBIAEoCzI1LmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkdpdEh1YkludGVncmF0aW9uU2V0dGluZ3NIAEIGCgRraW5kIuYEChlHaXRIdWJJbnRlZ3JhdGlvblNldHRpbmdzEhwKD2luc3RhbGxhdGlvbl9pZBgBIAEoA0ID4EEDEhoKDWFjY291bnRfbG9naW4YAiABKAlCA+BBAxJcCgxhY2NvdW50X3R5cGUYAyABKA4yQS5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5HaXRIdWJJbnRlZ3JhdGlvblNldHRpbmdzLkFjY291bnRUeXBlQgPgQQMSbAoUcmVwb3NpdG9yeV9zZWxlY3Rpb24YBCABKA4ySS5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5HaXRIdWJJbnRlZ3JhdGlvblNldHRpbmdzLlJlcG9zaXRvcnlTZWxlY3Rpb25CA+BBAxIZCgxyZXBvc2l0b3JpZXMYBSADKAlCA+BBAxIQCgN1cmwYBiABKAlCA+BBAxI1CgxzdXNwZW5kZWRfYXQYByABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMiYQoLQWNjb3VudFR5cGUSHAoYQUNDT1VOVF9UWVBFX1VOU1BFQ0lGSUVEEAASHQoZQUNDT1VOVF9UWVBFX09SR0FOSVpBVElPThABEhUKEUFDQ09VTlRfVFlQRV9VU0VSEAIifAoTUmVwb3NpdG9yeVNlbGVjdGlvbhIkCiBSRVBPU0lUT1JZX1NFTEVDVElPTl9VTlNQRUNJRklFRBAAEhwKGFJFUE9TSVRPUllfU0VMRUNUSU9OX0FMTBABEiEKHVJFUE9TSVRPUllfU0VMRUNUSU9OX1NFTEVDVEVEEAIidgoXTGlzdEludGVncmF0aW9uc1JlcXVlc3QSGAoGZmlsdGVyGAIgASgJQgi6SAVyAxiACBIcCglwYWdlX3NpemUYAyABKAVCCbpIBhoEGGQoABISCgpwYWdlX3Rva2VuGAQgASgJSgQIARACUgl0ZW5hbnRfaWQicgoYTGlzdEludGVncmF0aW9uc1Jlc3BvbnNlEj0KDGludGVncmF0aW9ucxgBIAMoCzInLmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkludGVncmF0aW9uEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSJbChVHZXRJbnRlZ3JhdGlvblJlcXVlc3QSMQoOaW50ZWdyYXRpb25faWQYAiABKAlCGeBBArpIE3IRMg9eaW50LVswLTlhLXpdKyRKBAgBEAJSCXRlbmFudF9pZCJWChZHZXRJbnRlZ3JhdGlvblJlc3BvbnNlEjwKC2ludGVncmF0aW9uGAEgASgLMicuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuSW50ZWdyYXRpb24iXgoYRGVsZXRlSW50ZWdyYXRpb25SZXF1ZXN0EjEKDmludGVncmF0aW9uX2lkGAIgASgJQhngQQK6SBNyETIPXmludC1bMC05YS16XSskSgQIARACUgl0ZW5hbnRfaWQiGwoZRGVsZXRlSW50ZWdyYXRpb25SZXNwb25zZSJ3ChlJbnN0YWxsSW50ZWdyYXRpb25SZXF1ZXN0EkkKBGtpbmQYAiABKA4yLC5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5JbnRlZ3JhdGlvbi5LaW5kQg3gQQK6SAeCAQQQASAASgQIARACUgl0ZW5hbnRfaWQiKQoaSW5zdGFsbEludGVncmF0aW9uUmVzcG9uc2USCwoDdXJsGAEgASgJIjwKFUdpdEh1Ykluc3RhbGxDYWxsYmFjaxIjCg9pbnN0YWxsYXRpb25faWQYASABKANCCuBBArpIBCICIAAi7QIKGUNvbm5lY3RJbnRlZ3JhdGlvblJlcXVlc3QSSQoEa2luZBgCIAEoDjIsLmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkludGVncmF0aW9uLktpbmRCDeBBArpIB4IBBBABIAASHAoFc3RhdGUYAyABKAlCDeBBArpIB3IFEAEYgBASGwoEY29kZRgEIAEoCUIN4EECukgHcgUQARiAAhJDCgZnaXRodWIYCiABKAsyMS5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5HaXRIdWJJbnN0YWxsQ2FsbGJhY2tIADpoukhlGmMKFWNhbGxiYWNrX21hdGNoZXNfa2luZBIkdGhlIGNhbGxiYWNrIHZhcmlhbnQgbXVzdCBtYXRjaCBraW5kGiQodGhpcy5raW5kID09IDEpID09IGhhcyh0aGlzLmdpdGh1YilCCgoIY2FsbGJhY2tKBAgBEAJSCXRlbmFudF9pZCJaChpDb25uZWN0SW50ZWdyYXRpb25SZXNwb25zZRI8CgtpbnRlZ3JhdGlvbhgBIAEoCzInLmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkludGVncmF0aW9uMooJCg5JbnRlZ3JhdGlvbkFQSRLRAQoQTGlzdEludGVncmF0aW9ucxIzLmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkxpc3RJbnRlZ3JhdGlvbnNSZXF1ZXN0GjQuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuTGlzdEludGVncmF0aW9uc1Jlc3BvbnNlIlK6RyEKDEludGVncmF0aW9ucxIRTGlzdCBpbnRlZ3JhdGlvbnOilyQSChBpbnRlZ3JhdGlvbjpyZWFkgtPkkwISEhAvdjEvaW50ZWdyYXRpb25zEt0BCg5HZXRJbnRlZ3JhdGlvbhIxLmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkdldEludGVncmF0aW9uUmVxdWVzdBoyLmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkdldEludGVncmF0aW9uUmVzcG9uc2UiZLpHIgoMSW50ZWdyYXRpb25zEhJHZXQgYW4gaW50ZWdyYXRpb26ilyQSChBpbnRlZ3JhdGlvbjpyZWFkgtPkkwIjEiEvdjEvaW50ZWdyYXRpb25zL3tpbnRlZ3JhdGlvbl9pZH0S6gEKEURlbGV0ZUludGVncmF0aW9uEjQuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuRGVsZXRlSW50ZWdyYXRpb25SZXF1ZXN0GjUuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuRGVsZXRlSW50ZWdyYXRpb25SZXNwb25zZSJoukclCgxJbnRlZ3JhdGlvbnMSFURlbGV0ZSBhbiBpbnRlZ3JhdGlvbqKXJBMKEWludGVncmF0aW9uOndyaXRlgtPkkwIjKiEvdjEvaW50ZWdyYXRpb25zL3tpbnRlZ3JhdGlvbl9pZH0S6QEKEkluc3RhbGxJbnRlZ3JhdGlvbhI1LmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkluc3RhbGxJbnRlZ3JhdGlvblJlcXVlc3QaNi5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5JbnN0YWxsSW50ZWdyYXRpb25SZXNwb25zZSJkukcnCgxJbnRlZ3JhdGlvbnMSF1N0YXJ0IGluc3RhbGxpbmcgYW4gYXBwopckEwoRaW50ZWdyYXRpb246d3JpdGWC0+STAh06ASoiGC92MS9pbnRlZ3JhdGlvbnMvaW5zdGFsbBLqAQoSQ29ubmVjdEludGVncmF0aW9uEjUuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuQ29ubmVjdEludGVncmF0aW9uUmVxdWVzdBo2LmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkNvbm5lY3RJbnRlZ3JhdGlvblJlc3BvbnNlImW6RygKDEludGVncmF0aW9ucxIYQ29ubmVjdCBhbiBpbnN0YWxsZWQgYXBwopckEwoRaW50ZWdyYXRpb246d3JpdGWC0+STAh06ASoiGC92MS9pbnRlZ3JhdGlvbnMvY29ubmVjdEL/AQoeY29tLmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxQhBJbnRlZ3JhdGlvblByb3RvUAFaQGdvLmFkbWlyYWwuaW8vc2RrL3Byb3RvL2FkbWlyYWwvYXBpL2ludGVncmF0aW9uL3YxO2ludGVncmF0aW9udjGiAgNBQUmqAhpBZG1pcmFsLkFwaS5JbnRlZ3JhdGlvbi5WMcoCGkFkbWlyYWxcQXBpXEludGVncmF0aW9uXFYx4gImQWRtaXJhbFxBcGlcSW50ZWdyYXRpb25cVjFcR1BCTWV0YWRhdGHqAh1BZG1pcmFsOjpBcGk6OkludGVncmF0aW9uOjpWMWIGcHJvdG8z", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_protobuf_timestamp]);
+  fileDesc("CixhZG1pcmFsL2FwaS9pbnRlZ3JhdGlvbi92MS9pbnRlZ3JhdGlvbi5wcm90bxIaYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEi4QEKC0ludGVncmF0aW9uEkkKBG5hbWUYASABKAlCO+BBCLpINdgBAXIwMi5eaW50ZWdyYXRpb25zL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEhkKDGRpc3BsYXlfbmFtZRgCIAEoCUID4EEDEhgKC2Rlc2NyaXB0aW9uGAMgASgJQgPgQQM6UupBTwoWYWRtaXJhbC5pby9JbnRlZ3JhdGlvbhIaaW50ZWdyYXRpb25zL3tpbnRlZ3JhdGlvbn0qDGludGVncmF0aW9uczILaW50ZWdyYXRpb24i+QUKCkNvbm5lY3Rpb24SeAoEbmFtZRgDIAEoCUJq4EEIukhk2AEBcl8yXV5pbnRlZ3JhdGlvbnMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPy9jb25uZWN0aW9ucy9bYS16MC05XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIpCgN1aWQYASABKAlCHOBBA7pIFtgBAXIRMg9eaW50LVswLTlhLXpdKyQSQAoIc2V0dGluZ3MYByABKAsyLi5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5Db25uZWN0aW9uU2V0dGluZ3MSQgoGc3RhdHVzGAUgASgOMi0uYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuQ29ubmVjdGlvbi5TdGF0dXNCA+BBAxIaCg1zdGF0dXNfcmVhc29uGAYgASgJQgPgQQMSEQoEZXRhZxgJIAEoCUID4EEDEjQKCmNyZWF0ZWRfYnkYFCABKAsyGy5hZG1pcmFsLmNvbW1vbi52MS5BY3RvclJlZkID4EEDEjMKCmNyZWF0ZWRfYXQYFSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSMwoKdXBkYXRlZF9hdBgWIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAyJWCgZTdGF0dXMSFgoSU1RBVFVTX1VOU1BFQ0lGSUVEEAASDQoJQ09OTkVDVEVEEAESEwoPTkVFRFNfQVRURU5USU9OEAISEAoMRElTQ09OTkVDVEVEEAM6aOpBZQoVYWRtaXJhbC5pby9Db25uZWN0aW9uEjNpbnRlZ3JhdGlvbnMve2ludGVncmF0aW9ufS9jb25uZWN0aW9ucy97Y29ubmVjdGlvbn0qC2Nvbm5lY3Rpb25zMgpjb25uZWN0aW9uSgQIAhADSgQIBBAFSgQICBAJUgl0ZW5hbnRfaWRSBGtpbmRSDGRpc3BsYXlfbmFtZSJkChJDb25uZWN0aW9uU2V0dGluZ3MSRgoGZ2l0aHViGAEgASgLMjQuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuR2l0SHViQ29ubmVjdGlvblNldHRpbmdzSABCBgoEa2luZCKfBAoYR2l0SHViQ29ubmVjdGlvblNldHRpbmdzEhwKD2luc3RhbGxhdGlvbl9pZBgBIAEoA0ID4EEDEhoKDWFjY291bnRfbG9naW4YAiABKAlCA+BBAxJbCgxhY2NvdW50X3R5cGUYAyABKA4yQC5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5HaXRIdWJDb25uZWN0aW9uU2V0dGluZ3MuQWNjb3VudFR5cGVCA+BBAxJrChRyZXBvc2l0b3J5X3NlbGVjdGlvbhgEIAEoDjJILmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkdpdEh1YkNvbm5lY3Rpb25TZXR0aW5ncy5SZXBvc2l0b3J5U2VsZWN0aW9uQgPgQQMSGQoMcmVwb3NpdG9yaWVzGAUgAygJQgPgQQMSEAoDdXJsGAYgASgJQgPgQQMSNQoMc3VzcGVuZGVkX2F0GAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDIkcKC0FjY291bnRUeXBlEhwKGEFDQ09VTlRfVFlQRV9VTlNQRUNJRklFRBAAEhAKDE9SR0FOSVpBVElPThABEggKBFVTRVIQAiJSChNSZXBvc2l0b3J5U2VsZWN0aW9uEiQKIFJFUE9TSVRPUllfU0VMRUNUSU9OX1VOU1BFQ0lGSUVEEAASBwoDQUxMEAESDAoIU0VMRUNURUQQAiJqChdMaXN0SW50ZWdyYXRpb25zUmVxdWVzdBIcCglwYWdlX3NpemUYAyABKAVCCbpIBhoEGGQoABISCgpwYWdlX3Rva2VuGAQgASgJSgQIARACSgQIAhADUgl0ZW5hbnRfaWRSBmZpbHRlciJyChhMaXN0SW50ZWdyYXRpb25zUmVzcG9uc2USPQoMaW50ZWdyYXRpb25zGAEgAygLMicuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuSW50ZWdyYXRpb24SFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJIosBChVHZXRJbnRlZ3JhdGlvblJlcXVlc3QSYQoEbmFtZRgCIAEoCUJT4EEC+kEYChZhZG1pcmFsLmlvL0ludGVncmF0aW9uukgycjAyLl5pbnRlZ3JhdGlvbnMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyRKBAgBEAJSCXRlbmFudF9pZCJWChZHZXRJbnRlZ3JhdGlvblJlc3BvbnNlEjwKC2ludGVncmF0aW9uGAEgASgLMicuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuSW50ZWdyYXRpb24izAEKFkxpc3RDb25uZWN0aW9uc1JlcXVlc3QSZgoGcGFyZW50GAEgASgJQlbgQQL6QRcSFWFkbWlyYWwuaW8vQ29ubmVjdGlvbrpINnI0MjJeaW50ZWdyYXRpb25zLyhbYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/fC0pJBIcCglwYWdlX3NpemUYAyABKAVCCbpIBhoEGGQoABISCgpwYWdlX3Rva2VuGAQgASgJEhgKBmZpbHRlchgCIAEoCUIIukgFcgMYgCAibwoXTGlzdENvbm5lY3Rpb25zUmVzcG9uc2USOwoLY29ubmVjdGlvbnMYASADKAsyJi5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5Db25uZWN0aW9uEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSKtAQoUR2V0Q29ubmVjdGlvblJlcXVlc3QSlAEKBG5hbWUYASABKAlChQHgQQL6QRcKFWFkbWlyYWwuaW8vQ29ubmVjdGlvbrpIZXJjMmFeaW50ZWdyYXRpb25zLyhbYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/fC0pL2Nvbm5lY3Rpb25zL1thLXowLTldKFthLXowLTktXXswLDYxfVthLXowLTldKT8kIlMKFUdldENvbm5lY3Rpb25SZXNwb25zZRI6Cgpjb25uZWN0aW9uGAEgASgLMiYuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuQ29ubmVjdGlvbiL8AgoXUmVuYW1lQ29ubmVjdGlvblJlcXVlc3QSlAEKBG5hbWUYASABKAlChQHgQQL6QRcKFWFkbWlyYWwuaW8vQ29ubmVjdGlvbrpIZXJjMmFeaW50ZWdyYXRpb25zLyhbYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/fC0pL2Nvbm5lY3Rpb25zL1thLXowLTldKFthLXowLTktXXswLDYxfVthLXowLTldKT8kErsBCg1jb25uZWN0aW9uX2lkGAIgASgJQqMB4EECukicAboBbQoVY29ubmVjdGlvbl9pZC5ub3RfdWlkEi9hIGNvbm5lY3Rpb24gaWQgbWF5IG5vdCBoYXZlIHRoZSBzaGFwZSBvZiBhIHVpZBojIXRoaXMubWF0Y2hlcygnXmludC1bMC05YS16XXsxMn0kJylyKhABGD8yJF5bYS16MC05XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIMCgRldGFnGAMgASgJIlYKGFJlbmFtZUNvbm5lY3Rpb25SZXNwb25zZRI6Cgpjb25uZWN0aW9uGAEgASgLMiYuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuQ29ubmVjdGlvbiLPAQoXRGVsZXRlQ29ubmVjdGlvblJlcXVlc3QSlAEKBG5hbWUYAiABKAlChQHgQQL6QRcKFWFkbWlyYWwuaW8vQ29ubmVjdGlvbrpIZXJjMmFeaW50ZWdyYXRpb25zLyhbYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/fC0pL2Nvbm5lY3Rpb25zL1thLXowLTldKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEgwKBGV0YWcYAyABKAlKBAgBEAJSCXRlbmFudF9pZCIaChhEZWxldGVDb25uZWN0aW9uUmVzcG9uc2UimwEKGUluc3RhbGxJbnRlZ3JhdGlvblJlcXVlc3QSYQoEbmFtZRgDIAEoCUJT4EEC+kEYChZhZG1pcmFsLmlvL0ludGVncmF0aW9uukgycjAyLl5pbnRlZ3JhdGlvbnMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyRKBAgBEAJKBAgCEANSCXRlbmFudF9pZFIEa2luZCIpChpJbnN0YWxsSW50ZWdyYXRpb25SZXNwb25zZRILCgN1cmwYASABKAkiPAoVR2l0SHViSW5zdGFsbENhbGxiYWNrEiMKD2luc3RhbGxhdGlvbl9pZBgBIAEoA0IK4EECukgEIgIgACKJBgoZQ29ubmVjdEludGVncmF0aW9uUmVxdWVzdBJjCgZwYXJlbnQYBSABKAlCU+BBAvpBGAoWYWRtaXJhbC5pby9JbnRlZ3JhdGlvbrpIMnIwMi5eaW50ZWdyYXRpb25zL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kErsBCg1jb25uZWN0aW9uX2lkGAYgASgJQqMBukifAboBbQoVY29ubmVjdGlvbl9pZC5ub3RfdWlkEi9hIGNvbm5lY3Rpb24gaWQgbWF5IG5vdCBoYXZlIHRoZSBzaGFwZSBvZiBhIHVpZBojIXRoaXMubWF0Y2hlcygnXmludC1bMC05YS16XXsxMn0kJynYAQFyKhABGD8yJF5bYS16MC05XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIcCgVzdGF0ZRgDIAEoCUIN4EECukgHcgUQARiAEBIbCgRjb2RlGAQgASgJQg3gQQK6SAdyBRABGIACEkMKBmdpdGh1YhgKIAEoCzIxLmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkdpdEh1Ykluc3RhbGxDYWxsYmFja0gAEo8BCgpyZXF1ZXN0X2lkGAcgASgJQnvgQQG6SHW6AWoKE3JlcXVlc3RfaWQubm90X3plcm8SI3JlcXVlc3RfaWQgbWF5IG5vdCBiZSB0aGUgemVybyBVVUlEGi50aGlzICE9ICcwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDAn2AEBcgOwAQE6jQG6SIkBGoYBChdjYWxsYmFja19tYXRjaGVzX3BhcmVudBIvdGhlIGNhbGxiYWNrIHZhcmlhbnQgbXVzdCBtYXRjaCB0aGUgaW50ZWdyYXRpb24aOih0aGlzLnBhcmVudCA9PSAnaW50ZWdyYXRpb25zL2dpdGh1YicpID09IGhhcyh0aGlzLmdpdGh1YilCCgoIY2FsbGJhY2tKBAgBEAJKBAgCEANSCXRlbmFudF9pZFIEa2luZCJYChpDb25uZWN0SW50ZWdyYXRpb25SZXNwb25zZRI6Cgpjb25uZWN0aW9uGAEgASgLMiYuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuQ29ubmVjdGlvbjLjDgoOSW50ZWdyYXRpb25BUEkS0QEKEExpc3RJbnRlZ3JhdGlvbnMSMy5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5MaXN0SW50ZWdyYXRpb25zUmVxdWVzdBo0LmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkxpc3RJbnRlZ3JhdGlvbnNSZXNwb25zZSJSukchCgxJbnRlZ3JhdGlvbnMSEUxpc3QgaW50ZWdyYXRpb25zopckEgoQaW50ZWdyYXRpb246cmVhZILT5JMCEhIQL3YxL2ludGVncmF0aW9ucxLVAQoOR2V0SW50ZWdyYXRpb24SMS5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5HZXRJbnRlZ3JhdGlvblJlcXVlc3QaMi5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5HZXRJbnRlZ3JhdGlvblJlc3BvbnNlIly6RyIKDEludGVncmF0aW9ucxISR2V0IGFuIGludGVncmF0aW9uopckEgoQaW50ZWdyYXRpb246cmVhZILT5JMCGxIZL3YxL3tuYW1lPWludGVncmF0aW9ucy8qfRLkAQoPTGlzdENvbm5lY3Rpb25zEjIuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuTGlzdENvbm5lY3Rpb25zUmVxdWVzdBozLmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkxpc3RDb25uZWN0aW9uc1Jlc3BvbnNlImi6RyAKDEludGVncmF0aW9ucxIQTGlzdCBjb25uZWN0aW9uc6KXJBIKEGludGVncmF0aW9uOnJlYWSC0+STAikSJy92MS97cGFyZW50PWludGVncmF0aW9ucy8qfS9jb25uZWN0aW9ucxLeAQoNR2V0Q29ubmVjdGlvbhIwLmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkdldENvbm5lY3Rpb25SZXF1ZXN0GjEuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuR2V0Q29ubmVjdGlvblJlc3BvbnNlImi6RyAKDEludGVncmF0aW9ucxIQR2V0IGEgY29ubmVjdGlvbqKXJBIKEGludGVncmF0aW9uOnJlYWSC0+STAikSJy92MS97bmFtZT1pbnRlZ3JhdGlvbnMvKi9jb25uZWN0aW9ucy8qfRL1AQoQUmVuYW1lQ29ubmVjdGlvbhIzLmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLlJlbmFtZUNvbm5lY3Rpb25SZXF1ZXN0GjQuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuUmVuYW1lQ29ubmVjdGlvblJlc3BvbnNlIna6RyMKDEludGVncmF0aW9ucxITUmVuYW1lIGEgY29ubmVjdGlvbqKXJBMKEWludGVncmF0aW9uOndyaXRlgtPkkwIzOgEqIi4vdjEve25hbWU9aW50ZWdyYXRpb25zLyovY29ubmVjdGlvbnMvKn0vcmVuYW1lEusBChBEZWxldGVDb25uZWN0aW9uEjMuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuRGVsZXRlQ29ubmVjdGlvblJlcXVlc3QaNC5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5EZWxldGVDb25uZWN0aW9uUmVzcG9uc2UibLpHIwoMSW50ZWdyYXRpb25zEhNEZWxldGUgYSBjb25uZWN0aW9uopckEwoRaW50ZWdyYXRpb246d3JpdGWC0+STAikqJy92MS97bmFtZT1pbnRlZ3JhdGlvbnMvKi9jb25uZWN0aW9ucy8qfRLyAQoSSW5zdGFsbEludGVncmF0aW9uEjUuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuSW5zdGFsbEludGVncmF0aW9uUmVxdWVzdBo2LmFkbWlyYWwuYXBpLmludGVncmF0aW9uLnYxLkluc3RhbGxJbnRlZ3JhdGlvblJlc3BvbnNlIm26RycKDEludGVncmF0aW9ucxIXU3RhcnQgaW5zdGFsbGluZyBhbiBhcHCilyQTChFpbnRlZ3JhdGlvbjp3cml0ZYLT5JMCJjoBKiIhL3YxL3tuYW1lPWludGVncmF0aW9ucy8qfS9pbnN0YWxsEoECChJDb25uZWN0SW50ZWdyYXRpb24SNS5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MS5Db25uZWN0SW50ZWdyYXRpb25SZXF1ZXN0GjYuYWRtaXJhbC5hcGkuaW50ZWdyYXRpb24udjEuQ29ubmVjdEludGVncmF0aW9uUmVzcG9uc2UifLpHKAoMSW50ZWdyYXRpb25zEhhDb25uZWN0IGFuIGluc3RhbGxlZCBhcHCilyQTChFpbnRlZ3JhdGlvbjp3cml0ZYLT5JMCNDoBKiIvL3YxL3twYXJlbnQ9aW50ZWdyYXRpb25zLyp9L2Nvbm5lY3Rpb25zL2Nvbm5lY3RC/wEKHmNvbS5hZG1pcmFsLmFwaS5pbnRlZ3JhdGlvbi52MUIQSW50ZWdyYXRpb25Qcm90b1ABWkBnby5hZG1pcmFsLmlvL3Nkay9wcm90by9hZG1pcmFsL2FwaS9pbnRlZ3JhdGlvbi92MTtpbnRlZ3JhdGlvbnYxogIDQUFJqgIaQWRtaXJhbC5BcGkuSW50ZWdyYXRpb24uVjHKAhpBZG1pcmFsXEFwaVxJbnRlZ3JhdGlvblxWMeICJkFkbWlyYWxcQXBpXEludGVncmF0aW9uXFYxXEdQQk1ldGFkYXRh6gIdQWRtaXJhbDo6QXBpOjpJbnRlZ3JhdGlvbjo6VjFiBnByb3RvMw", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
 
 /**
- * Integration is a connection your organization holds to an outside
- * service.
+ * Integration is a kind of outside service Admiral connects to, such as
+ * GitHub. It is the same for every organization and read only.
  *
  * @generated from message admiral.api.integration.v1.Integration
  */
 export type Integration = Message<"admiral.api.integration.v1.Integration"> & {
   /**
-   * @generated from field: string id = 1;
+   * The integration's name, `integrations/{integration}`, such as
+   * `integrations/github`.
+   *
+   * @generated from field: string name = 1;
    */
-  id: string;
+  name: string;
 
   /**
-   * Unique within the organization. Derived from the vendor account for an
-   * installed kind, so it may start with a digit.
+   * A label for people, such as "GitHub".
+   *
+   * @generated from field: string display_name = 2;
+   */
+  displayName: string;
+
+  /**
+   * What connecting the integration lets Admiral do.
+   *
+   * @generated from field: string description = 3;
+   */
+  description: string;
+};
+
+/**
+ * Describes the message admiral.api.integration.v1.Integration.
+ * Use `create(IntegrationSchema)` to create a new message.
+ */
+export const IntegrationSchema: GenMessage<Integration> = /*@__PURE__*/
+  messageDesc(file_admiral_api_integration_v1_integration, 0);
+
+/**
+ * Connection is what your organization holds to one account on an
+ * integration's service.
+ *
+ * @generated from message admiral.api.integration.v1.Connection
+ */
+export type Connection = Message<"admiral.api.integration.v1.Connection"> & {
+  /**
+   * The connection's name,
+   * `integrations/{integration}/connections/{connection}`, such as
+   * `integrations/github/connections/acme`. The id defaults to the vendor
+   * account's login, so it may start with a digit.
    *
    * @generated from field: string name = 3;
    */
   name: string;
 
   /**
-   * @generated from field: admiral.api.integration.v1.Integration.Kind kind = 4;
+   * `int-` and twelve base36 characters. Never changes and is never reused,
+   * so it is what a reference to the connection holds.
+   *
+   * @generated from field: string uid = 1;
    */
-  kind: Integration_Kind;
+  uid: string;
 
   /**
-   * @generated from field: admiral.api.integration.v1.Integration.Status status = 5;
+   * The block for the integration. Exactly one variant is populated.
+   *
+   * @generated from field: admiral.api.integration.v1.ConnectionSettings settings = 7;
    */
-  status: Integration_Status;
+  settings?: ConnectionSettings | undefined;
+
+  /**
+   * @generated from field: admiral.api.integration.v1.Connection.Status status = 5;
+   */
+  status: Connection_Status;
 
   /**
    * Why, and when, the status last left CONNECTED. Empty while connected.
@@ -59,11 +104,12 @@ export type Integration = Message<"admiral.api.integration.v1.Integration"> & {
   statusReason: string;
 
   /**
-   * The block for `kind`. Exactly one variant is populated.
+   * Changes whenever the connection does. Send it back on rename or delete
+   * to refuse the change if someone else changed the connection first.
    *
-   * @generated from field: admiral.api.integration.v1.IntegrationSettings settings = 7;
+   * @generated from field: string etag = 9;
    */
-  settings?: IntegrationSettings | undefined;
+  etag: string;
 
   /**
    * Who connected it.
@@ -84,50 +130,25 @@ export type Integration = Message<"admiral.api.integration.v1.Integration"> & {
 };
 
 /**
- * Describes the message admiral.api.integration.v1.Integration.
- * Use `create(IntegrationSchema)` to create a new message.
+ * Describes the message admiral.api.integration.v1.Connection.
+ * Use `create(ConnectionSchema)` to create a new message.
  */
-export const IntegrationSchema: GenMessage<Integration> = /*@__PURE__*/
-  messageDesc(file_admiral_api_integration_v1_integration, 0);
+export const ConnectionSchema: GenMessage<Connection> = /*@__PURE__*/
+  messageDesc(file_admiral_api_integration_v1_integration, 1);
 
 /**
- * Kind is fixed at create and selects which settings block is populated.
- *
- * @generated from enum admiral.api.integration.v1.Integration.Kind
+ * @generated from enum admiral.api.integration.v1.Connection.Status
  */
-export enum Integration_Kind {
-  /**
-   * @generated from enum value: KIND_UNSPECIFIED = 0;
-   */
-  UNSPECIFIED = 0,
-
-  /**
-   * Admiral's own GitHub App, installed on a GitHub organization or user.
-   *
-   * @generated from enum value: KIND_GITHUB = 1;
-   */
-  GITHUB = 1,
-}
-
-/**
- * Describes the enum admiral.api.integration.v1.Integration.Kind.
- */
-export const Integration_KindSchema: GenEnum<Integration_Kind> = /*@__PURE__*/
-  enumDesc(file_admiral_api_integration_v1_integration, 0, 0);
-
-/**
- * @generated from enum admiral.api.integration.v1.Integration.Status
- */
-export enum Integration_Status {
+export enum Connection_Status {
   /**
    * @generated from enum value: STATUS_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  STATUS_UNSPECIFIED = 0,
 
   /**
    * Reachable, and the last time Admiral used it, it worked.
    *
-   * @generated from enum value: STATUS_CONNECTED = 1;
+   * @generated from enum value: CONNECTED = 1;
    */
   CONNECTED = 1,
 
@@ -136,57 +157,58 @@ export enum Integration_Status {
    * suspended the installation, or the last use failed. `status_reason`
    * says which.
    *
-   * @generated from enum value: STATUS_NEEDS_ATTENTION = 2;
+   * @generated from enum value: NEEDS_ATTENTION = 2;
    */
   NEEDS_ATTENTION = 2,
 
   /**
    * Removed on the other side, such as an App uninstalled on GitHub. The
-   * integration stays until an administrator deletes it or installs again.
+   * connection stays until an administrator deletes it or installs again.
    *
-   * @generated from enum value: STATUS_DISCONNECTED = 3;
+   * @generated from enum value: DISCONNECTED = 3;
    */
   DISCONNECTED = 3,
 }
 
 /**
- * Describes the enum admiral.api.integration.v1.Integration.Status.
+ * Describes the enum admiral.api.integration.v1.Connection.Status.
  */
-export const Integration_StatusSchema: GenEnum<Integration_Status> = /*@__PURE__*/
-  enumDesc(file_admiral_api_integration_v1_integration, 0, 1);
+export const Connection_StatusSchema: GenEnum<Connection_Status> = /*@__PURE__*/
+  enumDesc(file_admiral_api_integration_v1_integration, 1, 0);
 
 /**
- * IntegrationSettings is what an integration connects to, one block per kind.
+ * ConnectionSettings is what a connection reaches, one block per
+ * integration.
  *
- * @generated from message admiral.api.integration.v1.IntegrationSettings
+ * @generated from message admiral.api.integration.v1.ConnectionSettings
  */
-export type IntegrationSettings = Message<"admiral.api.integration.v1.IntegrationSettings"> & {
+export type ConnectionSettings = Message<"admiral.api.integration.v1.ConnectionSettings"> & {
   /**
-   * @generated from oneof admiral.api.integration.v1.IntegrationSettings.kind
+   * @generated from oneof admiral.api.integration.v1.ConnectionSettings.kind
    */
   kind: {
     /**
-     * @generated from field: admiral.api.integration.v1.GitHubIntegrationSettings github = 1;
+     * @generated from field: admiral.api.integration.v1.GitHubConnectionSettings github = 1;
      */
-    value: GitHubIntegrationSettings;
+    value: GitHubConnectionSettings;
     case: "github";
   } | { case: undefined; value?: undefined };
 };
 
 /**
- * Describes the message admiral.api.integration.v1.IntegrationSettings.
- * Use `create(IntegrationSettingsSchema)` to create a new message.
+ * Describes the message admiral.api.integration.v1.ConnectionSettings.
+ * Use `create(ConnectionSettingsSchema)` to create a new message.
  */
-export const IntegrationSettingsSchema: GenMessage<IntegrationSettings> = /*@__PURE__*/
-  messageDesc(file_admiral_api_integration_v1_integration, 1);
+export const ConnectionSettingsSchema: GenMessage<ConnectionSettings> = /*@__PURE__*/
+  messageDesc(file_admiral_api_integration_v1_integration, 2);
 
 /**
- * GitHubIntegrationSettings describes one installation of Admiral's GitHub
+ * GitHubConnectionSettings describes one installation of Admiral's GitHub
  * App. GitHub is the source of every field, so all of it is read only.
  *
- * @generated from message admiral.api.integration.v1.GitHubIntegrationSettings
+ * @generated from message admiral.api.integration.v1.GitHubConnectionSettings
  */
-export type GitHubIntegrationSettings = Message<"admiral.api.integration.v1.GitHubIntegrationSettings"> & {
+export type GitHubConnectionSettings = Message<"admiral.api.integration.v1.GitHubConnectionSettings"> & {
   /**
    * GitHub's id for the installation.
    *
@@ -203,18 +225,18 @@ export type GitHubIntegrationSettings = Message<"admiral.api.integration.v1.GitH
   accountLogin: string;
 
   /**
-   * @generated from field: admiral.api.integration.v1.GitHubIntegrationSettings.AccountType account_type = 3;
+   * @generated from field: admiral.api.integration.v1.GitHubConnectionSettings.AccountType account_type = 3;
    */
-  accountType: GitHubIntegrationSettings_AccountType;
+  accountType: GitHubConnectionSettings_AccountType;
 
   /**
-   * @generated from field: admiral.api.integration.v1.GitHubIntegrationSettings.RepositorySelection repository_selection = 4;
+   * @generated from field: admiral.api.integration.v1.GitHubConnectionSettings.RepositorySelection repository_selection = 4;
    */
-  repositorySelection: GitHubIntegrationSettings_RepositorySelection;
+  repositorySelection: GitHubConnectionSettings_RepositorySelection;
 
   /**
    * Full names, `owner/name`, when the selection is SELECTED. Empty when it
-   * is ALL, and empty on a DISCONNECTED integration.
+   * is ALL, and empty on a DISCONNECTED connection.
    *
    * @generated from field: repeated string repositories = 5;
    */
@@ -222,7 +244,7 @@ export type GitHubIntegrationSettings = Message<"admiral.api.integration.v1.GitH
 
   /**
    * The page on GitHub where the installation is managed. Empty on a
-   * DISCONNECTED integration.
+   * DISCONNECTED connection.
    *
    * @generated from field: string url = 6;
    */
@@ -237,96 +259,89 @@ export type GitHubIntegrationSettings = Message<"admiral.api.integration.v1.GitH
 };
 
 /**
- * Describes the message admiral.api.integration.v1.GitHubIntegrationSettings.
- * Use `create(GitHubIntegrationSettingsSchema)` to create a new message.
+ * Describes the message admiral.api.integration.v1.GitHubConnectionSettings.
+ * Use `create(GitHubConnectionSettingsSchema)` to create a new message.
  */
-export const GitHubIntegrationSettingsSchema: GenMessage<GitHubIntegrationSettings> = /*@__PURE__*/
-  messageDesc(file_admiral_api_integration_v1_integration, 2);
+export const GitHubConnectionSettingsSchema: GenMessage<GitHubConnectionSettings> = /*@__PURE__*/
+  messageDesc(file_admiral_api_integration_v1_integration, 3);
 
 /**
  * AccountType is what the App is installed on.
  *
- * @generated from enum admiral.api.integration.v1.GitHubIntegrationSettings.AccountType
+ * @generated from enum admiral.api.integration.v1.GitHubConnectionSettings.AccountType
  */
-export enum GitHubIntegrationSettings_AccountType {
+export enum GitHubConnectionSettings_AccountType {
   /**
    * @generated from enum value: ACCOUNT_TYPE_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  ACCOUNT_TYPE_UNSPECIFIED = 0,
 
   /**
-   * @generated from enum value: ACCOUNT_TYPE_ORGANIZATION = 1;
+   * @generated from enum value: ORGANIZATION = 1;
    */
   ORGANIZATION = 1,
 
   /**
-   * @generated from enum value: ACCOUNT_TYPE_USER = 2;
+   * @generated from enum value: USER = 2;
    */
   USER = 2,
 }
 
 /**
- * Describes the enum admiral.api.integration.v1.GitHubIntegrationSettings.AccountType.
+ * Describes the enum admiral.api.integration.v1.GitHubConnectionSettings.AccountType.
  */
-export const GitHubIntegrationSettings_AccountTypeSchema: GenEnum<GitHubIntegrationSettings_AccountType> = /*@__PURE__*/
-  enumDesc(file_admiral_api_integration_v1_integration, 2, 0);
+export const GitHubConnectionSettings_AccountTypeSchema: GenEnum<GitHubConnectionSettings_AccountType> = /*@__PURE__*/
+  enumDesc(file_admiral_api_integration_v1_integration, 3, 0);
 
 /**
  * RepositorySelection is how the installation was scoped on GitHub.
  *
- * @generated from enum admiral.api.integration.v1.GitHubIntegrationSettings.RepositorySelection
+ * @generated from enum admiral.api.integration.v1.GitHubConnectionSettings.RepositorySelection
  */
-export enum GitHubIntegrationSettings_RepositorySelection {
+export enum GitHubConnectionSettings_RepositorySelection {
   /**
    * @generated from enum value: REPOSITORY_SELECTION_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  REPOSITORY_SELECTION_UNSPECIFIED = 0,
 
   /**
    * Every repository the account has, including ones created later.
    *
-   * @generated from enum value: REPOSITORY_SELECTION_ALL = 1;
+   * @generated from enum value: ALL = 1;
    */
   ALL = 1,
 
   /**
    * The repositories listed in `repositories` and no others.
    *
-   * @generated from enum value: REPOSITORY_SELECTION_SELECTED = 2;
+   * @generated from enum value: SELECTED = 2;
    */
   SELECTED = 2,
 }
 
 /**
- * Describes the enum admiral.api.integration.v1.GitHubIntegrationSettings.RepositorySelection.
+ * Describes the enum admiral.api.integration.v1.GitHubConnectionSettings.RepositorySelection.
  */
-export const GitHubIntegrationSettings_RepositorySelectionSchema: GenEnum<GitHubIntegrationSettings_RepositorySelection> = /*@__PURE__*/
-  enumDesc(file_admiral_api_integration_v1_integration, 2, 1);
+export const GitHubConnectionSettings_RepositorySelectionSchema: GenEnum<GitHubConnectionSettings_RepositorySelection> = /*@__PURE__*/
+  enumDesc(file_admiral_api_integration_v1_integration, 3, 1);
 
 /**
+ * ListIntegrationsRequest pages through the integrations Admiral offers.
+ *
  * @generated from message admiral.api.integration.v1.ListIntegrationsRequest
  */
 export type ListIntegrationsRequest = Message<"admiral.api.integration.v1.ListIntegrationsRequest"> & {
   /**
-   * Filter expression to narrow results. Uses the Admiral filter DSL.
+   * Maximum number of integrations to return per page. Defaults to 50 when
+   * omitted or 0; must not exceed 100.
    *
-   * Filterable fields:
-   *   - `name`: filter by integration name.
-   *   - `kind`: filter by kind.
-   *   - `status`: filter by status.
-   *
-   * Example: `field['kind'] = 'KIND_GITHUB' AND field['status'] = 'STATUS_CONNECTED'`
-   *
-   * @generated from field: string filter = 2;
-   */
-  filter: string;
-
-  /**
    * @generated from field: int32 page_size = 3;
    */
   pageSize: number;
 
   /**
+   * Opaque pagination token from a previous response.
+   *
    * @generated from field: string page_token = 4;
    */
   pageToken: string;
@@ -337,9 +352,11 @@ export type ListIntegrationsRequest = Message<"admiral.api.integration.v1.ListIn
  * Use `create(ListIntegrationsRequestSchema)` to create a new message.
  */
 export const ListIntegrationsRequestSchema: GenMessage<ListIntegrationsRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_integration_v1_integration, 3);
+  messageDesc(file_admiral_api_integration_v1_integration, 4);
 
 /**
+ * ListIntegrationsResponse contains a page of integrations.
+ *
  * @generated from message admiral.api.integration.v1.ListIntegrationsResponse
  */
 export type ListIntegrationsResponse = Message<"admiral.api.integration.v1.ListIntegrationsResponse"> & {
@@ -359,16 +376,20 @@ export type ListIntegrationsResponse = Message<"admiral.api.integration.v1.ListI
  * Use `create(ListIntegrationsResponseSchema)` to create a new message.
  */
 export const ListIntegrationsResponseSchema: GenMessage<ListIntegrationsResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_integration_v1_integration, 4);
+  messageDesc(file_admiral_api_integration_v1_integration, 5);
 
 /**
+ * GetIntegrationRequest identifies an integration to retrieve.
+ *
  * @generated from message admiral.api.integration.v1.GetIntegrationRequest
  */
 export type GetIntegrationRequest = Message<"admiral.api.integration.v1.GetIntegrationRequest"> & {
   /**
-   * @generated from field: string integration_id = 2;
+   * The integration's name, `integrations/{integration}`.
+   *
+   * @generated from field: string name = 2;
    */
-  integrationId: string;
+  name: string;
 };
 
 /**
@@ -376,9 +397,11 @@ export type GetIntegrationRequest = Message<"admiral.api.integration.v1.GetInteg
  * Use `create(GetIntegrationRequestSchema)` to create a new message.
  */
 export const GetIntegrationRequestSchema: GenMessage<GetIntegrationRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_integration_v1_integration, 5);
+  messageDesc(file_admiral_api_integration_v1_integration, 6);
 
 /**
+ * GetIntegrationResponse contains the requested integration.
+ *
  * @generated from message admiral.api.integration.v1.GetIntegrationResponse
  */
 export type GetIntegrationResponse = Message<"admiral.api.integration.v1.GetIntegrationResponse"> & {
@@ -393,46 +416,239 @@ export type GetIntegrationResponse = Message<"admiral.api.integration.v1.GetInte
  * Use `create(GetIntegrationResponseSchema)` to create a new message.
  */
 export const GetIntegrationResponseSchema: GenMessage<GetIntegrationResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_integration_v1_integration, 6);
-
-/**
- * @generated from message admiral.api.integration.v1.DeleteIntegrationRequest
- */
-export type DeleteIntegrationRequest = Message<"admiral.api.integration.v1.DeleteIntegrationRequest"> & {
-  /**
-   * @generated from field: string integration_id = 2;
-   */
-  integrationId: string;
-};
-
-/**
- * Describes the message admiral.api.integration.v1.DeleteIntegrationRequest.
- * Use `create(DeleteIntegrationRequestSchema)` to create a new message.
- */
-export const DeleteIntegrationRequestSchema: GenMessage<DeleteIntegrationRequest> = /*@__PURE__*/
   messageDesc(file_admiral_api_integration_v1_integration, 7);
 
 /**
- * @generated from message admiral.api.integration.v1.DeleteIntegrationResponse
+ * ListConnectionsRequest pages through your organization's connections.
+ *
+ * @generated from message admiral.api.integration.v1.ListConnectionsRequest
  */
-export type DeleteIntegrationResponse = Message<"admiral.api.integration.v1.DeleteIntegrationResponse"> & {
+export type ListConnectionsRequest = Message<"admiral.api.integration.v1.ListConnectionsRequest"> & {
+  /**
+   * The integration whose connections to list, `integrations/{integration}`.
+   * `integrations/-` lists the connections to every integration.
+   *
+   * @generated from field: string parent = 1;
+   */
+  parent: string;
+
+  /**
+   * Maximum number of connections to return per page. Defaults to 50 when
+   * omitted or 0; must not exceed 100.
+   *
+   * @generated from field: int32 page_size = 3;
+   */
+  pageSize: number;
+
+  /**
+   * Opaque pagination token from a previous response.
+   *
+   * @generated from field: string page_token = 4;
+   */
+  pageToken: string;
+
+  /**
+   * An AIP-160 filter expression. Filterable fields are `name` and
+   * `status`.
+   *
+   * Example: `status = NEEDS_ATTENTION`
+   *
+   * `uid` is filterable too: `uid = "a" OR uid = "b"` reads up to 100 of
+   * them by uid in one call.
+   *
+   * @generated from field: string filter = 2;
+   */
+  filter: string;
 };
 
 /**
- * Describes the message admiral.api.integration.v1.DeleteIntegrationResponse.
- * Use `create(DeleteIntegrationResponseSchema)` to create a new message.
+ * Describes the message admiral.api.integration.v1.ListConnectionsRequest.
+ * Use `create(ListConnectionsRequestSchema)` to create a new message.
  */
-export const DeleteIntegrationResponseSchema: GenMessage<DeleteIntegrationResponse> = /*@__PURE__*/
+export const ListConnectionsRequestSchema: GenMessage<ListConnectionsRequest> = /*@__PURE__*/
   messageDesc(file_admiral_api_integration_v1_integration, 8);
 
 /**
+ * ListConnectionsResponse contains a page of connections.
+ *
+ * @generated from message admiral.api.integration.v1.ListConnectionsResponse
+ */
+export type ListConnectionsResponse = Message<"admiral.api.integration.v1.ListConnectionsResponse"> & {
+  /**
+   * @generated from field: repeated admiral.api.integration.v1.Connection connections = 1;
+   */
+  connections: Connection[];
+
+  /**
+   * @generated from field: string next_page_token = 2;
+   */
+  nextPageToken: string;
+};
+
+/**
+ * Describes the message admiral.api.integration.v1.ListConnectionsResponse.
+ * Use `create(ListConnectionsResponseSchema)` to create a new message.
+ */
+export const ListConnectionsResponseSchema: GenMessage<ListConnectionsResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_integration_v1_integration, 9);
+
+/**
+ * GetConnectionRequest identifies a connection to retrieve.
+ *
+ * @generated from message admiral.api.integration.v1.GetConnectionRequest
+ */
+export type GetConnectionRequest = Message<"admiral.api.integration.v1.GetConnectionRequest"> & {
+  /**
+   * The connection's name, by its id or its uid. The integration may be
+   * `-` when the last segment is a uid.
+   *
+   * @generated from field: string name = 1;
+   */
+  name: string;
+};
+
+/**
+ * Describes the message admiral.api.integration.v1.GetConnectionRequest.
+ * Use `create(GetConnectionRequestSchema)` to create a new message.
+ */
+export const GetConnectionRequestSchema: GenMessage<GetConnectionRequest> = /*@__PURE__*/
+  messageDesc(file_admiral_api_integration_v1_integration, 10);
+
+/**
+ * GetConnectionResponse contains the requested connection.
+ *
+ * @generated from message admiral.api.integration.v1.GetConnectionResponse
+ */
+export type GetConnectionResponse = Message<"admiral.api.integration.v1.GetConnectionResponse"> & {
+  /**
+   * @generated from field: admiral.api.integration.v1.Connection connection = 1;
+   */
+  connection?: Connection | undefined;
+};
+
+/**
+ * Describes the message admiral.api.integration.v1.GetConnectionResponse.
+ * Use `create(GetConnectionResponseSchema)` to create a new message.
+ */
+export const GetConnectionResponseSchema: GenMessage<GetConnectionResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_integration_v1_integration, 11);
+
+/**
+ * RenameConnectionRequest gives a connection a new id.
+ *
+ * @generated from message admiral.api.integration.v1.RenameConnectionRequest
+ */
+export type RenameConnectionRequest = Message<"admiral.api.integration.v1.RenameConnectionRequest"> & {
+  /**
+   * The connection's current name, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
+   */
+  name: string;
+
+  /**
+   * The new id. Lowercase letters, digits and hyphens, starting and ending
+   * with a letter or digit, 1 to 63 characters. It may not have the shape of
+   * a uid (`int-` and twelve characters).
+   *
+   * @generated from field: string connection_id = 2;
+   */
+  connectionId: string;
+
+  /**
+   * When set, the rename is refused unless it matches the connection's
+   * current etag.
+   *
+   * @generated from field: string etag = 3;
+   */
+  etag: string;
+};
+
+/**
+ * Describes the message admiral.api.integration.v1.RenameConnectionRequest.
+ * Use `create(RenameConnectionRequestSchema)` to create a new message.
+ */
+export const RenameConnectionRequestSchema: GenMessage<RenameConnectionRequest> = /*@__PURE__*/
+  messageDesc(file_admiral_api_integration_v1_integration, 12);
+
+/**
+ * RenameConnectionResponse contains the renamed connection.
+ *
+ * @generated from message admiral.api.integration.v1.RenameConnectionResponse
+ */
+export type RenameConnectionResponse = Message<"admiral.api.integration.v1.RenameConnectionResponse"> & {
+  /**
+   * The connection under its new name.
+   *
+   * @generated from field: admiral.api.integration.v1.Connection connection = 1;
+   */
+  connection?: Connection | undefined;
+};
+
+/**
+ * Describes the message admiral.api.integration.v1.RenameConnectionResponse.
+ * Use `create(RenameConnectionResponseSchema)` to create a new message.
+ */
+export const RenameConnectionResponseSchema: GenMessage<RenameConnectionResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_integration_v1_integration, 13);
+
+/**
+ * DeleteConnectionRequest identifies a connection to delete.
+ *
+ * @generated from message admiral.api.integration.v1.DeleteConnectionRequest
+ */
+export type DeleteConnectionRequest = Message<"admiral.api.integration.v1.DeleteConnectionRequest"> & {
+  /**
+   * The connection's name, by its id or its uid.
+   *
+   * @generated from field: string name = 2;
+   */
+  name: string;
+
+  /**
+   * When set, the delete is refused unless it matches the connection's
+   * current etag.
+   *
+   * @generated from field: string etag = 3;
+   */
+  etag: string;
+};
+
+/**
+ * Describes the message admiral.api.integration.v1.DeleteConnectionRequest.
+ * Use `create(DeleteConnectionRequestSchema)` to create a new message.
+ */
+export const DeleteConnectionRequestSchema: GenMessage<DeleteConnectionRequest> = /*@__PURE__*/
+  messageDesc(file_admiral_api_integration_v1_integration, 14);
+
+/**
+ * DeleteConnectionResponse is empty on success.
+ *
+ * @generated from message admiral.api.integration.v1.DeleteConnectionResponse
+ */
+export type DeleteConnectionResponse = Message<"admiral.api.integration.v1.DeleteConnectionResponse"> & {
+};
+
+/**
+ * Describes the message admiral.api.integration.v1.DeleteConnectionResponse.
+ * Use `create(DeleteConnectionResponseSchema)` to create a new message.
+ */
+export const DeleteConnectionResponseSchema: GenMessage<DeleteConnectionResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_integration_v1_integration, 15);
+
+/**
+ * InstallIntegrationRequest starts installing Admiral's app for an
+ * integration.
+ *
  * @generated from message admiral.api.integration.v1.InstallIntegrationRequest
  */
 export type InstallIntegrationRequest = Message<"admiral.api.integration.v1.InstallIntegrationRequest"> & {
   /**
-   * @generated from field: admiral.api.integration.v1.Integration.Kind kind = 2;
+   * The integration to install, such as `integrations/github`.
+   *
+   * @generated from field: string name = 3;
    */
-  kind: Integration_Kind;
+  name: string;
 };
 
 /**
@@ -440,9 +656,11 @@ export type InstallIntegrationRequest = Message<"admiral.api.integration.v1.Inst
  * Use `create(InstallIntegrationRequestSchema)` to create a new message.
  */
 export const InstallIntegrationRequestSchema: GenMessage<InstallIntegrationRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_integration_v1_integration, 9);
+  messageDesc(file_admiral_api_integration_v1_integration, 16);
 
 /**
+ * InstallIntegrationResponse says where to send the browser.
+ *
  * @generated from message admiral.api.integration.v1.InstallIntegrationResponse
  */
 export type InstallIntegrationResponse = Message<"admiral.api.integration.v1.InstallIntegrationResponse"> & {
@@ -460,7 +678,7 @@ export type InstallIntegrationResponse = Message<"admiral.api.integration.v1.Ins
  * Use `create(InstallIntegrationResponseSchema)` to create a new message.
  */
 export const InstallIntegrationResponseSchema: GenMessage<InstallIntegrationResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_integration_v1_integration, 10);
+  messageDesc(file_admiral_api_integration_v1_integration, 17);
 
 /**
  * GitHubInstallCallback is what GitHub's callback carries beyond code and
@@ -482,16 +700,31 @@ export type GitHubInstallCallback = Message<"admiral.api.integration.v1.GitHubIn
  * Use `create(GitHubInstallCallbackSchema)` to create a new message.
  */
 export const GitHubInstallCallbackSchema: GenMessage<GitHubInstallCallback> = /*@__PURE__*/
-  messageDesc(file_admiral_api_integration_v1_integration, 11);
+  messageDesc(file_admiral_api_integration_v1_integration, 18);
 
 /**
+ * ConnectIntegrationRequest turns a vendor's callback into a connection.
+ *
  * @generated from message admiral.api.integration.v1.ConnectIntegrationRequest
  */
 export type ConnectIntegrationRequest = Message<"admiral.api.integration.v1.ConnectIntegrationRequest"> & {
   /**
-   * @generated from field: admiral.api.integration.v1.Integration.Kind kind = 2;
+   * The integration the callback is for, such as `integrations/github`.
+   *
+   * @generated from field: string parent = 5;
    */
-  kind: Integration_Kind;
+  parent: string;
+
+  /**
+   * The new connection's id, the last segment of its name. Optional; it
+   * defaults to the vendor account's login, lowercased. Lowercase letters,
+   * digits and hyphens, starting and ending with a letter or digit, 1 to 63
+   * characters. It may not have the shape of a uid (`int-` and twelve
+   * characters).
+   *
+   * @generated from field: string connection_id = 6;
+   */
+  connectionId: string;
 
   /**
    * `state` from the callback query, as InstallIntegration issued it.
@@ -509,8 +742,8 @@ export type ConnectIntegrationRequest = Message<"admiral.api.integration.v1.Conn
   code: string;
 
   /**
-   * What the vendor's callback carries beyond code and state, for the kinds
-   * whose callback does. Required for KIND_GITHUB.
+   * What the vendor's callback carries beyond code and state, for the
+   * integrations whose callback does. Required for `integrations/github`.
    *
    * @generated from oneof admiral.api.integration.v1.ConnectIntegrationRequest.callback
    */
@@ -521,6 +754,18 @@ export type ConnectIntegrationRequest = Message<"admiral.api.integration.v1.Conn
     value: GitHubInstallCallback;
     case: "github";
   } | { case: undefined; value?: undefined };
+
+  /**
+   * A UUID the client generates once per create and sends again on every
+   * retry. A repeat within 24 hours returns the first result and creates
+   * nothing. The same id with a different request is refused with
+   * INVALID_ARGUMENT. Without one, every call creates.
+   * A repeat returns the connection the first call made, even though the
+   * vendor's code is single-use.
+   *
+   * @generated from field: string request_id = 7;
+   */
+  requestId: string;
 };
 
 /**
@@ -528,16 +773,18 @@ export type ConnectIntegrationRequest = Message<"admiral.api.integration.v1.Conn
  * Use `create(ConnectIntegrationRequestSchema)` to create a new message.
  */
 export const ConnectIntegrationRequestSchema: GenMessage<ConnectIntegrationRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_integration_v1_integration, 12);
+  messageDesc(file_admiral_api_integration_v1_integration, 19);
 
 /**
+ * ConnectIntegrationResponse contains the connection.
+ *
  * @generated from message admiral.api.integration.v1.ConnectIntegrationResponse
  */
 export type ConnectIntegrationResponse = Message<"admiral.api.integration.v1.ConnectIntegrationResponse"> & {
   /**
-   * @generated from field: admiral.api.integration.v1.Integration integration = 1;
+   * @generated from field: admiral.api.integration.v1.Connection connection = 1;
    */
-  integration?: Integration | undefined;
+  connection?: Connection | undefined;
 };
 
 /**
@@ -545,30 +792,40 @@ export type ConnectIntegrationResponse = Message<"admiral.api.integration.v1.Con
  * Use `create(ConnectIntegrationResponseSchema)` to create a new message.
  */
 export const ConnectIntegrationResponseSchema: GenMessage<ConnectIntegrationResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_integration_v1_integration, 13);
+  messageDesc(file_admiral_api_integration_v1_integration, 20);
 
 /**
- * IntegrationAPI lists and manages the integrations your organization
- * connects: one resource with a kind, a settings block per kind and a
- * status. An organization connects GitHub once, here; a project or
- * environment then names the integration and sets what it uses from it.
+ * IntegrationAPI lists the outside services Admiral integrates with, and
+ * manages the connections your organization holds to them.
  *
- * The GitHub kind is an installation of Admiral's own GitHub App. It holds no
- * credential of yours: Admiral's App key stays with Admiral, and the
- * installation is what GitHub lets Admiral do on your repositories. Only
- * the GitHub kind exists today.
+ * An integration is a kind of outside service, such as
+ * `integrations/github`. It is a read-only catalog entry, the same for every
+ * organization. A connection is what your organization holds to one account
+ * on that service, such as `integrations/github/connections/acme`, with a
+ * settings block for its integration and a status. An organization connects
+ * a GitHub account once, here, and a source then names the connection by
+ * its `uid`.
  *
- * An installed kind connects in two steps. `InstallIntegration` returns the
- * vendor URL to open; the person installs Admiral's app there; the vendor
- * returns to Admiral with a code, and `ConnectIntegration` turns that
- * callback into the integration.
+ * A connection's id defaults to the vendor account's login, and it can be
+ * renamed with RenameConnection. Its `uid` addresses it too, as
+ * `integrations/github/connections/int-01jd8x4q2m7a`, and never changes.
+ *
+ * The GitHub integration is Admiral's own GitHub App. A connection to it is
+ * an installation of that App, and holds no credential of yours: Admiral's
+ * App key stays with Admiral, and the installation is what GitHub lets
+ * Admiral do on your repositories. GitHub is the only integration.
+ *
+ * An installed integration connects in two steps. `InstallIntegration`
+ * returns the vendor URL to open, the person installs Admiral's app there,
+ * the vendor returns to Admiral with a code, and `ConnectIntegration` turns
+ * that callback into a connection.
  *
  * @generated from service admiral.api.integration.v1.IntegrationAPI
  */
 export const IntegrationAPI: GenService<{
   /**
-   * ListIntegrations pages through your organization's integrations, every
-   * status included.
+   * ListIntegrations pages through the integrations Admiral offers, ordered
+   * by id.
    *
    * Scope: `integration:read`
    *
@@ -580,7 +837,9 @@ export const IntegrationAPI: GenService<{
     output: typeof ListIntegrationsResponseSchema;
   },
   /**
-   * GetIntegration returns one integration by id.
+   * GetIntegration returns one integration by name.
+   *
+   *   - NOT_FOUND when Admiral offers no integration with that name.
    *
    * Scope: `integration:read`
    *
@@ -592,29 +851,84 @@ export const IntegrationAPI: GenService<{
     output: typeof GetIntegrationResponseSchema;
   },
   /**
-   * DeleteIntegration removes an integration. For the GitHub kind it also
-   * uninstalls Admiral's App from your GitHub account, so nothing is left
-   * installed that reaches nothing. A project or environment that named the
-   * integration keeps its reference and reports it missing.
+   * ListConnections pages through your organization's connections to one
+   * integration, every status included, ordered by name. A parent of
+   * `integrations/-` lists the connections to every integration.
+   *
+   * Scope: `integration:read`
+   *
+   * @generated from rpc admiral.api.integration.v1.IntegrationAPI.ListConnections
+   */
+  listConnections: {
+    methodKind: "unary";
+    input: typeof ListConnectionsRequestSchema;
+    output: typeof ListConnectionsResponseSchema;
+  },
+  /**
+   * GetConnection returns one connection by name.
+   *
+   *   - NOT_FOUND when no connection has that name.
+   *
+   * Scope: `integration:read`
+   *
+   * @generated from rpc admiral.api.integration.v1.IntegrationAPI.GetConnection
+   */
+  getConnection: {
+    methodKind: "unary";
+    input: typeof GetConnectionRequestSchema;
+    output: typeof GetConnectionResponseSchema;
+  },
+  /**
+   * RenameConnection gives a connection a new id. Its `uid` stays the same,
+   * so every source that names it keeps working. Afterwards the old name is
+   * not found, and a new connection may take the old id.
+   *
+   *   - ALREADY_EXISTS when another connection to the same integration has
+   *     the new id.
+   *   - ABORTED when `etag` is set and the connection changed since it was
+   *     read.
    *
    * Scope: `integration:write`
    *
-   * @generated from rpc admiral.api.integration.v1.IntegrationAPI.DeleteIntegration
+   * @generated from rpc admiral.api.integration.v1.IntegrationAPI.RenameConnection
    */
-  deleteIntegration: {
+  renameConnection: {
     methodKind: "unary";
-    input: typeof DeleteIntegrationRequestSchema;
-    output: typeof DeleteIntegrationResponseSchema;
+    input: typeof RenameConnectionRequestSchema;
+    output: typeof RenameConnectionResponseSchema;
   },
   /**
-   * InstallIntegration returns where to install Admiral's app of the given
-   * kind: the vendor URL to open in a browser, carrying a signed state that
-   * binds this organization, the calling user and the kind for ten minutes.
-   * Nothing is written until `ConnectIntegration`.
+   * DeleteConnection removes a connection. For the GitHub integration it
+   * also uninstalls Admiral's App from your GitHub account, so nothing is
+   * left installed that reaches nothing. A source that named the connection
+   * keeps its reference and reports it missing.
    *
-   * For KIND_GITHUB the person must be an owner of the GitHub organization,
-   * since GitHub lets only an owner install an app that asks for
-   * organization permissions.
+   *   - ABORTED when `etag` is set and the connection changed since it was
+   *     read.
+   *
+   * Scope: `integration:write`
+   *
+   * @generated from rpc admiral.api.integration.v1.IntegrationAPI.DeleteConnection
+   */
+  deleteConnection: {
+    methodKind: "unary";
+    input: typeof DeleteConnectionRequestSchema;
+    output: typeof DeleteConnectionResponseSchema;
+  },
+  /**
+   * InstallIntegration returns where to install Admiral's app for the named
+   * integration: the vendor URL to open in a browser, carrying a signed
+   * state that binds this organization, the calling user and the
+   * integration for ten minutes. Nothing is written until
+   * `ConnectIntegration`.
+   *
+   * For `integrations/github` the person must be an owner of the GitHub
+   * organization, since GitHub lets only an owner install an app that asks
+   * for organization permissions.
+   *
+   *   - NOT_FOUND when Admiral offers no integration with that name.
+   *   - INVALID_ARGUMENT when the integration is not installed through an
+   *     app.
    *
    * Scope: `integration:write`
    *
@@ -626,22 +940,24 @@ export const IntegrationAPI: GenService<{
     output: typeof InstallIntegrationResponseSchema;
   },
   /**
-   * ConnectIntegration turns the vendor's callback into an integration. The
-   * callback carries the state `InstallIntegration` issued, a single-use code
-   * the vendor issued for the user who installed, and for KIND_GITHUB the
-   * installation id. Admiral proves the installation is the user's before it
-   * binds it.
+   * ConnectIntegration turns the vendor's callback into a connection. The
+   * callback carries the state `InstallIntegration` issued, a single-use
+   * code the vendor issued for the user who installed, and for
+   * `integrations/github` the installation id. Admiral proves the
+   * installation is the user's before it binds it.
    *
-   * The integration's name is the vendor account's login, lowercased.
+   * The connection's id is `connection_id` when it is set, and otherwise the
+   * vendor account's login, lowercased.
    *
-   *   - INVALID_ARGUMENT when the callback variant does not match `kind`.
+   *   - INVALID_ARGUMENT when the callback variant does not match `parent`.
    *   - FAILED_PRECONDITION when the state is invalid or expired, or the
    *     vendor rejected the code. Install again.
    *   - PERMISSION_DENIED when the state belongs to another organization or
    *     user, or the installation is not the user's.
-   *   - ALREADY_EXISTS when another organization holds this installation.
-   *   - OK with the existing integration when this organization already
-   *     holds it, including a reinstall of a disconnected one.
+   *   - ALREADY_EXISTS when another organization holds this installation, or
+   *     another connection to the integration has the id.
+   *   - OK with the existing connection when this organization already
+   *     holds the installation, including a reinstall of a disconnected one.
    *
    * Scope: `integration:write`
    *

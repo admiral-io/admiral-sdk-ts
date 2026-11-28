@@ -8,6 +8,7 @@ import type { ActorRef } from "./actor_pb.js";
 import { file_admiral_common_v1_actor } from "./actor_pb.js";
 import { file_buf_validate_validate } from "../../../buf/validate/validate_pb.js";
 import { file_google_api_field_behavior } from "../../../google/api/field_behavior_pb.js";
+import { file_google_api_resource } from "../../../google/api/resource_pb.js";
 import type { Timestamp } from "@bufbuild/protobuf/wkt";
 import { file_google_protobuf_timestamp } from "@bufbuild/protobuf/wkt";
 import type { Message } from "@bufbuild/protobuf";
@@ -16,7 +17,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/common/v1/apikey.proto.
  */
 export const file_admiral_common_v1_apikey: GenFile = /*@__PURE__*/
-  fileDesc("Ch5hZG1pcmFsL2NvbW1vbi92MS9hcGlrZXkucHJvdG8SEWFkbWlyYWwuY29tbW9uLnYxIvsECgZBcGlLZXkSKAoCaWQYASABKAlCHOBBA7pIFtgBAXIRMg9ea2V5LVswLTlhLXpdKyQSNQoPb3JnYW5pemF0aW9uX2lkGAIgASgJQhzgQQO6SBbYAQFyETIPXm9yZy1bMC05YS16XSskEjoKBG5hbWUYAyABKAlCLLpIKXInEAEYPzIhXlthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEg4KBnNjb3BlcxgFIAMoCRI0CgZzdGF0dXMYBiABKA4yHy5hZG1pcmFsLmNvbW1vbi52MS5BcGlLZXlTdGF0dXNCA+BBAxI5CgxiaW5kaW5nX3R5cGUYByABKA4yHi5hZG1pcmFsLmNvbW1vbi52MS5CaW5kaW5nVHlwZUID4EEDEjUKCmJpbmRpbmdfaWQYCCABKAlCIeBBA7pIG9gBAXIWMhReKHVzcnxzYSktWzAtOWEtel0rJBIzCgpleHBpcmVzX2F0GAkgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEFEjUKDGxhc3RfdXNlZF9hdBgKIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxIzCgpyZXZva2VkX2F0GAsgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjQKCmNyZWF0ZWRfYnkYDCABKAsyGy5hZG1pcmFsLmNvbW1vbi52MS5BY3RvclJlZkID4EEDEjMKCmNyZWF0ZWRfYXQYDSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQNKBAgEEAVSCmtleV9wcmVmaXgqZAoLQmluZGluZ1R5cGUSHAoYQklORElOR19UWVBFX1VOU1BFQ0lGSUVEEAASFQoRQklORElOR19UWVBFX1VTRVIQARIgChxCSU5ESU5HX1RZUEVfU0VSVklDRV9BQ0NPVU5UEAIqZQoMQXBpS2V5U3RhdHVzEh4KGkFQSV9LRVlfU1RBVFVTX1VOU1BFQ0lGSUVEEAASGQoVQVBJX0tFWV9TVEFUVVNfQUNUSVZFEAESGgoWQVBJX0tFWV9TVEFUVVNfUkVWT0tFRBACQk9aTWJ1Zi5idWlsZC9nZW4vZ28vYWRtaXJhbC9jb21tb24vcHJvdG9jb2xidWZmZXJzL2dvL2FkbWlyYWwvY29tbW9uL3YxO2NvbW1vbnYxYgZwcm90bzM", [file_admiral_common_v1_actor, file_buf_validate_validate, file_google_api_field_behavior, file_google_protobuf_timestamp]);
+  fileDesc("Ch5hZG1pcmFsL2NvbW1vbi92MS9hcGlrZXkucHJvdG8SEWFkbWlyYWwuY29tbW9uLnYxIp0HCgZBcGlLZXkSkwEKBG5hbWUYAyABKAlChAHgQQi6SH7YAQFyeTJ3Xih1c2Vycy8odXNyLVswLTlhLXpdK3wtKXxzZXJ2aWNlQWNjb3VudHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkpL2FwaUtleXMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSKQoDdWlkGAEgASgJQhzgQQO6SBbYAQFyETIPXmtleS1bMC05YS16XSskEjUKD29yZ2FuaXphdGlvbl9pZBgCIAEoCUIc4EEDukgW2AEBchEyD15vcmctWzAtOWEtel0rJBIjCgxkaXNwbGF5X25hbWUYDiABKAlCCLpIBXIDGIABSACIAQESDgoGc2NvcGVzGAUgAygJEjMKCmV4cGlyZXNfYXQYCSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQUSOQoMYmluZGluZ190eXBlGAcgASgOMh4uYWRtaXJhbC5jb21tb24udjEuQmluZGluZ1R5cGVCA+BBAxI1CgpiaW5kaW5nX2lkGAggASgJQiHgQQO6SBvYAQFyFjIUXih1c3J8c2EpLVswLTlhLXpdKyQSNAoGc3RhdHVzGAYgASgOMh8uYWRtaXJhbC5jb21tb24udjEuQXBpS2V5U3RhdHVzQgPgQQMSNQoMbGFzdF91c2VkX2F0GAogASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnJldm9rZWRfYXQYCyABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSEQoEZXRhZxgPIAEoCUID4EEDEjQKCmNyZWF0ZWRfYnkYDCABKAsyGy5hZG1pcmFsLmNvbW1vbi52MS5BY3RvclJlZkID4EEDEjMKCmNyZWF0ZWRfYXQYDSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQM6fOpBeQoRYWRtaXJhbC5pby9BcGlLZXkSHnVzZXJzL3t1c2VyfS9hcGlLZXlzL3thcGlfa2V5fRIzc2VydmljZUFjY291bnRzL3tzZXJ2aWNlX2FjY291bnR9L2FwaUtleXMve2FwaV9rZXl9KgdhcGlLZXlzMgZhcGlLZXlCDwoNX2Rpc3BsYXlfbmFtZUoECAQQBVIKa2V5X3ByZWZpeCpKCgtCaW5kaW5nVHlwZRIcChhCSU5ESU5HX1RZUEVfVU5TUEVDSUZJRUQQABIICgRVU0VSEAESEwoPU0VSVklDRV9BQ0NPVU5UEAIqRwoMQXBpS2V5U3RhdHVzEh4KGkFQSV9LRVlfU1RBVFVTX1VOU1BFQ0lGSUVEEAASCgoGQUNUSVZFEAESCwoHUkVWT0tFRBACQk9aTWJ1Zi5idWlsZC9nZW4vZ28vYWRtaXJhbC9jb21tb24vcHJvdG9jb2xidWZmZXJzL2dvL2FkbWlyYWwvY29tbW9uL3YxO2NvbW1vbnYxYgZwcm90bzM", [file_admiral_common_v1_actor, file_buf_validate_validate, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
 
 /**
  * ApiKey contains metadata for an opaque, long-lived credential issued by
@@ -31,17 +32,27 @@ export const file_admiral_common_v1_apikey: GenFile = /*@__PURE__*/
  * Create response. This message carries only metadata; the secret is never
  * retrievable afterwards.
  *
- * A user manages their own keys through ApiKeyAPI (/v1/api-keys).
+ * The platform's ApiKeyAPI returns it from every RPC, ResolveApiKey included.
  *
  * @generated from message admiral.common.v1.ApiKey
  */
 export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
   /**
-   * Unique identifier for the key.
+   * The key's name, such as `users/usr-01j9t5b6c3h1/apiKeys/ci-deploy`. The
+   * parent is the binding, and the last segment is the key's id, unique among
+   * the binding's keys. Identifies the key on update.
    *
-   * @generated from field: string id = 1;
+   * @generated from field: string name = 3;
    */
-  id: string;
+  name: string;
+
+  /**
+   * `key-` and twelve base36 characters. Never changes and is never reused;
+   * the secret embeds its suffix, and every reference holds it.
+   *
+   * @generated from field: string uid = 1;
+   */
+  uid: string;
 
   /**
    * The organization this key belongs to, and the `tid` of every access token
@@ -57,13 +68,11 @@ export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
   organizationId: string;
 
   /**
-   * URL-safe, human-readable identifier for the key (e.g., "ci-deploy-key").
-   * Unique within the parent resource. Lowercase alphanumeric and hyphens only,
-   * must start with a letter and end with an alphanumeric character (1-63 chars).
+   * A label for people. Optional.
    *
-   * @generated from field: string name = 3;
+   * @generated from field: optional string display_name = 14;
    */
-  name: string;
+  displayName?: string | undefined;
 
   /**
    * The scopes granted to this key, and the ceiling on any access token minted
@@ -74,11 +83,11 @@ export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
   scopes: string[];
 
   /**
-   * Current lifecycle status of the key.
+   * When the key expires. If unset, the key does not expire.
    *
-   * @generated from field: admiral.common.v1.ApiKeyStatus status = 6;
+   * @generated from field: google.protobuf.Timestamp expires_at = 9;
    */
-  status: ApiKeyStatus;
+  expiresAt?: Timestamp | undefined;
 
   /**
    * The kind of resource this key is bound to.
@@ -88,20 +97,21 @@ export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
   bindingType: BindingType;
 
   /**
-   * The id of the resource this key is bound to: a `usr-` or `sa-` id, per
+   * The uid of the resource this key is bound to: a `usr-` or `sa-` id, per
    * `binding_type`. Access tokens minted from this key carry it as their
-   * `sub`.
+   * `sub`. Kept beside `name` because the name's parent segment may be a
+   * renamable id, and this never changes.
    *
    * @generated from field: string binding_id = 8;
    */
   bindingId: string;
 
   /**
-   * When the key expires. If unset, the key does not expire.
+   * Current lifecycle status of the key.
    *
-   * @generated from field: google.protobuf.Timestamp expires_at = 9;
+   * @generated from field: admiral.common.v1.ApiKeyStatus status = 6;
    */
-  expiresAt?: Timestamp | undefined;
+  status: ApiKeyStatus;
 
   /**
    * When this key was last exchanged for an access token.
@@ -122,6 +132,14 @@ export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
    * @generated from field: google.protobuf.Timestamp revoked_at = 11;
    */
   revokedAt?: Timestamp | undefined;
+
+  /**
+   * Changes whenever the key does. Send it back on update or rename to refuse
+   * the change if someone else changed the key first.
+   *
+   * @generated from field: string etag = 15;
+   */
+  etag: string;
 
   /**
    * The user who created this key. When bound to a user, this is the key's
@@ -163,12 +181,12 @@ export enum BindingType {
    *
    * @generated from enum value: BINDING_TYPE_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  BINDING_TYPE_UNSPECIFIED = 0,
 
   /**
    * Bound to a user, and created by that user. Scopes are selected at creation.
    *
-   * @generated from enum value: BINDING_TYPE_USER = 1;
+   * @generated from enum value: USER = 1;
    */
   USER = 1,
 
@@ -177,7 +195,7 @@ export enum BindingType {
    * assigned by whoever creates the key rather than chosen. An agent has a service account;
    * which agent, if any, is resolved from the service account record.
    *
-   * @generated from enum value: BINDING_TYPE_SERVICE_ACCOUNT = 2;
+   * @generated from enum value: SERVICE_ACCOUNT = 2;
    */
   SERVICE_ACCOUNT = 2,
 }
@@ -199,19 +217,19 @@ export enum ApiKeyStatus {
    *
    * @generated from enum value: API_KEY_STATUS_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  API_KEY_STATUS_UNSPECIFIED = 0,
 
   /**
    * The key is valid and can be used to authenticate.
    *
-   * @generated from enum value: API_KEY_STATUS_ACTIVE = 1;
+   * @generated from enum value: ACTIVE = 1;
    */
   ACTIVE = 1,
 
   /**
    * The key has been permanently revoked and cannot be used.
    *
-   * @generated from enum value: API_KEY_STATUS_REVOKED = 2;
+   * @generated from enum value: REVOKED = 2;
    */
   REVOKED = 2,
 }

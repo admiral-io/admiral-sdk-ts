@@ -13,6 +13,7 @@ import { file_buf_validate_validate } from "../../../../buf/validate/validate_pb
 import { file_gnostic_openapi_v3_annotations } from "../../../../gnostic/openapi/v3/annotations_pb.js";
 import { file_google_api_annotations } from "../../../../google/api/annotations_pb.js";
 import { file_google_api_field_behavior } from "../../../../google/api/field_behavior_pb.js";
+import { file_google_api_resource } from "../../../../google/api/resource_pb.js";
 import type { FieldMask, Timestamp } from "@bufbuild/protobuf/wkt";
 import { file_google_protobuf_field_mask, file_google_protobuf_timestamp } from "@bufbuild/protobuf/wkt";
 import type { Message } from "@bufbuild/protobuf";
@@ -21,7 +22,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/apikey/v1/apikey.proto.
  */
 export const file_admiral_api_apikey_v1_apikey: GenFile = /*@__PURE__*/
-  fileDesc("CiJhZG1pcmFsL2FwaS9hcGlrZXkvdjEvYXBpa2V5LnByb3RvEhVhZG1pcmFsLmFwaS5hcGlrZXkudjEi5QMKBkFwaUtleRIoCgJpZBgBIAEoCUIc4EEDukgW2AEBchEyD15rZXktWzAtOWEtel0rJBI6CgRuYW1lGAIgASgJQiy6SClyJxABGD8yIV5bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIhCgZzY29wZXMYBCADKAlCEbpIDpIBCxD/ASIGcgQQARhAEjQKBnN0YXR1cxgFIAEoDjIfLmFkbWlyYWwuY29tbW9uLnYxLkFwaUtleVN0YXR1c0ID4EEDEjMKCmV4cGlyZXNfYXQYBiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQUSNQoMbGFzdF91c2VkX2F0GAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnJldm9rZWRfYXQYCCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSNAoKY3JlYXRlZF9ieRgJIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmQgPgQQMSMwoKY3JlYXRlZF9hdBgKIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBA0oECAMQBFIKa2V5X3ByZWZpeCJ8ChNDcmVhdGVBcGlLZXlSZXF1ZXN0EjkKB2FwaV9rZXkYBCABKAsyHS5hZG1pcmFsLmFwaS5hcGlrZXkudjEuQXBpS2V5QgngQQK6SAPIAQFKBAgBEAJKBAgCEANKBAgDEARSBG5hbWVSBnNjb3Blc1IKZXhwaXJlc19hdCJbChRDcmVhdGVBcGlLZXlSZXNwb25zZRIuCgdhcGlfa2V5GAEgASgLMh0uYWRtaXJhbC5hcGkuYXBpa2V5LnYxLkFwaUtleRITCgZzZWNyZXQYAiABKAlCA4ABASJgChJMaXN0QXBpS2V5c1JlcXVlc3QSGAoGZmlsdGVyGAEgASgJQgi6SAVyAxiACBIcCglwYWdlX3NpemUYAiABKAVCCbpIBhoEGGQoABISCgpwYWdlX3Rva2VuGAMgASgJIl8KE0xpc3RBcGlLZXlzUmVzcG9uc2USLwoIYXBpX2tleXMYASADKAsyHS5hZG1pcmFsLmFwaS5hcGlrZXkudjEuQXBpS2V5EhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSJBChBHZXRBcGlLZXlSZXF1ZXN0Ei0KCmFwaV9rZXlfaWQYASABKAlCGeBBArpIE3IRMg9ea2V5LVswLTlhLXpdKyQiQwoRR2V0QXBpS2V5UmVzcG9uc2USLgoHYXBpX2tleRgBIAEoCzIdLmFkbWlyYWwuYXBpLmFwaWtleS52MS5BcGlLZXkirQEKE1VwZGF0ZUFwaUtleVJlcXVlc3QSOQoHYXBpX2tleRgEIAEoCzIdLmFkbWlyYWwuYXBpLmFwaWtleS52MS5BcGlLZXlCCeBBArpIA8gBARIvCgt1cGRhdGVfbWFzaxgFIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2tKBAgBEAJKBAgCEANKBAgDEARSCmFwaV9rZXlfaWRSBG5hbWVSBnNjb3BlcyJGChRVcGRhdGVBcGlLZXlSZXNwb25zZRIuCgdhcGlfa2V5GAEgASgLMh0uYWRtaXJhbC5hcGkuYXBpa2V5LnYxLkFwaUtleSJEChNSZXZva2VBcGlLZXlSZXF1ZXN0Ei0KCmFwaV9rZXlfaWQYASABKAlCGeBBArpIE3IRMg9ea2V5LVswLTlhLXpdKyQiRgoUUmV2b2tlQXBpS2V5UmVzcG9uc2USLgoHYXBpX2tleRgBIAEoCzIdLmFkbWlyYWwuYXBpLmFwaWtleS52MS5BcGlLZXkyrAcKCUFwaUtleUFQSRKyAQoMQ3JlYXRlQXBpS2V5EiouYWRtaXJhbC5hcGkuYXBpa2V5LnYxLkNyZWF0ZUFwaUtleVJlcXVlc3QaKy5hZG1pcmFsLmFwaS5hcGlrZXkudjEuQ3JlYXRlQXBpS2V5UmVzcG9uc2UiSbpHHQoIQVBJIEtleXMSEUNyZWF0ZSBhbiBBUEkga2V5opckDgoMYXBpa2V5OndyaXRlgtPkkwIROgEqIgwvdjEvYXBpLWtleXMSpwEKC0xpc3RBcGlLZXlzEikuYWRtaXJhbC5hcGkuYXBpa2V5LnYxLkxpc3RBcGlLZXlzUmVxdWVzdBoqLmFkbWlyYWwuYXBpLmFwaWtleS52MS5MaXN0QXBpS2V5c1Jlc3BvbnNlIkG6RxkKCEFQSSBLZXlzEg1MaXN0IEFQSSBrZXlzopckDQoLYXBpa2V5OnJlYWSC0+STAg4SDC92MS9hcGkta2V5cxK0AQoJR2V0QXBpS2V5EicuYWRtaXJhbC5hcGkuYXBpa2V5LnYxLkdldEFwaUtleVJlcXVlc3QaKC5hZG1pcmFsLmFwaS5hcGlrZXkudjEuR2V0QXBpS2V5UmVzcG9uc2UiVLpHHwoIQVBJIEtleXMSE1JldHJpZXZlIGFuIEFQSSBrZXmilyQNCgthcGlrZXk6cmVhZILT5JMCGxIZL3YxL2FwaS1rZXlzL3thcGlfa2V5X2lkfRK/AQoMVXBkYXRlQXBpS2V5EiouYWRtaXJhbC5hcGkuYXBpa2V5LnYxLlVwZGF0ZUFwaUtleVJlcXVlc3QaKy5hZG1pcmFsLmFwaS5hcGlrZXkudjEuVXBkYXRlQXBpS2V5UmVzcG9uc2UiVrpHHQoIQVBJIEtleXMSEVVwZGF0ZSBhbiBBUEkga2V5opckDgoMYXBpa2V5OndyaXRlgtPkkwIeOgEqMhkvdjEvYXBpLWtleXMve2FwaV9rZXkuaWR9EsYBCgxSZXZva2VBcGlLZXkSKi5hZG1pcmFsLmFwaS5hcGlrZXkudjEuUmV2b2tlQXBpS2V5UmVxdWVzdBorLmFkbWlyYWwuYXBpLmFwaWtleS52MS5SZXZva2VBcGlLZXlSZXNwb25zZSJdukcdCghBUEkgS2V5cxIRUmV2b2tlIGFuIEFQSSBrZXmilyQOCgxhcGlrZXk6d3JpdGWC0+STAiU6ASoiIC92MS9hcGkta2V5cy97YXBpX2tleV9pZH0vcmV2b2tlQtcBChljb20uYWRtaXJhbC5hcGkuYXBpa2V5LnYxQgtBcGlrZXlQcm90b1ABWjZnby5hZG1pcmFsLmlvL3Nkay9wcm90by9hZG1pcmFsL2FwaS9hcGlrZXkvdjE7YXBpa2V5djGiAgNBQUGqAhVBZG1pcmFsLkFwaS5BcGlrZXkuVjHKAhVBZG1pcmFsXEFwaVxBcGlrZXlcVjHiAiFBZG1pcmFsXEFwaVxBcGlrZXlcVjFcR1BCTWV0YWRhdGHqAhhBZG1pcmFsOjpBcGk6OkFwaWtleTo6VjFiBnByb3RvMw", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_admiral_common_v1_apikey, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_protobuf_field_mask, file_google_protobuf_timestamp]);
+  fileDesc("CiJhZG1pcmFsL2FwaS9hcGlrZXkvdjEvYXBpa2V5LnByb3RvEhVhZG1pcmFsLmFwaS5hcGlrZXkudjEihwYKBkFwaUtleRKTAQoEbmFtZRgCIAEoCUKEAeBBCLpIftgBAXJ5MndeKHVzZXJzLyh1c3ItWzAtOWEtel0rfC0pfHNlcnZpY2VBY2NvdW50cy8oW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pP3wtKSkvYXBpS2V5cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIpCgN1aWQYASABKAlCHOBBA7pIFtgBAXIRMg9ea2V5LVswLTlhLXpdKyQSIwoMZGlzcGxheV9uYW1lGAsgASgJQgi6SAVyAxiAAUgAiAEBEiEKBnNjb3BlcxgEIAMoCUIRukgOkgELEP8BIgZyBBABGEASMwoKZXhwaXJlc19hdBgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBBRI0CgZzdGF0dXMYBSABKA4yHy5hZG1pcmFsLmNvbW1vbi52MS5BcGlLZXlTdGF0dXNCA+BBAxI1CgxsYXN0X3VzZWRfYXQYByABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSMwoKcmV2b2tlZF9hdBgIIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxIRCgRldGFnGAwgASgJQgPgQQMSNAoKY3JlYXRlZF9ieRgJIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmQgPgQQMSMwoKY3JlYXRlZF9hdBgKIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAzp86kF5ChFhZG1pcmFsLmlvL0FwaUtleRIedXNlcnMve3VzZXJ9L2FwaUtleXMve2FwaV9rZXl9EjNzZXJ2aWNlQWNjb3VudHMve3NlcnZpY2VfYWNjb3VudH0vYXBpS2V5cy97YXBpX2tleX0qB2FwaUtleXMyBmFwaUtleUIPCg1fZGlzcGxheV9uYW1lSgQIAxAEUgprZXlfcHJlZml4IroDChNDcmVhdGVBcGlLZXlSZXF1ZXN0EncKBnBhcmVudBgFIAEoCUJn4EEC+kETEhFhZG1pcmFsLmlvL0FwaUtlebpIS3JJMkdeKHVzZXJzL3Vzci1bMC05YS16XSt8c2VydmljZUFjY291bnRzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8pJBKwAQoKYXBpX2tleV9pZBgGIAEoCUKbAeBBArpIlAG6AWgKEmFwaV9rZXlfaWQubm90X3VpZBItYW4gQVBJIGtleSBpZCBtYXkgbm90IGhhdmUgdGhlIHNoYXBlIG9mIGEgdWlkGiMhdGhpcy5tYXRjaGVzKCdea2V5LVswLTlhLXpdezEyfSQnKXInEAEYPzIhXlthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEjkKB2FwaV9rZXkYBCABKAsyHS5hZG1pcmFsLmFwaS5hcGlrZXkudjEuQXBpS2V5QgngQQK6SAPIAQFKBAgBEAJKBAgCEANKBAgDEARKBAgHEAhSBG5hbWVSBnNjb3Blc1IKZXhwaXJlc19hdFIKcmVxdWVzdF9pZCJbChRDcmVhdGVBcGlLZXlSZXNwb25zZRIuCgdhcGlfa2V5GAEgASgLMh0uYWRtaXJhbC5hcGkuYXBpa2V5LnYxLkFwaUtleRITCgZzZWNyZXQYAiABKAlCA4ABASLZAQoSTGlzdEFwaUtleXNSZXF1ZXN0EncKBnBhcmVudBgEIAEoCUJn4EEC+kETEhFhZG1pcmFsLmlvL0FwaUtlebpIS3JJMkdeKHVzZXJzL3Vzci1bMC05YS16XSt8c2VydmljZUFjY291bnRzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8pJBIcCglwYWdlX3NpemUYAiABKAVCCbpIBhoEGGQoABISCgpwYWdlX3Rva2VuGAMgASgJEhgKBmZpbHRlchgBIAEoCUIIukgFcgMYgCAiXwoTTGlzdEFwaUtleXNSZXNwb25zZRIvCghhcGlfa2V5cxgBIAMoCzIdLmFkbWlyYWwuYXBpLmFwaWtleS52MS5BcGlLZXkSFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJIrsBChBHZXRBcGlLZXlSZXF1ZXN0EqYBCgRuYW1lGAEgASgJQpcB4EEC+kETChFhZG1pcmFsLmlvL0FwaUtlebpIe3J5MndeKHVzZXJzLyh1c3ItWzAtOWEtel0rfC0pfHNlcnZpY2VBY2NvdW50cy8oW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pP3wtKSkvYXBpS2V5cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JCJDChFHZXRBcGlLZXlSZXNwb25zZRIuCgdhcGlfa2V5GAEgASgLMh0uYWRtaXJhbC5hcGkuYXBpa2V5LnYxLkFwaUtleSKtAQoTVXBkYXRlQXBpS2V5UmVxdWVzdBI5CgdhcGlfa2V5GAQgASgLMh0uYWRtaXJhbC5hcGkuYXBpa2V5LnYxLkFwaUtleUIJ4EECukgDyAEBEi8KC3VwZGF0ZV9tYXNrGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFza0oECAEQAkoECAIQA0oECAMQBFIKYXBpX2tleV9pZFIEbmFtZVIGc2NvcGVzIkYKFFVwZGF0ZUFwaUtleVJlc3BvbnNlEi4KB2FwaV9rZXkYASABKAsyHS5hZG1pcmFsLmFwaS5hcGlrZXkudjEuQXBpS2V5Iv8CChNSZW5hbWVBcGlLZXlSZXF1ZXN0EqYBCgRuYW1lGAEgASgJQpcB4EEC+kETChFhZG1pcmFsLmlvL0FwaUtlebpIe3J5MndeKHVzZXJzLyh1c3ItWzAtOWEtel0rfC0pfHNlcnZpY2VBY2NvdW50cy8oW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pP3wtKSkvYXBpS2V5cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBKwAQoKYXBpX2tleV9pZBgCIAEoCUKbAeBBArpIlAG6AWgKEmFwaV9rZXlfaWQubm90X3VpZBItYW4gQVBJIGtleSBpZCBtYXkgbm90IGhhdmUgdGhlIHNoYXBlIG9mIGEgdWlkGiMhdGhpcy5tYXRjaGVzKCdea2V5LVswLTlhLXpdezEyfSQnKXInEAEYPzIhXlthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEgwKBGV0YWcYAyABKAkiRgoUUmVuYW1lQXBpS2V5UmVzcG9uc2USLgoHYXBpX2tleRgBIAEoCzIdLmFkbWlyYWwuYXBpLmFwaWtleS52MS5BcGlLZXkivgEKE1Jldm9rZUFwaUtleVJlcXVlc3QSpgEKBG5hbWUYASABKAlClwHgQQL6QRMKEWFkbWlyYWwuaW8vQXBpS2V5ukh7cnkyd14odXNlcnMvKHVzci1bMC05YS16XSt8LSl8c2VydmljZUFjY291bnRzLyhbYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/fC0pKS9hcGlLZXlzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kIkYKFFJldm9rZUFwaUtleVJlc3BvbnNlEi4KB2FwaV9rZXkYASABKAsyHS5hZG1pcmFsLmFwaS5hcGlrZXkudjEuQXBpS2V5MrUJCglBcGlLZXlBUEkSyAEKDENyZWF0ZUFwaUtleRIqLmFkbWlyYWwuYXBpLmFwaWtleS52MS5DcmVhdGVBcGlLZXlSZXF1ZXN0GisuYWRtaXJhbC5hcGkuYXBpa2V5LnYxLkNyZWF0ZUFwaUtleVJlc3BvbnNlIl+6Rx0KCEFQSSBLZXlzEhFDcmVhdGUgYW4gQVBJIGtleaKXJA4KDGFwaWtleTp3cml0ZYLT5JMCJzoHYXBpX2tleSIcL3YxL3twYXJlbnQ9dXNlcnMvKn0vYXBpS2V5cxK3AQoLTGlzdEFwaUtleXMSKS5hZG1pcmFsLmFwaS5hcGlrZXkudjEuTGlzdEFwaUtleXNSZXF1ZXN0GiouYWRtaXJhbC5hcGkuYXBpa2V5LnYxLkxpc3RBcGlLZXlzUmVzcG9uc2UiUbpHGQoIQVBJIEtleXMSDUxpc3QgQVBJIGtleXOilyQNCgthcGlrZXk6cmVhZILT5JMCHhIcL3YxL3twYXJlbnQ9dXNlcnMvKn0vYXBpS2V5cxK3AQoJR2V0QXBpS2V5EicuYWRtaXJhbC5hcGkuYXBpa2V5LnYxLkdldEFwaUtleVJlcXVlc3QaKC5hZG1pcmFsLmFwaS5hcGlrZXkudjEuR2V0QXBpS2V5UmVzcG9uc2UiV7pHHwoIQVBJIEtleXMSE1JldHJpZXZlIGFuIEFQSSBrZXmilyQNCgthcGlrZXk6cmVhZILT5JMCHhIcL3YxL3tuYW1lPXVzZXJzLyovYXBpS2V5cy8qfRLQAQoMVXBkYXRlQXBpS2V5EiouYWRtaXJhbC5hcGkuYXBpa2V5LnYxLlVwZGF0ZUFwaUtleVJlcXVlc3QaKy5hZG1pcmFsLmFwaS5hcGlrZXkudjEuVXBkYXRlQXBpS2V5UmVzcG9uc2UiZ7pHHQoIQVBJIEtleXMSEVVwZGF0ZSBhbiBBUEkga2V5opckDgoMYXBpa2V5OndyaXRlgtPkkwIvOgdhcGlfa2V5MiQvdjEve2FwaV9rZXkubmFtZT11c2Vycy8qL2FwaUtleXMvKn0SyQEKDFJlbmFtZUFwaUtleRIqLmFkbWlyYWwuYXBpLmFwaWtleS52MS5SZW5hbWVBcGlLZXlSZXF1ZXN0GisuYWRtaXJhbC5hcGkuYXBpa2V5LnYxLlJlbmFtZUFwaUtleVJlc3BvbnNlImC6Rx0KCEFQSSBLZXlzEhFSZW5hbWUgYW4gQVBJIGtleaKXJA4KDGFwaWtleTp3cml0ZYLT5JMCKDoBKiIjL3YxL3tuYW1lPXVzZXJzLyovYXBpS2V5cy8qfS9yZW5hbWUSyQEKDFJldm9rZUFwaUtleRIqLmFkbWlyYWwuYXBpLmFwaWtleS52MS5SZXZva2VBcGlLZXlSZXF1ZXN0GisuYWRtaXJhbC5hcGkuYXBpa2V5LnYxLlJldm9rZUFwaUtleVJlc3BvbnNlImC6Rx0KCEFQSSBLZXlzEhFSZXZva2UgYW4gQVBJIGtleaKXJA4KDGFwaWtleTp3cml0ZYLT5JMCKDoBKiIjL3YxL3tuYW1lPXVzZXJzLyovYXBpS2V5cy8qfS9yZXZva2VC1wEKGWNvbS5hZG1pcmFsLmFwaS5hcGlrZXkudjFCC0FwaWtleVByb3RvUAFaNmdvLmFkbWlyYWwuaW8vc2RrL3Byb3RvL2FkbWlyYWwvYXBpL2FwaWtleS92MTthcGlrZXl2MaICA0FBQaoCFUFkbWlyYWwuQXBpLkFwaWtleS5WMcoCFUFkbWlyYWxcQXBpXEFwaWtleVxWMeICIUFkbWlyYWxcQXBpXEFwaWtleVxWMVxHUEJNZXRhZGF0YeoCGEFkbWlyYWw6OkFwaTo6QXBpa2V5OjpWMWIGcHJvdG8z", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_admiral_common_v1_apikey, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_field_mask, file_google_protobuf_timestamp]);
 
 /**
  * ApiKey is one of the caller's own API keys. The secret itself is returned
@@ -31,19 +32,28 @@ export const file_admiral_api_apikey_v1_apikey: GenFile = /*@__PURE__*/
  */
 export type ApiKey = Message<"admiral.api.apikey.v1.ApiKey"> & {
   /**
-   * Unique identifier for the key.
-   *
-   * @generated from field: string id = 1;
-   */
-  id: string;
-
-  /**
-   * URL-safe, human-readable identifier (e.g., "ci-deploy-key"), unique among
-   * the caller's keys.
+   * The key's name, such as `users/usr-01j9t5b6c3h1/apiKeys/ci-deploy`. Its
+   * parent says whose key it is. Identifies the key on update.
    *
    * @generated from field: string name = 2;
    */
   name: string;
+
+  /**
+   * `key-` and twelve base36 characters. Never changes and is never reused,
+   * so it is what a reference to the key holds.
+   *
+   * @generated from field: string uid = 1;
+   */
+  uid: string;
+
+  /**
+   * A label for people, such as "CI deploy". Optional; clients show the id
+   * when it is unset.
+   *
+   * @generated from field: optional string display_name = 11;
+   */
+  displayName?: string | undefined;
 
   /**
    * The scopes granted to this key, and the ceiling on any access token minted
@@ -54,17 +64,17 @@ export type ApiKey = Message<"admiral.api.apikey.v1.ApiKey"> & {
   scopes: string[];
 
   /**
-   * @generated from field: admiral.common.v1.ApiKeyStatus status = 5;
-   */
-  status: ApiKeyStatus;
-
-  /**
    * When the key expires. Unset never expires. Fixed at creation; organization
    * policy may cap it.
    *
    * @generated from field: google.protobuf.Timestamp expires_at = 6;
    */
   expiresAt?: Timestamp | undefined;
+
+  /**
+   * @generated from field: admiral.common.v1.ApiKeyStatus status = 5;
+   */
+  status: ApiKeyStatus;
 
   /**
    * When the key was last exchanged for an access token. Minted tokens are
@@ -81,6 +91,14 @@ export type ApiKey = Message<"admiral.api.apikey.v1.ApiKey"> & {
    * @generated from field: google.protobuf.Timestamp revoked_at = 8;
    */
   revokedAt?: Timestamp | undefined;
+
+  /**
+   * Changes whenever the key does. Send it back on update or rename to
+   * refuse the change if someone else changed the key first.
+   *
+   * @generated from field: string etag = 12;
+   */
+  etag: string;
 
   /**
    * @generated from field: admiral.common.v1.ActorRef created_by = 9;
@@ -107,7 +125,25 @@ export const ApiKeySchema: GenMessage<ApiKey> = /*@__PURE__*/
  */
 export type CreateApiKeyRequest = Message<"admiral.api.apikey.v1.CreateApiKeyRequest"> & {
   /**
-   * The key to create: `name`, `scopes`, and optionally `expires_at`.
+   * Whose key it is: `users/{user}`, with the caller's own user uid.
+   *
+   * @generated from field: string parent = 5;
+   */
+  parent: string;
+
+  /**
+   * The new key's id, the last segment of its name. Lowercase letters,
+   * digits and hyphens, starting with a letter and ending with a letter or
+   * digit, 1 to 63 characters. It may not have the shape of a uid (`key-` and
+   * twelve characters).
+   *
+   * @generated from field: string api_key_id = 6;
+   */
+  apiKeyId: string;
+
+  /**
+   * The key to create: `scopes`, and optionally `display_name` and
+   * `expires_at`. Output-only fields and `name` are ignored.
    *
    * @generated from field: admiral.api.apikey.v1.ApiKey api_key = 4;
    */
@@ -136,7 +172,7 @@ export type CreateApiKeyResponse = Message<"admiral.api.apikey.v1.CreateApiKeyRe
 
   /**
    * The raw secret, shown exactly once and never again. It reads
-   * `admp_<id suffix>_<secret>`: the key `key-8r3t6w1y4n9z` has a secret
+   * `admp_<uid suffix>_<secret>`: the key `key-8r3t6w1y4n9z` has a secret
    * starting `admp_8r3t6w1y4n9z_`, so a secret found anywhere names its key.
    *
    * @generated from field: string secret = 2;
@@ -158,19 +194,12 @@ export const CreateApiKeyResponseSchema: GenMessage<CreateApiKeyResponse> = /*@_
  */
 export type ListApiKeysRequest = Message<"admiral.api.apikey.v1.ListApiKeysRequest"> & {
   /**
-   * Filter expression to narrow results. Uses the Admiral filter DSL (see the
-   * API documentation for the full operator and predicate reference).
+   * Whose keys to list: `users/{user}`, with the caller's own user uid. One
+   * parent per call; `-` is not accepted.
    *
-   * Filterable fields:
-   *   - `name`: filter by key name.
-   *   - `status`: filter by key status (API_KEY_STATUS_ACTIVE,
-   *     API_KEY_STATUS_REVOKED).
-   *
-   * Example: `field['status'] = 'API_KEY_STATUS_ACTIVE'`
-   *
-   * @generated from field: string filter = 1;
+   * @generated from field: string parent = 4;
    */
-  filter: string;
+  parent: string;
 
   /**
    * Maximum number of keys to return per page. Defaults to 50 when omitted
@@ -186,6 +215,19 @@ export type ListApiKeysRequest = Message<"admiral.api.apikey.v1.ListApiKeysReque
    * @generated from field: string page_token = 3;
    */
   pageToken: string;
+
+  /**
+   * An AIP-160 filter expression. Filterable fields are `name` and `status`
+   * (`ACTIVE` or `REVOKED`).
+   *
+   * Example: `status = ACTIVE`
+   *
+   * `uid` is filterable too: `uid = "a" OR uid = "b"` reads up to 100 of
+   * them by uid in one call.
+   *
+   * @generated from field: string filter = 1;
+   */
+  filter: string;
 };
 
 /**
@@ -230,11 +272,12 @@ export const ListApiKeysResponseSchema: GenMessage<ListApiKeysResponse> = /*@__P
  */
 export type GetApiKeyRequest = Message<"admiral.api.apikey.v1.GetApiKeyRequest"> & {
   /**
-   * The unique identifier of the key.
+   * The key's name, by its id or its uid. With the uid, the parent may be
+   * `-`.
    *
-   * @generated from field: string api_key_id = 1;
+   * @generated from field: string name = 1;
    */
-  apiKeyId: string;
+  name: string;
 };
 
 /**
@@ -272,15 +315,16 @@ export const GetApiKeyResponseSchema: GenMessage<GetApiKeyResponse> = /*@__PURE_
  */
 export type UpdateApiKeyRequest = Message<"admiral.api.apikey.v1.UpdateApiKeyRequest"> & {
   /**
-   * The key with updated fields. Its `id` identifies the key; only fields
-   * named in `update_mask` are applied.
+   * The key with updated fields. Its `name` identifies the key, and only the
+   * fields named in `update_mask` are applied. Its `etag`, when set, must
+   * match the key's current one.
    *
    * @generated from field: admiral.api.apikey.v1.ApiKey api_key = 4;
    */
   apiKey?: ApiKey | undefined;
 
   /**
-   * The set of fields to update. Supported fields: `name`, `scopes`.
+   * The fields to update: `display_name` and `scopes`.
    *
    * @generated from field: google.protobuf.FieldMask update_mask = 5;
    */
@@ -316,17 +360,74 @@ export const UpdateApiKeyResponseSchema: GenMessage<UpdateApiKeyResponse> = /*@_
   messageDesc(file_admiral_api_apikey_v1_apikey, 8);
 
 /**
+ * RenameApiKeyRequest gives an API key a new id.
+ *
+ * @generated from message admiral.api.apikey.v1.RenameApiKeyRequest
+ */
+export type RenameApiKeyRequest = Message<"admiral.api.apikey.v1.RenameApiKeyRequest"> & {
+  /**
+   * The key's current name, by its id or its uid.
+   *
+   * @generated from field: string name = 1;
+   */
+  name: string;
+
+  /**
+   * The new id, under the same rules as CreateApiKey's `api_key_id`.
+   *
+   * @generated from field: string api_key_id = 2;
+   */
+  apiKeyId: string;
+
+  /**
+   * When set, the rename is refused unless it matches the key's current
+   * etag.
+   *
+   * @generated from field: string etag = 3;
+   */
+  etag: string;
+};
+
+/**
+ * Describes the message admiral.api.apikey.v1.RenameApiKeyRequest.
+ * Use `create(RenameApiKeyRequestSchema)` to create a new message.
+ */
+export const RenameApiKeyRequestSchema: GenMessage<RenameApiKeyRequest> = /*@__PURE__*/
+  messageDesc(file_admiral_api_apikey_v1_apikey, 9);
+
+/**
+ * RenameApiKeyResponse contains the renamed API key.
+ *
+ * @generated from message admiral.api.apikey.v1.RenameApiKeyResponse
+ */
+export type RenameApiKeyResponse = Message<"admiral.api.apikey.v1.RenameApiKeyResponse"> & {
+  /**
+   * The key under its new name.
+   *
+   * @generated from field: admiral.api.apikey.v1.ApiKey api_key = 1;
+   */
+  apiKey?: ApiKey | undefined;
+};
+
+/**
+ * Describes the message admiral.api.apikey.v1.RenameApiKeyResponse.
+ * Use `create(RenameApiKeyResponseSchema)` to create a new message.
+ */
+export const RenameApiKeyResponseSchema: GenMessage<RenameApiKeyResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_apikey_v1_apikey, 10);
+
+/**
  * RevokeApiKeyRequest identifies an API key to revoke.
  *
  * @generated from message admiral.api.apikey.v1.RevokeApiKeyRequest
  */
 export type RevokeApiKeyRequest = Message<"admiral.api.apikey.v1.RevokeApiKeyRequest"> & {
   /**
-   * The unique identifier of the key to revoke.
+   * The key's name, by its id or its uid.
    *
-   * @generated from field: string api_key_id = 1;
+   * @generated from field: string name = 1;
    */
-  apiKeyId: string;
+  name: string;
 };
 
 /**
@@ -334,7 +435,7 @@ export type RevokeApiKeyRequest = Message<"admiral.api.apikey.v1.RevokeApiKeyReq
  * Use `create(RevokeApiKeyRequestSchema)` to create a new message.
  */
 export const RevokeApiKeyRequestSchema: GenMessage<RevokeApiKeyRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_apikey_v1_apikey, 9);
+  messageDesc(file_admiral_api_apikey_v1_apikey, 11);
 
 /**
  * RevokeApiKeyResponse contains the revoked API key metadata.
@@ -355,24 +456,37 @@ export type RevokeApiKeyResponse = Message<"admiral.api.apikey.v1.RevokeApiKeyRe
  * Use `create(RevokeApiKeyResponseSchema)` to create a new message.
  */
 export const RevokeApiKeyResponseSchema: GenMessage<RevokeApiKeyResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_apikey_v1_apikey, 10);
+  messageDesc(file_admiral_api_apikey_v1_apikey, 12);
 
 /**
  * ApiKeyAPI manages the caller's own API keys.
  *
  * An API key here is bound to the calling user and lets them authenticate
  * from scripts, CI pipelines, and other programmatic contexts. Its scopes are
- * selected at creation and it may carry an expiration. An API key is the long-lived secret a caller presents; the
- * short-lived access token minted in exchange for it is a different thing and
- * never appears here.
+ * selected at creation and it may carry an expiration. An API key is the
+ * long-lived secret a caller presents; the short-lived access token minted in
+ * exchange for it is a different thing and never appears here.
+ *
+ * A key's name is `users/{user}/apiKeys/{api_key}`, where `{user}` is the
+ * caller's user uid, such as `users/usr-01j9t5b6c3h1/apiKeys/ci-deploy`. The
+ * key's `uid` addresses it too, as `users/-/apiKeys/key-8r3t6w1y4n9z`. An id
+ * can be changed with RenameApiKey. A client that keeps a reference to a key
+ * keeps its `uid`, which never changes.
+ *
+ * This API creates and lists the caller's own keys. A key bound to a
+ * service account is named under `serviceAccounts/{service_account}`.
  *
  * @generated from service admiral.api.apikey.v1.ApiKeyAPI
  */
 export const ApiKeyAPI: GenService<{
   /**
-   * CreateApiKey creates a new API key for the authenticated user.
-   * The response includes the raw secret, which is shown exactly once
-   * and cannot be retrieved again.
+   * CreateApiKey creates an API key for the caller, with the id given in
+   * `api_key_id`. The response includes the raw secret, which is shown
+   * exactly once and cannot be retrieved again.
+   *
+   *   - ALREADY_EXISTS when the caller already has an active, unexpired key
+   *     with that id.
+   *   - PERMISSION_DENIED when `parent` is not the caller.
    *
    * Scope: `apikey:write`
    *
@@ -384,8 +498,10 @@ export const ApiKeyAPI: GenService<{
     output: typeof CreateApiKeyResponseSchema;
   },
   /**
-   * ListApiKeys returns a paginated list of the authenticated user's own API
-   * keys. Secrets are never included.
+   * ListApiKeys pages through the caller's own API keys, oldest first.
+   * Secrets are never included.
+   *
+   *   - PERMISSION_DENIED when `parent` is not the caller.
    *
    * Scope: `apikey:read`
    *
@@ -397,8 +513,11 @@ export const ApiKeyAPI: GenService<{
     output: typeof ListApiKeysResponseSchema;
   },
   /**
-   * GetApiKey retrieves a single API key by ID.
-   * Returns metadata only. The key secret is never included.
+   * GetApiKey returns an API key by name. Returns metadata only. The key
+   * secret is never included.
+   *
+   *   - NOT_FOUND when the caller has no key with that name.
+   *   - PERMISSION_DENIED when the name's user is not the caller.
    *
    * Scope: `apikey:read`
    *
@@ -410,8 +529,13 @@ export const ApiKeyAPI: GenService<{
     output: typeof GetApiKeyResponseSchema;
   },
   /**
-   * UpdateApiKey updates an API key's name or scopes. Only active keys can
-   * be updated. The secret and expiration are fixed at creation.
+   * UpdateApiKey changes the fields named in `update_mask`. Only active keys
+   * can be updated. The secret and expiration are fixed at creation, and a
+   * key's id is changed with RenameApiKey, not here.
+   *
+   *   - INVALID_ARGUMENT when the mask names a field that can't be updated.
+   *   - FAILED_PRECONDITION when the key is revoked.
+   *   - ABORTED when `etag` is set and the key changed since it was read.
    *
    * Scope: `apikey:write`
    *
@@ -423,8 +547,29 @@ export const ApiKeyAPI: GenService<{
     output: typeof UpdateApiKeyResponseSchema;
   },
   /**
+   * RenameApiKey gives an API key a new id. Its `uid`, secret and scopes stay
+   * the same. Afterwards the old name is not found, and a new key may take
+   * the old id.
+   *
+   *   - ALREADY_EXISTS when another of the caller's active, unexpired keys
+   *     has the new id.
+   *   - ABORTED when `etag` is set and the key changed since it was read.
+   *
+   * Scope: `apikey:write`
+   *
+   * @generated from rpc admiral.api.apikey.v1.ApiKeyAPI.RenameApiKey
+   */
+  renameApiKey: {
+    methodKind: "unary";
+    input: typeof RenameApiKeyRequestSchema;
+    output: typeof RenameApiKeyResponseSchema;
+  },
+  /**
    * RevokeApiKey permanently revokes an API key. The key becomes
-   * immediately unusable and cannot be restored.
+   * immediately unusable and cannot be restored. Revoking a revoked key
+   * succeeds and changes nothing.
+   *
+   *   - NOT_FOUND when the caller has no key with that name.
    *
    * Scope: `apikey:write`
    *

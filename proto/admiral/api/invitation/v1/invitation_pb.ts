@@ -13,6 +13,7 @@ import { file_buf_validate_validate } from "../../../../buf/validate/validate_pb
 import { file_gnostic_openapi_v3_annotations } from "../../../../gnostic/openapi/v3/annotations_pb.js";
 import { file_google_api_annotations } from "../../../../google/api/annotations_pb.js";
 import { file_google_api_field_behavior } from "../../../../google/api/field_behavior_pb.js";
+import { file_google_api_resource } from "../../../../google/api/resource_pb.js";
 import type { Timestamp } from "@bufbuild/protobuf/wkt";
 import { file_google_protobuf_timestamp } from "@bufbuild/protobuf/wkt";
 import type { Message } from "@bufbuild/protobuf";
@@ -21,7 +22,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/invitation/v1/invitation.proto.
  */
 export const file_admiral_api_invitation_v1_invitation: GenFile = /*@__PURE__*/
-  fileDesc("CiphZG1pcmFsL2FwaS9pbnZpdGF0aW9uL3YxL2ludml0YXRpb24ucHJvdG8SGWFkbWlyYWwuYXBpLmludml0YXRpb24udjEi1wUKCkludml0YXRpb24SKAoCaWQYASABKAlCHOBBA7pIFtgBAXIRMg9eaW52LVswLTlhLXpdKyQSHwoFZW1haWwYAiABKAlCEOBBBbpICtgBAXIFGP4BYAESPwoEcm9sZRgDIAEoDjIdLmFkbWlyYWwuYXBpLnVzZXIudjEuVXNlclJvbGVCEuBBBbpIDNgBAYIBBhABGAIYAxJBCgZzdGF0dXMYBCABKA4yLC5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb24uU3RhdHVzQgPgQQMSNAoKaW52aXRlZF9ieRgLIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmQgPgQQMSMwoKY3JlYXRlZF9hdBgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxIzCgpleHBpcmVzX2F0GAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjkKC2FjY2VwdGVkX2F0GAggASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDSACIAQESNQoLYWNjZXB0ZWRfYnkYDCABKAsyGy5hZG1pcmFsLmNvbW1vbi52MS5BY3RvclJlZkID4EEDEjgKCnJldm9rZWRfYXQYCiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQNIAYgBASJxCgZTdGF0dXMSFgoSU1RBVFVTX1VOU1BFQ0lGSUVEEAASEgoOU1RBVFVTX1BFTkRJTkcQARITCg9TVEFUVVNfQUNDRVBURUQQAhISCg5TVEFUVVNfRVhQSVJFRBADEhIKDlNUQVRVU19SRVZPS0VEEARCDgoMX2FjY2VwdGVkX2F0Qg0KC19yZXZva2VkX2F0SgQIBRAGSgQICRAKUhBhY2NlcHRlZF91c2VyX2lkIngKF0NyZWF0ZUludml0YXRpb25SZXF1ZXN0EkQKCmludml0YXRpb24YAyABKAsyJS5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb25CCeBBArpIA8gBAUoECAEQAkoECAIQA1IFZW1haWxSBHJvbGUiVQoYQ3JlYXRlSW52aXRhdGlvblJlc3BvbnNlEjkKCmludml0YXRpb24YASABKAsyJS5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb24iZAoWTGlzdEludml0YXRpb25zUmVxdWVzdBIYCgZmaWx0ZXIYASABKAlCCLpIBXIDGIAIEhwKCXBhZ2Vfc2l6ZRgCIAEoBUIJukgGGgQYZCgAEhIKCnBhZ2VfdG9rZW4YAyABKAkibgoXTGlzdEludml0YXRpb25zUmVzcG9uc2USOgoLaW52aXRhdGlvbnMYASADKAsyJS5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb24SFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJIksKF1Jldm9rZUludml0YXRpb25SZXF1ZXN0EjAKDWludml0YXRpb25faWQYASABKAlCGeBBArpIE3IRMg9eaW52LVswLTlhLXpdKyQiVQoYUmV2b2tlSW52aXRhdGlvblJlc3BvbnNlEjkKCmludml0YXRpb24YASABKAsyJS5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb24ypQUKDUludml0YXRpb25BUEkS5QEKEENyZWF0ZUludml0YXRpb24SMi5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkNyZWF0ZUludml0YXRpb25SZXF1ZXN0GjMuYWRtaXJhbC5hcGkuaW52aXRhdGlvbi52MS5DcmVhdGVJbnZpdGF0aW9uUmVzcG9uc2UiaLpHOwoLSW52aXRhdGlvbnMSLEludml0ZSBzb21lb25lIGludG8gdGhlIGN1cnJlbnQgb3JnYW5pemF0aW9uopckDAoKdXNlcjp3cml0ZYLT5JMCFDoBKiIPL3YxL2ludml0YXRpb25zEsIBCg9MaXN0SW52aXRhdGlvbnMSMS5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkxpc3RJbnZpdGF0aW9uc1JlcXVlc3QaMi5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkxpc3RJbnZpdGF0aW9uc1Jlc3BvbnNlIki6Rx8KC0ludml0YXRpb25zEhBMaXN0IGludml0YXRpb25zopckCwoJdXNlcjpyZWFkgtPkkwIREg8vdjEvaW52aXRhdGlvbnMS5gEKEFJldm9rZUludml0YXRpb24SMi5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLlJldm9rZUludml0YXRpb25SZXF1ZXN0GjMuYWRtaXJhbC5hcGkuaW52aXRhdGlvbi52MS5SZXZva2VJbnZpdGF0aW9uUmVzcG9uc2UiabpHJQoLSW52aXRhdGlvbnMSFldpdGhkcmF3IGFuIGludml0YXRpb26ilyQMCgp1c2VyOndyaXRlgtPkkwIrOgEqIiYvdjEvaW52aXRhdGlvbnMve2ludml0YXRpb25faWR9L3Jldm9rZUL3AQodY29tLmFkbWlyYWwuYXBpLmludml0YXRpb24udjFCD0ludml0YXRpb25Qcm90b1ABWj5nby5hZG1pcmFsLmlvL3Nkay9wcm90by9hZG1pcmFsL2FwaS9pbnZpdGF0aW9uL3YxO2ludml0YXRpb252MaICA0FBSaoCGUFkbWlyYWwuQXBpLkludml0YXRpb24uVjHKAhlBZG1pcmFsXEFwaVxJbnZpdGF0aW9uXFYx4gIlQWRtaXJhbFxBcGlcSW52aXRhdGlvblxWMVxHUEJNZXRhZGF0YeoCHEFkbWlyYWw6OkFwaTo6SW52aXRhdGlvbjo6VjFiBnByb3RvMw", [file_admiral_api_user_v1_user, file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_protobuf_timestamp]);
+  fileDesc("CiphZG1pcmFsL2FwaS9pbnZpdGF0aW9uL3YxL2ludml0YXRpb24ucHJvdG8SGWFkbWlyYWwuYXBpLmludml0YXRpb24udjEiwwYKCkludml0YXRpb24SNgoEbmFtZRgNIAEoCUIo4EEIukgi2AEBch0yG15pbnZpdGF0aW9ucy9pbnYtWzAtOWEtel0rJBIpCgN1aWQYASABKAlCHOBBA7pIFtgBAXIRMg9eaW52LVswLTlhLXpdKyQSHwoFZW1haWwYAiABKAlCEOBBBbpICtgBAXIFGP4BYAESPwoEcm9sZRgDIAEoDjIdLmFkbWlyYWwuYXBpLnVzZXIudjEuVXNlclJvbGVCEuBBBbpIDNgBAYIBBhABGAIYAxJBCgZzdGF0dXMYBCABKA4yLC5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb24uU3RhdHVzQgPgQQMSMwoKZXhwaXJlc19hdBgHIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxI5CgthY2NlcHRlZF9hdBgIIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBA0gAiAEBEjUKC2FjY2VwdGVkX2J5GAwgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxI4CgpyZXZva2VkX2F0GAogASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDSAGIAQESNAoKaW52aXRlZF9ieRgLIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmQgPgQQMSMwoKY3JlYXRlZF9hdBgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAyJVCgZTdGF0dXMSFgoSU1RBVFVTX1VOU1BFQ0lGSUVEEAASCwoHUEVORElORxABEgwKCEFDQ0VQVEVEEAISCwoHRVhQSVJFRBADEgsKB1JFVk9LRUQQBDpN6kFKChVhZG1pcmFsLmlvL0ludml0YXRpb24SGGludml0YXRpb25zL3tpbnZpdGF0aW9ufSoLaW52aXRhdGlvbnMyCmludml0YXRpb25CDgoMX2FjY2VwdGVkX2F0Qg0KC19yZXZva2VkX2F0SgQIBRAGSgQICRAKUhBhY2NlcHRlZF91c2VyX2lkIooCChdDcmVhdGVJbnZpdGF0aW9uUmVxdWVzdBJECgppbnZpdGF0aW9uGAMgASgLMiUuYWRtaXJhbC5hcGkuaW52aXRhdGlvbi52MS5JbnZpdGF0aW9uQgngQQK6SAPIAQESjwEKCnJlcXVlc3RfaWQYBCABKAlCe+BBAbpIdboBagoTcmVxdWVzdF9pZC5ub3RfemVybxIjcmVxdWVzdF9pZCBtYXkgbm90IGJlIHRoZSB6ZXJvIFVVSUQaLnRoaXMgIT0gJzAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCfYAQFyA7ABAUoECAEQAkoECAIQA1IFZW1haWxSBHJvbGUiVQoYQ3JlYXRlSW52aXRhdGlvblJlc3BvbnNlEjkKCmludml0YXRpb24YASABKAsyJS5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb24iZAoWTGlzdEludml0YXRpb25zUmVxdWVzdBIcCglwYWdlX3NpemUYAiABKAVCCbpIBhoEGGQoABISCgpwYWdlX3Rva2VuGAMgASgJEhgKBmZpbHRlchgBIAEoCUIIukgFcgMYgCAibgoXTGlzdEludml0YXRpb25zUmVzcG9uc2USOgoLaW52aXRhdGlvbnMYASADKAsyJS5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb24SFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJImgKF1Jldm9rZUludml0YXRpb25SZXF1ZXN0Ek0KBG5hbWUYASABKAlCP+BBAvpBFwoVYWRtaXJhbC5pby9JbnZpdGF0aW9uukgfch0yG15pbnZpdGF0aW9ucy9pbnYtWzAtOWEtel0rJCJVChhSZXZva2VJbnZpdGF0aW9uUmVzcG9uc2USOQoKaW52aXRhdGlvbhgBIAEoCzIlLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuSW52aXRhdGlvbjKnBQoNSW52aXRhdGlvbkFQSRLuAQoQQ3JlYXRlSW52aXRhdGlvbhIyLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuQ3JlYXRlSW52aXRhdGlvblJlcXVlc3QaMy5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkNyZWF0ZUludml0YXRpb25SZXNwb25zZSJxukc7CgtJbnZpdGF0aW9ucxIsSW52aXRlIHNvbWVvbmUgaW50byB0aGUgY3VycmVudCBvcmdhbml6YXRpb26ilyQMCgp1c2VyOndyaXRlgtPkkwIdOgppbnZpdGF0aW9uIg8vdjEvaW52aXRhdGlvbnMSwgEKD0xpc3RJbnZpdGF0aW9ucxIxLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuTGlzdEludml0YXRpb25zUmVxdWVzdBoyLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuTGlzdEludml0YXRpb25zUmVzcG9uc2UiSLpHHwoLSW52aXRhdGlvbnMSEExpc3QgaW52aXRhdGlvbnOilyQLCgl1c2VyOnJlYWSC0+STAhESDy92MS9pbnZpdGF0aW9ucxLfAQoQUmV2b2tlSW52aXRhdGlvbhIyLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuUmV2b2tlSW52aXRhdGlvblJlcXVlc3QaMy5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLlJldm9rZUludml0YXRpb25SZXNwb25zZSJiukclCgtJbnZpdGF0aW9ucxIWV2l0aGRyYXcgYW4gaW52aXRhdGlvbqKXJAwKCnVzZXI6d3JpdGWC0+STAiQ6ASoiHy92MS97bmFtZT1pbnZpdGF0aW9ucy8qfS9yZXZva2VC9wEKHWNvbS5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxQg9JbnZpdGF0aW9uUHJvdG9QAVo+Z28uYWRtaXJhbC5pby9zZGsvcHJvdG8vYWRtaXJhbC9hcGkvaW52aXRhdGlvbi92MTtpbnZpdGF0aW9udjGiAgNBQUmqAhlBZG1pcmFsLkFwaS5JbnZpdGF0aW9uLlYxygIZQWRtaXJhbFxBcGlcSW52aXRhdGlvblxWMeICJUFkbWlyYWxcQXBpXEludml0YXRpb25cVjFcR1BCTWV0YWRhdGHqAhxBZG1pcmFsOjpBcGk6Okludml0YXRpb246OlYxYgZwcm90bzM", [file_admiral_api_user_v1_user, file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
 
 /**
  * Invitation is one person invited into the caller's organization. Never carries
@@ -31,11 +32,18 @@ export const file_admiral_api_invitation_v1_invitation: GenFile = /*@__PURE__*/
  */
 export type Invitation = Message<"admiral.api.invitation.v1.Invitation"> & {
   /**
-   * Unique identifier.
+   * The invitation's name, `invitations/{invitation}`. Set by the server.
    *
-   * @generated from field: string id = 1;
+   * @generated from field: string name = 13;
    */
-  id: string;
+  name: string;
+
+  /**
+   * `inv-` and twelve base36 characters. Never changes and is never reused.
+   *
+   * @generated from field: string uid = 1;
+   */
+  uid: string;
 
   /**
    * Where the mail goes, and the address the user will be created with.
@@ -55,19 +63,6 @@ export type Invitation = Message<"admiral.api.invitation.v1.Invitation"> & {
    * @generated from field: admiral.api.invitation.v1.Invitation.Status status = 4;
    */
   status: Invitation_Status;
-
-  /**
-   * The member who issued it. Absent when it was issued by an operator from
-   * outside the organization.
-   *
-   * @generated from field: admiral.common.v1.ActorRef invited_by = 11;
-   */
-  invitedBy?: ActorRef | undefined;
-
-  /**
-   * @generated from field: google.protobuf.Timestamp created_at = 6;
-   */
-  createdAt?: Timestamp | undefined;
 
   /**
    * After this instant the link no longer works.
@@ -95,6 +90,19 @@ export type Invitation = Message<"admiral.api.invitation.v1.Invitation"> & {
    * @generated from field: optional google.protobuf.Timestamp revoked_at = 10;
    */
   revokedAt?: Timestamp | undefined;
+
+  /**
+   * The member who issued it. Absent when it was issued by an operator from
+   * outside the organization.
+   *
+   * @generated from field: admiral.common.v1.ActorRef invited_by = 11;
+   */
+  invitedBy?: ActorRef | undefined;
+
+  /**
+   * @generated from field: google.protobuf.Timestamp created_at = 6;
+   */
+  createdAt?: Timestamp | undefined;
 };
 
 /**
@@ -115,26 +123,26 @@ export enum Invitation_Status {
    *
    * @generated from enum value: STATUS_UNSPECIFIED = 0;
    */
-  UNSPECIFIED = 0,
+  STATUS_UNSPECIFIED = 0,
 
   /**
    * Issued and redeemable until expires_at.
    *
-   * @generated from enum value: STATUS_PENDING = 1;
+   * @generated from enum value: PENDING = 1;
    */
   PENDING = 1,
 
   /**
    * Redeemed; accepted_by names the member it became.
    *
-   * @generated from enum value: STATUS_ACCEPTED = 2;
+   * @generated from enum value: ACCEPTED = 2;
    */
   ACCEPTED = 2,
 
   /**
    * expires_at passed with nobody redeeming it.
    *
-   * @generated from enum value: STATUS_EXPIRED = 3;
+   * @generated from enum value: EXPIRED = 3;
    */
   EXPIRED = 3,
 
@@ -142,7 +150,7 @@ export enum Invitation_Status {
    * Withdrawn, or retired because a newer invitation was issued for the same
    * address.
    *
-   * @generated from enum value: STATUS_REVOKED = 4;
+   * @generated from enum value: REVOKED = 4;
    */
   REVOKED = 4,
 }
@@ -160,11 +168,21 @@ export const Invitation_StatusSchema: GenEnum<Invitation_Status> = /*@__PURE__*/
  */
 export type CreateInvitationRequest = Message<"admiral.api.invitation.v1.CreateInvitationRequest"> & {
   /**
-   * The invitation to issue: `email` and `role`.
+   * The invitation to issue: `email` and `role`. The server mints its name.
    *
    * @generated from field: admiral.api.invitation.v1.Invitation invitation = 3;
    */
   invitation?: Invitation | undefined;
+
+  /**
+   * A UUID the client generates once per create and sends again on every
+   * retry. A repeat within 24 hours returns the first result and creates
+   * nothing. The same id with a different request is refused with
+   * INVALID_ARGUMENT. Without one, every call creates.
+   *
+   * @generated from field: string request_id = 4;
+   */
+  requestId: string;
 };
 
 /**
@@ -200,20 +218,6 @@ export const CreateInvitationResponseSchema: GenMessage<CreateInvitationResponse
  */
 export type ListInvitationsRequest = Message<"admiral.api.invitation.v1.ListInvitationsRequest"> & {
   /**
-   * Filter expression to narrow results. Uses the Admiral filter DSL (see the
-   * API documentation for the full operator and predicate reference).
-   *
-   * Filterable fields:
-   *   - `email`: filter by address.
-   *   - `status`: filter by lifecycle status.
-   *
-   * Example: `field['status'] = 'STATUS_PENDING'`
-   *
-   * @generated from field: string filter = 1;
-   */
-  filter: string;
-
-  /**
    * Maximum number of invitations to return per page. Defaults to 50 when
    * omitted or 0; must not exceed 100.
    *
@@ -227,6 +231,19 @@ export type ListInvitationsRequest = Message<"admiral.api.invitation.v1.ListInvi
    * @generated from field: string page_token = 3;
    */
   pageToken: string;
+
+  /**
+   * An AIP-160 filter expression. Filterable fields are `email`, `role` and
+   * `status`.
+   *
+   * Example: `status = PENDING AND role = ADMIN`
+   *
+   * `uid` is filterable too: `uid = "a" OR uid = "b"` reads up to 100 of
+   * them by uid in one call.
+   *
+   * @generated from field: string filter = 1;
+   */
+  filter: string;
 };
 
 /**
@@ -269,11 +286,12 @@ export const ListInvitationsResponseSchema: GenMessage<ListInvitationsResponse> 
  */
 export type RevokeInvitationRequest = Message<"admiral.api.invitation.v1.RevokeInvitationRequest"> & {
   /**
-   * The invitation, from CreateInvitation or ListInvitations.
+   * The invitation's name, `invitations/{invitation}`, from CreateInvitation
+   * or ListInvitations.
    *
-   * @generated from field: string invitation_id = 1;
+   * @generated from field: string name = 1;
    */
-  invitationId: string;
+  name: string;
 };
 
 /**
@@ -307,8 +325,8 @@ export const RevokeInvitationResponseSchema: GenMessage<RevokeInvitationResponse
  *
  * An invitation is its own resource: it has a lifecycle (PENDING, ACCEPTED,
  * EXPIRED, REVOKED) and a user exists only once it is redeemed. Creating one
- * sends the mail; the link in it leads to the sign-in service, which is where
- * the person proves the address and joins. The token in that link never
+ * sends the mail; the link in it leads to Admiral's sign-in page, where the
+ * person proves the address and joins. The token in that link never
  * appears on this surface.
  *
  * Keyed on the address, one live invitation per address. Creating a second one
@@ -316,6 +334,9 @@ export const RevokeInvitationResponseSchema: GenMessage<RevokeInvitationResponse
  * how "send it again" works; there is no resend procedure.
  *
  * Every request acts on the caller's own organization; none names one.
+ *
+ * An invitation's name is `invitations/{invitation}`, where the segment is
+ * the invitation's `uid`, such as `invitations/inv-01jm4c7v2x9q`.
  *
  * @generated from service admiral.api.invitation.v1.InvitationAPI
  */
@@ -325,9 +346,10 @@ export const InvitationAPI: GenService<{
    * sends the mail. Returns the invitation; the link is only ever in the mail.
    *
    * A live invitation for the same address is retired and replaced, so a retry
-   * or a "send it again" is this same call. ALREADY_EXISTS when the address is
-   * already a member. INVALID_ARGUMENT for OWNER, which moves by transfer, never by
-   * invitation.
+   * or a "send it again" is this same call.
+   *
+   *   - ALREADY_EXISTS when the address is already a member.
+   *   - INVALID_ARGUMENT for OWNER. An organization has exactly one owner.
    *
    * Scope: `user:write`
    *
@@ -341,7 +363,7 @@ export const InvitationAPI: GenService<{
   /**
    * ListInvitations returns a page of the caller's organization's invitations, every
    * status included, so an administrator can see what is outstanding, what
-   * expired and what was withdrawn.
+   * expired and what was withdrawn. Oldest first.
    *
    * Scope: `user:read`
    *
@@ -355,8 +377,12 @@ export const InvitationAPI: GenService<{
   /**
    * RevokeInvitation withdraws a PENDING invitation; the link in the mail stops
    * working at once. Idempotent: revoking one already revoked succeeds and
-   * changes nothing. FAILED_PRECONDITION when it was already accepted: there is
-   * a member now, and that is a different act.
+   * changes nothing.
+   *
+   *   - NOT_FOUND when the caller's organization has no invitation with that
+   *     name.
+   *   - FAILED_PRECONDITION when it was already accepted. There is a member
+   *     now, and that is a different act.
    *
    * Scope: `user:write`
    *
