@@ -17,7 +17,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/common/v1/apikey.proto.
  */
 export const file_admiral_common_v1_apikey: GenFile = /*@__PURE__*/
-  fileDesc("Ch5hZG1pcmFsL2NvbW1vbi92MS9hcGlrZXkucHJvdG8SEWFkbWlyYWwuY29tbW9uLnYxIuYICgZBcGlLZXkSnAEKDXJlc291cmNlX25hbWUYAyABKAlChAHgQQi6SH7YAQFyeTJ3Xih1c2Vycy8odXNyLVswLTlhLXpdK3wtKXxzZXJ2aWNlQWNjb3VudHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkpL2FwaUtleXMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSrAEKBG5hbWUYECABKAlCnQHgQQLgQQW6SJMBugFkCgxuYW1lLm5vdF91aWQSL2FuIEFQSSBrZXkgbmFtZSBtYXkgbm90IGhhdmUgdGhlIHNoYXBlIG9mIGEgdWlkGiMhdGhpcy5tYXRjaGVzKCdea2V5LVswLTlhLXpdezEyfSQnKdgBAXInEAEYPzIhXlthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEikKA3VpZBgBIAEoCUIc4EEDukgW2AEBchEyD15rZXktWzAtOWEtel0rJBI1Cg9vcmdhbml6YXRpb25faWQYAiABKAlCHOBBA7pIFtgBAXIRMg9eb3JnLVswLTlhLXpdKyQSIwoMZGlzcGxheV9uYW1lGA4gASgJQgi6SAVyAxiAAUgAiAEBEg4KBnNjb3BlcxgFIAMoCRIzCgpleHBpcmVzX2F0GAkgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEFEjkKDGJpbmRpbmdfdHlwZRgHIAEoDjIeLmFkbWlyYWwuY29tbW9uLnYxLkJpbmRpbmdUeXBlQgPgQQMSNQoKYmluZGluZ19pZBgIIAEoCUIh4EEDukgb2AEBchYyFF4odXNyfHNhKS1bMC05YS16XSskEjQKBnN0YXR1cxgGIAEoDjIfLmFkbWlyYWwuY29tbW9uLnYxLkFwaUtleVN0YXR1c0ID4EEDEjUKDGxhc3RfdXNlZF9hdBgKIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxIzCgpyZXZva2VkX2F0GAsgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEhEKBGV0YWcYDyABKAlCA+BBAxI0CgpjcmVhdGVkX2J5GAwgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxIzCgpjcmVhdGVkX2F0GA0gASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDOowB6kGIAQoRYWRtaXJhbC5pby9BcGlLZXkSHnVzZXJzL3t1c2VyfS9hcGlLZXlzL3thcGlfa2V5fRIzc2VydmljZUFjY291bnRzL3tzZXJ2aWNlX2FjY291bnR9L2FwaUtleXMve2FwaV9rZXl9Gg1yZXNvdXJjZV9uYW1lKgdhcGlLZXlzMgZhcGlLZXlCDwoNX2Rpc3BsYXlfbmFtZUoECAQQBVIKa2V5X3ByZWZpeCpKCgtCaW5kaW5nVHlwZRIcChhCSU5ESU5HX1RZUEVfVU5TUEVDSUZJRUQQABIICgRVU0VSEAESEwoPU0VSVklDRV9BQ0NPVU5UEAIqRwoMQXBpS2V5U3RhdHVzEh4KGkFQSV9LRVlfU1RBVFVTX1VOU1BFQ0lGSUVEEAASCgoGQUNUSVZFEAESCwoHUkVWT0tFRBACQk9aTWJ1Zi5idWlsZC9nZW4vZ28vYWRtaXJhbC9jb21tb24vcHJvdG9jb2xidWZmZXJzL2dvL2FkbWlyYWwvY29tbW9uL3YxO2NvbW1vbnYxYgZwcm90bzM", [file_admiral_common_v1_actor, file_buf_validate_validate, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
+  fileDesc("Ch5hZG1pcmFsL2NvbW1vbi92MS9hcGlrZXkucHJvdG8SEWFkbWlyYWwuY29tbW9uLnYxIuYICgZBcGlLZXkSKQoDdWlkGAEgASgJQhzgQQO6SBbYAQFyETIPXmtleS1bMC05YS16XSskEqwBCgRuYW1lGBAgASgJQp0B4EEC4EEFukiTAboBZAoMbmFtZS5ub3RfdWlkEi9hbiBBUEkga2V5IG5hbWUgbWF5IG5vdCBoYXZlIHRoZSBzaGFwZSBvZiBhIHVpZBojIXRoaXMubWF0Y2hlcygnXmtleS1bMC05YS16XXsxMn0kJynYAQFyJxABGD8yIV5bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIjCgxkaXNwbGF5X25hbWUYDiABKAlCCLpIBXIDGIABSACIAQESnAEKDXJlc291cmNlX25hbWUYAyABKAlChAHgQQi6SH7YAQFyeTJ3Xih1c2Vycy8odXNyLVswLTlhLXpdK3wtKXxzZXJ2aWNlQWNjb3VudHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkpL2FwaUtleXMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSNQoPb3JnYW5pemF0aW9uX2lkGAIgASgJQhzgQQO6SBbYAQFyETIPXm9yZy1bMC05YS16XSskEg4KBnNjb3BlcxgFIAMoCRIzCgpleHBpcmVzX2F0GAkgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEFEjkKDGJpbmRpbmdfdHlwZRgHIAEoDjIeLmFkbWlyYWwuY29tbW9uLnYxLkJpbmRpbmdUeXBlQgPgQQMSNQoKYmluZGluZ19pZBgIIAEoCUIh4EEDukgb2AEBchYyFF4odXNyfHNhKS1bMC05YS16XSskEjQKBnN0YXR1cxgGIAEoDjIfLmFkbWlyYWwuY29tbW9uLnYxLkFwaUtleVN0YXR1c0ID4EEDEjUKDGxhc3RfdXNlZF9hdBgKIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxIzCgpyZXZva2VkX2F0GAsgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEhEKBGV0YWcYDyABKAlCA+BBAxI0CgpjcmVhdGVkX2J5GAwgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxIzCgpjcmVhdGVkX2F0GA0gASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDOowB6kGIAQoRYWRtaXJhbC5pby9BcGlLZXkSHnVzZXJzL3t1c2VyfS9hcGlLZXlzL3thcGlfa2V5fRIzc2VydmljZUFjY291bnRzL3tzZXJ2aWNlX2FjY291bnR9L2FwaUtleXMve2FwaV9rZXl9Gg1yZXNvdXJjZV9uYW1lKgdhcGlLZXlzMgZhcGlLZXlCDwoNX2Rpc3BsYXlfbmFtZUoECAQQBVIKa2V5X3ByZWZpeCpKCgtCaW5kaW5nVHlwZRIcChhCSU5ESU5HX1RZUEVfVU5TUEVDSUZJRUQQABIICgRVU0VSEAESEwoPU0VSVklDRV9BQ0NPVU5UEAIqRwoMQXBpS2V5U3RhdHVzEh4KGkFQSV9LRVlfU1RBVFVTX1VOU1BFQ0lGSUVEEAASCgoGQUNUSVZFEAESCwoHUkVWT0tFRBACQk9aTWJ1Zi5idWlsZC9nZW4vZ28vYWRtaXJhbC9jb21tb24vcHJvdG9jb2xidWZmZXJzL2dvL2FkbWlyYWwvY29tbW9uL3YxO2NvbW1vbnYxYgZwcm90bzM", [file_admiral_common_v1_actor, file_buf_validate_validate, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
 
 /**
  * ApiKey contains metadata for an opaque, long-lived credential issued by
@@ -38,14 +38,12 @@ export const file_admiral_common_v1_apikey: GenFile = /*@__PURE__*/
  */
 export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
   /**
-   * The resource name, such as `users/usr-01j9t5b6c3h1/apiKeys/ci-deploy`.
-   * The parent is the binding, and the last segment is the key's name.
-   * Changes when the key or a parent is renamed; `uid` never does.
-   * Identifies the key on update.
+   * `key-` and twelve base36 characters. Never changes and is never reused;
+   * the secret embeds its suffix, and every reference holds it.
    *
-   * @generated from field: string resource_name = 3;
+   * @generated from field: string uid = 1;
    */
-  resourceName: string;
+  uid: string;
 
   /**
    * The name, such as `ci-deploy`. Unique among the binding's keys that can
@@ -60,12 +58,21 @@ export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
   name: string;
 
   /**
-   * `key-` and twelve base36 characters. Never changes and is never reused;
-   * the secret embeds its suffix, and every reference holds it.
+   * A label for people. Optional.
    *
-   * @generated from field: string uid = 1;
+   * @generated from field: optional string display_name = 14;
    */
-  uid: string;
+  displayName?: string | undefined;
+
+  /**
+   * The resource name, such as `users/usr-01j9t5b6c3h1/apiKeys/ci-deploy`.
+   * The parent is the binding, and the last segment is the key's name.
+   * Changes when the key or a parent is renamed; `uid` never does.
+   * Identifies the key on update.
+   *
+   * @generated from field: string resource_name = 3;
+   */
+  resourceName: string;
 
   /**
    * The organization this key belongs to, and the `tid` of every access token
@@ -79,13 +86,6 @@ export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
    * @generated from field: string organization_id = 2;
    */
   organizationId: string;
-
-  /**
-   * A label for people. Optional.
-   *
-   * @generated from field: optional string display_name = 14;
-   */
-  displayName?: string | undefined;
 
   /**
    * The scopes granted to this key, and the ceiling on any access token minted
