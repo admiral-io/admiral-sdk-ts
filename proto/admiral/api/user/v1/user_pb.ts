@@ -18,7 +18,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/user/v1/user.proto.
  */
 export const file_admiral_api_user_v1_user: GenFile = /*@__PURE__*/
-  fileDesc("Ch5hZG1pcmFsL2FwaS91c2VyL3YxL3VzZXIucHJvdG8SE2FkbWlyYWwuYXBpLnVzZXIudjEiuAQKBFVzZXISMAoEbmFtZRgMIAEoCUIi4EEIukgc2AEBchcyFV51c2Vycy91c3ItWzAtOWEtel0rJBIpCgN1aWQYASABKAlCHOBBA7pIFtgBAXIRMg9edXNyLVswLTlhLXpdKyQSGQoMZGlzcGxheV9uYW1lGAQgASgJSACIAQESDQoFZW1haWwYAiABKAkSFwoKZ2l2ZW5fbmFtZRgFIAEoCUgBiAEBEhgKC2ZhbWlseV9uYW1lGAYgASgJSAKIAQESFwoKYXZhdGFyX3VybBgHIAEoCUgDiAEBEhsKDmVtYWlsX3ZlcmlmaWVkGAMgASgIQgPgQQMSMAoEcm9sZRgKIAEoDjIdLmFkbWlyYWwuYXBpLnVzZXIudjEuVXNlclJvbGVCA+BBAxI0CgZzdGF0dXMYCyABKA4yHy5hZG1pcmFsLmFwaS51c2VyLnYxLlVzZXJTdGF0dXNCA+BBAxIzCgpjcmVhdGVkX2F0GAggASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnVwZGF0ZWRfYXQYCSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQM6L+pBLAoPYWRtaXJhbC5pby9Vc2VyEgx1c2Vycy97dXNlcn0qBXVzZXJzMgR1c2VyQg8KDV9kaXNwbGF5X25hbWVCDQoLX2dpdmVuX25hbWVCDgoMX2ZhbWlseV9uYW1lQg0KC19hdmF0YXJfdXJsIg4KDEdldE1lUmVxdWVzdCI4Cg1HZXRNZVJlc3BvbnNlEicKBHVzZXIYASABKAsyGS5hZG1pcmFsLmFwaS51c2VyLnYxLlVzZXIiUwoOR2V0VXNlclJlcXVlc3QSQQoEbmFtZRgBIAEoCUIz4EEC+kERCg9hZG1pcmFsLmlvL1VzZXK6SBlyFzIVXnVzZXJzL3Vzci1bMC05YS16XSskIjoKD0dldFVzZXJSZXNwb25zZRInCgR1c2VyGAEgASgLMhkuYWRtaXJhbC5hcGkudXNlci52MS5Vc2VyIl4KEExpc3RVc2Vyc1JlcXVlc3QSHAoJcGFnZV9zaXplGAIgASgFQgm6SAYaBBhkKAASEgoKcGFnZV90b2tlbhgDIAEoCRIYCgZmaWx0ZXIYASABKAlCCLpIBXIDGIAgIlYKEUxpc3RVc2Vyc1Jlc3BvbnNlEigKBXVzZXJzGAEgAygLMhkuYWRtaXJhbC5hcGkudXNlci52MS5Vc2VyEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSpaCghVc2VyUm9sZRIZChVVU0VSX1JPTEVfVU5TUEVDSUZJRUQQABIJCgVPV05FUhABEgkKBUFETUlOEAISCgoGTUVNQkVSEAMiBAgEEAQqC0FQUF9DUkVBVE9SKkQKClVzZXJTdGF0dXMSGwoXVVNFUl9TVEFUVVNfVU5TUEVDSUZJRUQQABIKCgZBQ1RJVkUQARINCglTVVNQRU5ERUQQAjLtAwoHVXNlckFQSRKPAQoFR2V0TWUSIS5hZG1pcmFsLmFwaS51c2VyLnYxLkdldE1lUmVxdWVzdBoiLmFkbWlyYWwuYXBpLnVzZXIudjEuR2V0TWVSZXNwb25zZSI/ukclCgRVc2VyEh1SZXRyaWV2ZSBjdXJyZW50IHVzZXIgcHJvZmlsZaKXJACC0+STAg0SCy92MS91c2VyL21lEpkBCgdHZXRVc2VyEiMuYWRtaXJhbC5hcGkudXNlci52MS5HZXRVc2VyUmVxdWVzdBokLmFkbWlyYWwuYXBpLnVzZXIudjEuR2V0VXNlclJlc3BvbnNlIkO6RxcKBFVzZXISD1JldHJpZXZlIGEgdXNlcqKXJAsKCXVzZXI6cmVhZILT5JMCFBISL3YxL3tuYW1lPXVzZXJzLyp9ErMBCglMaXN0VXNlcnMSJS5hZG1pcmFsLmFwaS51c2VyLnYxLkxpc3RVc2Vyc1JlcXVlc3QaJi5hZG1pcmFsLmFwaS51c2VyLnYxLkxpc3RVc2Vyc1Jlc3BvbnNlIle6RzQKBFVzZXISLExpc3QgdGhlIG1lbWJlcnMgb2YgdGhlIGN1cnJlbnQgb3JnYW5pemF0aW9uopckCwoJdXNlcjpyZWFkgtPkkwILEgkvdjEvdXNlcnNCxwEKF2NvbS5hZG1pcmFsLmFwaS51c2VyLnYxQglVc2VyUHJvdG9QAVoyZ28uYWRtaXJhbC5pby9zZGsvcHJvdG8vYWRtaXJhbC9hcGkvdXNlci92MTt1c2VydjGiAgNBQVWqAhNBZG1pcmFsLkFwaS5Vc2VyLlYxygITQWRtaXJhbFxBcGlcVXNlclxWMeICH0FkbWlyYWxcQXBpXFVzZXJcVjFcR1BCTWV0YWRhdGHqAhZBZG1pcmFsOjpBcGk6OlVzZXI6OlYxYgZwcm90bzM", [file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
+  fileDesc("Ch5hZG1pcmFsL2FwaS91c2VyL3YxL3VzZXIucHJvdG8SE2FkbWlyYWwuYXBpLnVzZXIudjEi0AQKBFVzZXISOQoNcmVzb3VyY2VfbmFtZRgMIAEoCUIi4EEIukgc2AEBchcyFV51c2Vycy91c3ItWzAtOWEtel0rJBIpCgN1aWQYASABKAlCHOBBA7pIFtgBAXIRMg9edXNyLVswLTlhLXpdKyQSGQoMZGlzcGxheV9uYW1lGAQgASgJSACIAQESDQoFZW1haWwYAiABKAkSFwoKZ2l2ZW5fbmFtZRgFIAEoCUgBiAEBEhgKC2ZhbWlseV9uYW1lGAYgASgJSAKIAQESFwoKYXZhdGFyX3VybBgHIAEoCUgDiAEBEhsKDmVtYWlsX3ZlcmlmaWVkGAMgASgIQgPgQQMSMAoEcm9sZRgKIAEoDjIdLmFkbWlyYWwuYXBpLnVzZXIudjEuVXNlclJvbGVCA+BBAxI0CgZzdGF0dXMYCyABKA4yHy5hZG1pcmFsLmFwaS51c2VyLnYxLlVzZXJTdGF0dXNCA+BBAxIzCgpjcmVhdGVkX2F0GAggASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnVwZGF0ZWRfYXQYCSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQM6PupBOwoPYWRtaXJhbC5pby9Vc2VyEgx1c2Vycy97dXNlcn0aDXJlc291cmNlX25hbWUqBXVzZXJzMgR1c2VyQg8KDV9kaXNwbGF5X25hbWVCDQoLX2dpdmVuX25hbWVCDgoMX2ZhbWlseV9uYW1lQg0KC19hdmF0YXJfdXJsIg4KDEdldE1lUmVxdWVzdCI4Cg1HZXRNZVJlc3BvbnNlEicKBHVzZXIYASABKAsyGS5hZG1pcmFsLmFwaS51c2VyLnYxLlVzZXIiXAoOR2V0VXNlclJlcXVlc3QSSgoNcmVzb3VyY2VfbmFtZRgBIAEoCUIz4EEC+kERCg9hZG1pcmFsLmlvL1VzZXK6SBlyFzIVXnVzZXJzL3Vzci1bMC05YS16XSskIjoKD0dldFVzZXJSZXNwb25zZRInCgR1c2VyGAEgASgLMhkuYWRtaXJhbC5hcGkudXNlci52MS5Vc2VyIl4KEExpc3RVc2Vyc1JlcXVlc3QSHAoJcGFnZV9zaXplGAIgASgFQgm6SAYaBBhkKAASEgoKcGFnZV90b2tlbhgDIAEoCRIYCgZmaWx0ZXIYASABKAlCCLpIBXIDGIAgIlYKEUxpc3RVc2Vyc1Jlc3BvbnNlEigKBXVzZXJzGAEgAygLMhkuYWRtaXJhbC5hcGkudXNlci52MS5Vc2VyEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSpaCghVc2VyUm9sZRIZChVVU0VSX1JPTEVfVU5TUEVDSUZJRUQQABIJCgVPV05FUhABEgkKBUFETUlOEAISCgoGTUVNQkVSEAMiBAgEEAQqC0FQUF9DUkVBVE9SKkQKClVzZXJTdGF0dXMSGwoXVVNFUl9TVEFUVVNfVU5TUEVDSUZJRUQQABIKCgZBQ1RJVkUQARINCglTVVNQRU5ERUQQAjL2AwoHVXNlckFQSRKPAQoFR2V0TWUSIS5hZG1pcmFsLmFwaS51c2VyLnYxLkdldE1lUmVxdWVzdBoiLmFkbWlyYWwuYXBpLnVzZXIudjEuR2V0TWVSZXNwb25zZSI/ukclCgRVc2VyEh1SZXRyaWV2ZSBjdXJyZW50IHVzZXIgcHJvZmlsZaKXJACC0+STAg0SCy92MS91c2VyL21lEqIBCgdHZXRVc2VyEiMuYWRtaXJhbC5hcGkudXNlci52MS5HZXRVc2VyUmVxdWVzdBokLmFkbWlyYWwuYXBpLnVzZXIudjEuR2V0VXNlclJlc3BvbnNlIky6RxcKBFVzZXISD1JldHJpZXZlIGEgdXNlcqKXJAsKCXVzZXI6cmVhZILT5JMCHRIbL3YxL3tyZXNvdXJjZV9uYW1lPXVzZXJzLyp9ErMBCglMaXN0VXNlcnMSJS5hZG1pcmFsLmFwaS51c2VyLnYxLkxpc3RVc2Vyc1JlcXVlc3QaJi5hZG1pcmFsLmFwaS51c2VyLnYxLkxpc3RVc2Vyc1Jlc3BvbnNlIle6RzQKBFVzZXISLExpc3QgdGhlIG1lbWJlcnMgb2YgdGhlIGN1cnJlbnQgb3JnYW5pemF0aW9uopckCwoJdXNlcjpyZWFkgtPkkwILEgkvdjEvdXNlcnNCxwEKF2NvbS5hZG1pcmFsLmFwaS51c2VyLnYxQglVc2VyUHJvdG9QAVoyZ28uYWRtaXJhbC5pby9zZGsvcHJvdG8vYWRtaXJhbC9hcGkvdXNlci92MTt1c2VydjGiAgNBQVWqAhNBZG1pcmFsLkFwaS5Vc2VyLlYxygITQWRtaXJhbFxBcGlcVXNlclxWMeICH0FkbWlyYWxcQXBpXFVzZXJcVjFcR1BCTWV0YWRhdGHqAhZBZG1pcmFsOjpBcGk6OlVzZXI6OlYxYgZwcm90bzM", [file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
 
 /**
  * User represents a user's profile information.
@@ -27,11 +27,11 @@ export const file_admiral_api_user_v1_user: GenFile = /*@__PURE__*/
  */
 export type User = Message<"admiral.api.user.v1.User"> & {
   /**
-   * The user's name, `users/{user}`, such as `users/usr-01j9t5b6c3h1`.
+   * The user's resource name, `users/{user}`, such as `users/usr-01j9t5b6c3h1`.
    *
-   * @generated from field: string name = 12;
+   * @generated from field: string resource_name = 12;
    */
-  name: string;
+  resourceName: string;
 
   /**
    * `usr-` and twelve base36 characters. Never changes and is never reused.
@@ -163,11 +163,11 @@ export const GetMeResponseSchema: GenMessage<GetMeResponse> = /*@__PURE__*/
  */
 export type GetUserRequest = Message<"admiral.api.user.v1.GetUserRequest"> & {
   /**
-   * The user's name, `users/{user}`.
+   * The user's resource name, `users/{user}`.
    *
-   * @generated from field: string name = 1;
+   * @generated from field: string resource_name = 1;
    */
-  name: string;
+  resourceName: string;
 };
 
 /**
@@ -348,7 +348,7 @@ export const UserStatusSchema: GenEnum<UserStatus> = /*@__PURE__*/
  * UserAPI provides user profile retrieval and the list of an organization's members.
  * The caller's own API keys are managed through ApiKeyAPI.
  *
- * A user's name is `users/{user}`, where the segment is the user's `uid`,
+ * A user's resource name is `users/{user}`, where the segment is the user's `uid`,
  * such as `users/usr-01j9t5b6c3h1`. The segment is never the email address,
  * which can change.
  *
@@ -369,9 +369,9 @@ export const UserAPI: GenService<{
     output: typeof GetMeResponseSchema;
   },
   /**
-   * GetUser returns a user's profile by name.
+   * GetUser returns a user's profile by resource name.
    *
-   *   - NOT_FOUND when no member of the caller's organization has that name.
+   *   - NOT_FOUND when no member of the caller's organization has that resource name.
    *
    * Scope: `user:read`
    *

@@ -20,17 +20,30 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/source/v1/source.proto.
  */
 export const file_admiral_api_source_v1_source: GenFile = /*@__PURE__*/
-  fileDesc("CiJhZG1pcmFsL2FwaS9zb3VyY2UvdjEvc291cmNlLnByb3RvEhVhZG1pcmFsLmFwaS5zb3VyY2UudjEixg8KBlNvdXJjZRJECgRuYW1lGAMgASgJQjbgQQi6SDDYAQFyKzIpXnNvdXJjZXMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSKQoDdWlkGAEgASgJQhzgQQO6SBbYAQFyETIPXnNyYy1bMC05YS16XSskEiMKDGRpc3BsYXlfbmFtZRgOIAEoCUIIukgFcgMYgAFIAYgBARIdCgtkZXNjcmlwdGlvbhgEIAEoCUIIukgFcgMYgAgSPwoEa2luZBgFIAEoDjIiLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5Tb3VyY2UuS2luZEIN4EEFukgHggEEEAEgABIfCghsb2NhdGlvbhgGIAEoCUIN4EEFukgHcgUQARiABBJCCgd0cmlnZ2VyGAkgASgOMiUuYWRtaXJhbC5hcGkuc291cmNlLnYxLlNvdXJjZS5UcmlnZ2VyQgq6SAeCAQQQASAAEnAKBmFsbG93cxgKIAMoCUJgukhdkgFaCAEQQBgBIlJyUBiAAjJLXihcKnxbQS1aYS16MC05Ll8tXVtBLVphLXowLTkuXy8tXSpcKj8pKEBbQS1aYS16MC05Ll8rXn48Pj0qLHwgLV17MSwxMjh9KT8kEjcKCHNldHRpbmdzGAsgASgLMiUuYWRtaXJhbC5hcGkuc291cmNlLnYxLlNvdXJjZVNldHRpbmdzEjAKDWNyZWRlbnRpYWxfaWQYByABKAlCF7pIFHISMhBeY3JlZC1bMC05YS16XSskSAASLwoNY29ubmVjdGlvbl9pZBgIIAEoCUIWukgTchEyD15pbnQtWzAtOWEtel0rJEgAEjkKBnN0YXR1cxgMIAEoDjIkLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5Tb3VyY2UuU3RhdHVzQgPgQQMSGgoNc3RhdHVzX3JlYXNvbhgNIAEoCUID4EEDEhEKBGV0YWcYDyABKAlCA+BBAxI0CgpjcmVhdGVkX2J5GBQgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxIzCgpjcmVhdGVkX2F0GBUgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnVwZGF0ZWRfYXQYFiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMiXgoES2luZBIUChBLSU5EX1VOU1BFQ0lGSUVEEAASBwoDR0lUEAESDQoJSEVMTV9SRVBPEAISEAoMT0NJX1JFR0lTVFJZEAMSFgoSVEVSUkFGT1JNX1JFR0lTVFJZEAQiOQoHVHJpZ2dlchIXChNUUklHR0VSX1VOU1BFQ0lGSUVEEAASCwoHUkVRVUVTVBABEggKBFBVU0gQAiJACgZTdGF0dXMSFgoSU1RBVFVTX1VOU1BFQ0lGSUVEEAASCQoFUkVBRFkQARITCg9ORUVEU19BVFRFTlRJT04QAjrABupBNgoRYWRtaXJhbC5pby9Tb3VyY2USEHNvdXJjZXMve3NvdXJjZX0qB3NvdXJjZXMyBnNvdXJjZbpIgwYakQEKFHNvdXJjZS5ncmFudF9wcmVzZW50EkBhIHNvdXJjZSBjYXJyaWVzIGF0IG1vc3Qgb25lIGdyYW50LCBhIGNyZWRlbnRpYWwgb3IgYSBjb25uZWN0aW9uGjchKHRoaXMuY3JlZGVudGlhbF9pZCAhPSAnJyAmJiB0aGlzLmNvbm5lY3Rpb25faWQgIT0gJycpGoMBChxzb3VyY2UucHVzaF9uZWVkc19jb25uZWN0aW9uEjRhIHB1c2ggc291cmNlIGlzIHJlYWNoZWQgdGhyb3VnaCBhIEdpdEh1YiBjb25uZWN0aW9uGi10aGlzLnRyaWdnZXIgIT0gMiB8fCB0aGlzLmNvbm5lY3Rpb25faWQgIT0gJycabQoYc291cmNlLmNvbm5lY3Rpb25faXNfZ2l0EiVhIGNvbm5lY3Rpb24gcmVhY2hlcyBhIGdpdCByZXBvc2l0b3J5Gip0aGlzLmNvbm5lY3Rpb25faWQgPT0gJycgfHwgdGhpcy5raW5kID09IDEagwEKGnNvdXJjZS5zZXR0aW5nc19tYXRjaF9raW5kEiNnaXQgc2V0dGluZ3MgYmVsb25nIHRvIGEgZ2l0IHNvdXJjZRpAIWhhcyh0aGlzLnNldHRpbmdzKSB8fCAhaGFzKHRoaXMuc2V0dGluZ3MuZ2l0KSB8fCB0aGlzLmtpbmQgPT0gMRrxAQoac291cmNlLnB1c2hfbmFtZXNfYnJhbmNoZXMSPWEgcHVzaCBzb3VyY2UgbmFtZXMgdGhlIGJyYW5jaGVzIG9yIHRhZ3Mgd2hvc2UgcHVzaGVzIHB1Ymxpc2gakwF0aGlzLnRyaWdnZXIgIT0gMiB8fCAoaGFzKHRoaXMuc2V0dGluZ3MpICYmIGhhcyh0aGlzLnNldHRpbmdzLmdpdCkgJiYgKHRoaXMuc2V0dGluZ3MuZ2l0LmJyYW5jaGVzLnNpemUoKSA+IDAgfHwgdGhpcy5zZXR0aW5ncy5naXQudGFncy5zaXplKCkgPiAwKSlCBwoFZ3JhbnRCDwoNX2Rpc3BsYXlfbmFtZUoECAIQA1IJdGVuYW50X2lkIlEKDlNvdXJjZVNldHRpbmdzEjcKA2dpdBgBIAEoCzIoLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5HaXRTb3VyY2VTZXR0aW5nc0gAQgYKBGtpbmQinAMKEUdpdFNvdXJjZVNldHRpbmdzEk0KCGJyYW5jaGVzGAEgAygJQju6SDiSATUQIBgBIi9yLRiAAjIoXihcKnxbQS1aYS16MC05Ll8tXVtBLVphLXowLTkuXy8tXSpcKj8pJBJJCgR0YWdzGAMgAygJQju6SDiSATUQIBgBIi9yLRiAAjIoXihcKnxbQS1aYS16MC05Ll8tXVtBLVphLXowLTkuXy8tXSpcKj8pJBIsCgx0YWdfdGVtcGxhdGUYBCABKAlCFrpIE9gBAXIOGIACSgl7dmVyc2lvbn0SYwoUcHVsbF9yZXF1ZXN0X2NvbW1lbnQYAiABKA4yOy5hZG1pcmFsLmFwaS5zb3VyY2UudjEuR2l0U291cmNlU2V0dGluZ3MuUHVsbFJlcXVlc3RDb21tZW50Qgi6SAWCAQIQASJaChJQdWxsUmVxdWVzdENvbW1lbnQSJAogUFVMTF9SRVFVRVNUX0NPTU1FTlRfVU5TUEVDSUZJRUQQABILCgdTVU1NQVJZEAESCAoERlVMTBACEgcKA09GRhADIksKDlNvdXJjZUFydGlmYWN0EgwKBG5hbWUYASABKAkSEwoLZGVzY3JpcHRpb24YAiABKAkSFgoObGF0ZXN0X3ZlcnNpb24YAyABKAkizQEKDVNvdXJjZVZlcnNpb24SDAoEbmFtZRgBIAEoCRI3CgRraW5kGAIgASgOMikuYWRtaXJhbC5hcGkuc291cmNlLnYxLlNvdXJjZVZlcnNpb24uS2luZBIOCgZjb21taXQYAyABKAkSLgoKY3JlYXRlZF9hdBgEIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXAiNQoES2luZBIUChBLSU5EX1VOU1BFQ0lGSUVEEAASCwoHVkVSU0lPThABEgoKBkJSQU5DSBACInEKEkxpc3RTb3VyY2VzUmVxdWVzdBIcCglwYWdlX3NpemUYAyABKAVCCbpIBhoEGGQoABISCgpwYWdlX3Rva2VuGAQgASgJEhgKBmZpbHRlchgCIAEoCUIIukgFcgMYgCBKBAgBEAJSCXRlbmFudF9pZCJeChNMaXN0U291cmNlc1Jlc3BvbnNlEi4KB3NvdXJjZXMYASADKAsyHS5hZG1pcmFsLmFwaS5zb3VyY2UudjEuU291cmNlEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSJ8ChBHZXRTb3VyY2VSZXF1ZXN0ElcKBG5hbWUYAiABKAlCSeBBAvpBEwoRYWRtaXJhbC5pby9Tb3VyY2W6SC1yKzIpXnNvdXJjZXMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyRKBAgBEAJSCXRlbmFudF9pZCJCChFHZXRTb3VyY2VSZXNwb25zZRItCgZzb3VyY2UYASABKAsyHS5hZG1pcmFsLmFwaS5zb3VyY2UudjEuU291cmNlIqEDChNDcmVhdGVTb3VyY2VSZXF1ZXN0EqwBCglzb3VyY2VfaWQYAyABKAlCmAHgQQK6SJEBugFlChFzb3VyY2VfaWQubm90X3VpZBIrYSBzb3VyY2UgaWQgbWF5IG5vdCBoYXZlIHRoZSBzaGFwZSBvZiBhIHVpZBojIXRoaXMubWF0Y2hlcygnXnNyYy1bMC05YS16XXsxMn0kJylyJxABGD8yIV5bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBI4CgZzb3VyY2UYAiABKAsyHS5hZG1pcmFsLmFwaS5zb3VyY2UudjEuU291cmNlQgngQQK6SAPIAQESjwEKCnJlcXVlc3RfaWQYBCABKAlCe+BBAbpIdboBagoTcmVxdWVzdF9pZC5ub3RfemVybxIjcmVxdWVzdF9pZCBtYXkgbm90IGJlIHRoZSB6ZXJvIFVVSUQaLnRoaXMgIT0gJzAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCfYAQFyA7ABAUoECAEQAlIJdGVuYW50X2lkIkUKFENyZWF0ZVNvdXJjZVJlc3BvbnNlEi0KBnNvdXJjZRgBIAEoCzIdLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5Tb3VyY2UikQEKE1VwZGF0ZVNvdXJjZVJlcXVlc3QSOAoGc291cmNlGAIgASgLMh0uYWRtaXJhbC5hcGkuc291cmNlLnYxLlNvdXJjZUIJ4EECukgDyAEBEi8KC3VwZGF0ZV9tYXNrGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFza0oECAEQAlIJdGVuYW50X2lkIkUKFFVwZGF0ZVNvdXJjZVJlc3BvbnNlEi0KBnNvdXJjZRgBIAEoCzIdLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5Tb3VyY2UiqwIKE1JlbmFtZVNvdXJjZVJlcXVlc3QSVwoEbmFtZRgBIAEoCUJJ4EEC+kETChFhZG1pcmFsLmlvL1NvdXJjZbpILXIrMilec291cmNlcy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBKsAQoJc291cmNlX2lkGAIgASgJQpgB4EECukiRAboBZQoRc291cmNlX2lkLm5vdF91aWQSK2Egc291cmNlIGlkIG1heSBub3QgaGF2ZSB0aGUgc2hhcGUgb2YgYSB1aWQaIyF0aGlzLm1hdGNoZXMoJ15zcmMtWzAtOWEtel17MTJ9JCcpcicQARg/MiFeW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSDAoEZXRhZxgDIAEoCSJFChRSZW5hbWVTb3VyY2VSZXNwb25zZRItCgZzb3VyY2UYASABKAsyHS5hZG1pcmFsLmFwaS5zb3VyY2UudjEuU291cmNlIo0BChNEZWxldGVTb3VyY2VSZXF1ZXN0ElcKBG5hbWUYAiABKAlCSeBBAvpBEwoRYWRtaXJhbC5pby9Tb3VyY2W6SC1yKzIpXnNvdXJjZXMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSDAoEZXRhZxgDIAEoCUoECAEQAlIJdGVuYW50X2lkIhYKFERlbGV0ZVNvdXJjZVJlc3BvbnNlIrkBChpMaXN0U291cmNlQXJ0aWZhY3RzUmVxdWVzdBJXCgRuYW1lGAIgASgJQkngQQL6QRMKEWFkbWlyYWwuaW8vU291cmNlukgtcisyKV5zb3VyY2VzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEh0KCXBhZ2Vfc2l6ZRgDIAEoBUIKukgHGgUYyAEoABISCgpwYWdlX3Rva2VuGAQgASgJSgQIARACUgl0ZW5hbnRfaWQiuAEKG0xpc3RTb3VyY2VBcnRpZmFjdHNSZXNwb25zZRI4CglhcnRpZmFjdHMYASADKAsyJS5hZG1pcmFsLmFwaS5zb3VyY2UudjEuU291cmNlQXJ0aWZhY3QSFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJEjAKDHJlZnJlc2hlZF9hdBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASFAoMc3RhbGVfcmVhc29uGAQgASgJItQBChlMaXN0U291cmNlVmVyc2lvbnNSZXF1ZXN0ElcKBG5hbWUYAiABKAlCSeBBAvpBEwoRYWRtaXJhbC5pby9Tb3VyY2W6SC1yKzIpXnNvdXJjZXMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSGgoIYXJ0aWZhY3QYAyABKAlCCLpIBXIDGIACEh0KCXBhZ2Vfc2l6ZRgEIAEoBUIKukgHGgUYyAEoABISCgpwYWdlX3Rva2VuGAUgASgJSgQIARACUgl0ZW5hbnRfaWQitQEKGkxpc3RTb3VyY2VWZXJzaW9uc1Jlc3BvbnNlEjYKCHZlcnNpb25zGAEgAygLMiQuYWRtaXJhbC5hcGkuc291cmNlLnYxLlNvdXJjZVZlcnNpb24SFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJEjAKDHJlZnJlc2hlZF9hdBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASFAoMc3RhbGVfcmVhc29uGAQgASgJMp8MCglTb3VyY2VBUEkSpAEKC0xpc3RTb3VyY2VzEikuYWRtaXJhbC5hcGkuc291cmNlLnYxLkxpc3RTb3VyY2VzUmVxdWVzdBoqLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5MaXN0U291cmNlc1Jlc3BvbnNlIj66RxcKB1NvdXJjZXMSDExpc3Qgc291cmNlc6KXJA0KC3NvdXJjZTpyZWFkgtPkkwINEgsvdjEvc291cmNlcxKnAQoJR2V0U291cmNlEicuYWRtaXJhbC5hcGkuc291cmNlLnYxLkdldFNvdXJjZVJlcXVlc3QaKC5hZG1pcmFsLmFwaS5zb3VyY2UudjEuR2V0U291cmNlUmVzcG9uc2UiR7pHFwoHU291cmNlcxIMR2V0IGEgc291cmNlopckDQoLc291cmNlOnJlYWSC0+STAhYSFC92MS97bmFtZT1zb3VyY2VzLyp9ErMBCgxDcmVhdGVTb3VyY2USKi5hZG1pcmFsLmFwaS5zb3VyY2UudjEuQ3JlYXRlU291cmNlUmVxdWVzdBorLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5DcmVhdGVTb3VyY2VSZXNwb25zZSJKukcaCgdTb3VyY2VzEg9DcmVhdGUgYSBzb3VyY2WilyQOCgxzb3VyY2U6d3JpdGWC0+STAhU6BnNvdXJjZSILL3YxL3NvdXJjZXMSwwEKDFVwZGF0ZVNvdXJjZRIqLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5VcGRhdGVTb3VyY2VSZXF1ZXN0GisuYWRtaXJhbC5hcGkuc291cmNlLnYxLlVwZGF0ZVNvdXJjZVJlc3BvbnNlIlq6RxoKB1NvdXJjZXMSD1VwZGF0ZSBhIHNvdXJjZaKXJA4KDHNvdXJjZTp3cml0ZYLT5JMCJToGc291cmNlMhsvdjEve3NvdXJjZS5uYW1lPXNvdXJjZXMvKn0SvgEKDFJlbmFtZVNvdXJjZRIqLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5SZW5hbWVTb3VyY2VSZXF1ZXN0GisuYWRtaXJhbC5hcGkuc291cmNlLnYxLlJlbmFtZVNvdXJjZVJlc3BvbnNlIlW6RxoKB1NvdXJjZXMSD1JlbmFtZSBhIHNvdXJjZaKXJA4KDHNvdXJjZTp3cml0ZYLT5JMCIDoBKiIbL3YxL3tuYW1lPXNvdXJjZXMvKn0vcmVuYW1lErQBCgxEZWxldGVTb3VyY2USKi5hZG1pcmFsLmFwaS5zb3VyY2UudjEuRGVsZXRlU291cmNlUmVxdWVzdBorLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5EZWxldGVTb3VyY2VSZXNwb25zZSJLukcaCgdTb3VyY2VzEg9EZWxldGUgYSBzb3VyY2WilyQOCgxzb3VyY2U6d3JpdGWC0+STAhYqFC92MS97bmFtZT1zb3VyY2VzLyp9Et4BChNMaXN0U291cmNlQXJ0aWZhY3RzEjEuYWRtaXJhbC5hcGkuc291cmNlLnYxLkxpc3RTb3VyY2VBcnRpZmFjdHNSZXF1ZXN0GjIuYWRtaXJhbC5hcGkuc291cmNlLnYxLkxpc3RTb3VyY2VBcnRpZmFjdHNSZXNwb25zZSJgukcmCgdTb3VyY2VzEhtCcm93c2Ugd2hhdCBhIHNvdXJjZSBvZmZlcnOilyQNCgtzb3VyY2U6cmVhZILT5JMCIBIeL3YxL3tuYW1lPXNvdXJjZXMvKn0vYXJ0aWZhY3RzEusBChJMaXN0U291cmNlVmVyc2lvbnMSMC5hZG1pcmFsLmFwaS5zb3VyY2UudjEuTGlzdFNvdXJjZVZlcnNpb25zUmVxdWVzdBoxLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5MaXN0U291cmNlVmVyc2lvbnNSZXNwb25zZSJwukc3CgdTb3VyY2VzEixEaXNjb3ZlciB2ZXJzaW9ucyBvZiBhbiBhcnRpZmFjdCBpbiBhIHNvdXJjZaKXJA0KC3NvdXJjZTpyZWFkgtPkkwIfEh0vdjEve25hbWU9c291cmNlcy8qfS92ZXJzaW9uc0LXAQoZY29tLmFkbWlyYWwuYXBpLnNvdXJjZS52MUILU291cmNlUHJvdG9QAVo2Z28uYWRtaXJhbC5pby9zZGsvcHJvdG8vYWRtaXJhbC9hcGkvc291cmNlL3YxO3NvdXJjZXYxogIDQUFTqgIVQWRtaXJhbC5BcGkuU291cmNlLlYxygIVQWRtaXJhbFxBcGlcU291cmNlXFYx4gIhQWRtaXJhbFxBcGlcU291cmNlXFYxXEdQQk1ldGFkYXRh6gIYQWRtaXJhbDo6QXBpOjpTb3VyY2U6OlYxYgZwcm90bzM", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_field_mask, file_google_protobuf_timestamp]);
+  fileDesc("CiJhZG1pcmFsL2FwaS9zb3VyY2UvdjEvc291cmNlLnByb3RvEhVhZG1pcmFsLmFwaS5zb3VyY2UudjEiixEKBlNvdXJjZRJNCg1yZXNvdXJjZV9uYW1lGAMgASgJQjbgQQi6SDDYAQFyKzIpXnNvdXJjZXMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSqgEKBG5hbWUYFyABKAlCmwHgQQLgQQW6SJEBugFiCgxuYW1lLm5vdF91aWQSLWEgc291cmNlIG5hbWUgbWF5IG5vdCBoYXZlIHRoZSBzaGFwZSBvZiBhIHVpZBojIXRoaXMubWF0Y2hlcygnXnNyYy1bMC05YS16XXsxMn0kJynYAQFyJxABGD8yIV5bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIpCgN1aWQYASABKAlCHOBBA7pIFtgBAXIRMg9ec3JjLVswLTlhLXpdKyQSIwoMZGlzcGxheV9uYW1lGA4gASgJQgi6SAVyAxiAAUgBiAEBEh0KC2Rlc2NyaXB0aW9uGAQgASgJQgi6SAVyAxiACBI/CgRraW5kGAUgASgOMiIuYWRtaXJhbC5hcGkuc291cmNlLnYxLlNvdXJjZS5LaW5kQg3gQQW6SAeCAQQQASAAEh8KCGxvY2F0aW9uGAYgASgJQg3gQQW6SAdyBRABGIAEEkIKB3RyaWdnZXIYCSABKA4yJS5hZG1pcmFsLmFwaS5zb3VyY2UudjEuU291cmNlLlRyaWdnZXJCCrpIB4IBBBABIAAScAoGYWxsb3dzGAogAygJQmC6SF2SAVoIARBAGAEiUnJQGIACMkteKFwqfFtBLVphLXowLTkuXy1dW0EtWmEtejAtOS5fLy1dKlwqPykoQFtBLVphLXowLTkuXytefjw+PSosfCAtXXsxLDEyOH0pPyQSNwoIc2V0dGluZ3MYCyABKAsyJS5hZG1pcmFsLmFwaS5zb3VyY2UudjEuU291cmNlU2V0dGluZ3MSMAoNY3JlZGVudGlhbF9pZBgHIAEoCUIXukgUchIyEF5jcmVkLVswLTlhLXpdKyRIABIvCg1jb25uZWN0aW9uX2lkGAggASgJQha6SBNyETIPXmludC1bMC05YS16XSskSAASOQoGc3RhdHVzGAwgASgOMiQuYWRtaXJhbC5hcGkuc291cmNlLnYxLlNvdXJjZS5TdGF0dXNCA+BBAxIaCg1zdGF0dXNfcmVhc29uGA0gASgJQgPgQQMSEQoEZXRhZxgPIAEoCUID4EEDEjQKCmNyZWF0ZWRfYnkYFCABKAsyGy5hZG1pcmFsLmNvbW1vbi52MS5BY3RvclJlZkID4EEDEjMKCmNyZWF0ZWRfYXQYFSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSMwoKdXBkYXRlZF9hdBgWIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAyJeCgRLaW5kEhQKEEtJTkRfVU5TUEVDSUZJRUQQABIHCgNHSVQQARINCglIRUxNX1JFUE8QAhIQCgxPQ0lfUkVHSVNUUlkQAxIWChJURVJSQUZPUk1fUkVHSVNUUlkQBCI5CgdUcmlnZ2VyEhcKE1RSSUdHRVJfVU5TUEVDSUZJRUQQABILCgdSRVFVRVNUEAESCAoEUFVTSBACIkAKBlN0YXR1cxIWChJTVEFUVVNfVU5TUEVDSUZJRUQQABIJCgVSRUFEWRABEhMKD05FRURTX0FUVEVOVElPThACOs8G6kFFChFhZG1pcmFsLmlvL1NvdXJjZRIQc291cmNlcy97c291cmNlfRoNcmVzb3VyY2VfbmFtZSoHc291cmNlczIGc291cmNlukiDBhqRAQoUc291cmNlLmdyYW50X3ByZXNlbnQSQGEgc291cmNlIGNhcnJpZXMgYXQgbW9zdCBvbmUgZ3JhbnQsIGEgY3JlZGVudGlhbCBvciBhIGNvbm5lY3Rpb24aNyEodGhpcy5jcmVkZW50aWFsX2lkICE9ICcnICYmIHRoaXMuY29ubmVjdGlvbl9pZCAhPSAnJykagwEKHHNvdXJjZS5wdXNoX25lZWRzX2Nvbm5lY3Rpb24SNGEgcHVzaCBzb3VyY2UgaXMgcmVhY2hlZCB0aHJvdWdoIGEgR2l0SHViIGNvbm5lY3Rpb24aLXRoaXMudHJpZ2dlciAhPSAyIHx8IHRoaXMuY29ubmVjdGlvbl9pZCAhPSAnJxptChhzb3VyY2UuY29ubmVjdGlvbl9pc19naXQSJWEgY29ubmVjdGlvbiByZWFjaGVzIGEgZ2l0IHJlcG9zaXRvcnkaKnRoaXMuY29ubmVjdGlvbl9pZCA9PSAnJyB8fCB0aGlzLmtpbmQgPT0gMRqDAQoac291cmNlLnNldHRpbmdzX21hdGNoX2tpbmQSI2dpdCBzZXR0aW5ncyBiZWxvbmcgdG8gYSBnaXQgc291cmNlGkAhaGFzKHRoaXMuc2V0dGluZ3MpIHx8ICFoYXModGhpcy5zZXR0aW5ncy5naXQpIHx8IHRoaXMua2luZCA9PSAxGvEBChpzb3VyY2UucHVzaF9uYW1lc19icmFuY2hlcxI9YSBwdXNoIHNvdXJjZSBuYW1lcyB0aGUgYnJhbmNoZXMgb3IgdGFncyB3aG9zZSBwdXNoZXMgcHVibGlzaBqTAXRoaXMudHJpZ2dlciAhPSAyIHx8IChoYXModGhpcy5zZXR0aW5ncykgJiYgaGFzKHRoaXMuc2V0dGluZ3MuZ2l0KSAmJiAodGhpcy5zZXR0aW5ncy5naXQuYnJhbmNoZXMuc2l6ZSgpID4gMCB8fCB0aGlzLnNldHRpbmdzLmdpdC50YWdzLnNpemUoKSA+IDApKUIHCgVncmFudEIPCg1fZGlzcGxheV9uYW1lSgQIAhADUgl0ZW5hbnRfaWQiUQoOU291cmNlU2V0dGluZ3MSNwoDZ2l0GAEgASgLMiguYWRtaXJhbC5hcGkuc291cmNlLnYxLkdpdFNvdXJjZVNldHRpbmdzSABCBgoEa2luZCKcAwoRR2l0U291cmNlU2V0dGluZ3MSTQoIYnJhbmNoZXMYASADKAlCO7pIOJIBNRAgGAEiL3ItGIACMiheKFwqfFtBLVphLXowLTkuXy1dW0EtWmEtejAtOS5fLy1dKlwqPykkEkkKBHRhZ3MYAyADKAlCO7pIOJIBNRAgGAEiL3ItGIACMiheKFwqfFtBLVphLXowLTkuXy1dW0EtWmEtejAtOS5fLy1dKlwqPykkEiwKDHRhZ190ZW1wbGF0ZRgEIAEoCUIWukgT2AEBcg4YgAJKCXt2ZXJzaW9ufRJjChRwdWxsX3JlcXVlc3RfY29tbWVudBgCIAEoDjI7LmFkbWlyYWwuYXBpLnNvdXJjZS52MS5HaXRTb3VyY2VTZXR0aW5ncy5QdWxsUmVxdWVzdENvbW1lbnRCCLpIBYIBAhABIloKElB1bGxSZXF1ZXN0Q29tbWVudBIkCiBQVUxMX1JFUVVFU1RfQ09NTUVOVF9VTlNQRUNJRklFRBAAEgsKB1NVTU1BUlkQARIICgRGVUxMEAISBwoDT0ZGEAMiSwoOU291cmNlQXJ0aWZhY3QSDAoEbmFtZRgBIAEoCRITCgtkZXNjcmlwdGlvbhgCIAEoCRIWCg5sYXRlc3RfdmVyc2lvbhgDIAEoCSLNAQoNU291cmNlVmVyc2lvbhIMCgRuYW1lGAEgASgJEjcKBGtpbmQYAiABKA4yKS5hZG1pcmFsLmFwaS5zb3VyY2UudjEuU291cmNlVmVyc2lvbi5LaW5kEg4KBmNvbW1pdBgDIAEoCRIuCgpjcmVhdGVkX2F0GAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcCI1CgRLaW5kEhQKEEtJTkRfVU5TUEVDSUZJRUQQABILCgdWRVJTSU9OEAESCgoGQlJBTkNIEAIicQoSTGlzdFNvdXJjZXNSZXF1ZXN0EhwKCXBhZ2Vfc2l6ZRgDIAEoBUIJukgGGgQYZCgAEhIKCnBhZ2VfdG9rZW4YBCABKAkSGAoGZmlsdGVyGAIgASgJQgi6SAVyAxiAIEoECAEQAlIJdGVuYW50X2lkIl4KE0xpc3RTb3VyY2VzUmVzcG9uc2USLgoHc291cmNlcxgBIAMoCzIdLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5Tb3VyY2USFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJIoUBChBHZXRTb3VyY2VSZXF1ZXN0EmAKDXJlc291cmNlX25hbWUYAiABKAlCSeBBAvpBEwoRYWRtaXJhbC5pby9Tb3VyY2W6SC1yKzIpXnNvdXJjZXMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyRKBAgBEAJSCXRlbmFudF9pZCJCChFHZXRTb3VyY2VSZXNwb25zZRItCgZzb3VyY2UYASABKAsyHS5hZG1pcmFsLmFwaS5zb3VyY2UudjEuU291cmNlIsQCChNDcmVhdGVTb3VyY2VSZXF1ZXN0EnkKBnNvdXJjZRgCIAEoCzIdLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5Tb3VyY2VCSuBBArpIRLoBPgoUc291cmNlLm5hbWUucmVxdWlyZWQSFWEgc291cmNlIG5lZWRzIGEgbmFtZRoPdGhpcy5uYW1lICE9ICcnyAEBEo8BCgpyZXF1ZXN0X2lkGAQgASgJQnvgQQG6SHW6AWoKE3JlcXVlc3RfaWQubm90X3plcm8SI3JlcXVlc3RfaWQgbWF5IG5vdCBiZSB0aGUgemVybyBVVUlEGi50aGlzICE9ICcwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDAn2AEBcgOwAQFKBAgBEAJKBAgDEARSCXRlbmFudF9pZFIJc291cmNlX2lkIkUKFENyZWF0ZVNvdXJjZVJlc3BvbnNlEi0KBnNvdXJjZRgBIAEoCzIdLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5Tb3VyY2UikQEKE1VwZGF0ZVNvdXJjZVJlcXVlc3QSOAoGc291cmNlGAIgASgLMh0uYWRtaXJhbC5hcGkuc291cmNlLnYxLlNvdXJjZUIJ4EECukgDyAEBEi8KC3VwZGF0ZV9tYXNrGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFza0oECAEQAlIJdGVuYW50X2lkIkUKFFVwZGF0ZVNvdXJjZVJlc3BvbnNlEi0KBnNvdXJjZRgBIAEoCzIdLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5Tb3VyY2UitAIKE1JlbmFtZVNvdXJjZVJlcXVlc3QSYAoNcmVzb3VyY2VfbmFtZRgBIAEoCUJJ4EEC+kETChFhZG1pcmFsLmlvL1NvdXJjZbpILXIrMilec291cmNlcy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBKsAQoIbmV3X25hbWUYAiABKAlCmQHgQQK6SJIBugFmChBuZXdfbmFtZS5ub3RfdWlkEi1hIHNvdXJjZSBuYW1lIG1heSBub3QgaGF2ZSB0aGUgc2hhcGUgb2YgYSB1aWQaIyF0aGlzLm1hdGNoZXMoJ15zcmMtWzAtOWEtel17MTJ9JCcpcicQARg/MiFeW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSDAoEZXRhZxgDIAEoCSJFChRSZW5hbWVTb3VyY2VSZXNwb25zZRItCgZzb3VyY2UYASABKAsyHS5hZG1pcmFsLmFwaS5zb3VyY2UudjEuU291cmNlIpYBChNEZWxldGVTb3VyY2VSZXF1ZXN0EmAKDXJlc291cmNlX25hbWUYAiABKAlCSeBBAvpBEwoRYWRtaXJhbC5pby9Tb3VyY2W6SC1yKzIpXnNvdXJjZXMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSDAoEZXRhZxgDIAEoCUoECAEQAlIJdGVuYW50X2lkIhYKFERlbGV0ZVNvdXJjZVJlc3BvbnNlIsIBChpMaXN0U291cmNlQXJ0aWZhY3RzUmVxdWVzdBJgCg1yZXNvdXJjZV9uYW1lGAIgASgJQkngQQL6QRMKEWFkbWlyYWwuaW8vU291cmNlukgtcisyKV5zb3VyY2VzL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEh0KCXBhZ2Vfc2l6ZRgDIAEoBUIKukgHGgUYyAEoABISCgpwYWdlX3Rva2VuGAQgASgJSgQIARACUgl0ZW5hbnRfaWQiuAEKG0xpc3RTb3VyY2VBcnRpZmFjdHNSZXNwb25zZRI4CglhcnRpZmFjdHMYASADKAsyJS5hZG1pcmFsLmFwaS5zb3VyY2UudjEuU291cmNlQXJ0aWZhY3QSFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJEjAKDHJlZnJlc2hlZF9hdBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASFAoMc3RhbGVfcmVhc29uGAQgASgJIt0BChlMaXN0U291cmNlVmVyc2lvbnNSZXF1ZXN0EmAKDXJlc291cmNlX25hbWUYAiABKAlCSeBBAvpBEwoRYWRtaXJhbC5pby9Tb3VyY2W6SC1yKzIpXnNvdXJjZXMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSGgoIYXJ0aWZhY3QYAyABKAlCCLpIBXIDGIACEh0KCXBhZ2Vfc2l6ZRgEIAEoBUIKukgHGgUYyAEoABISCgpwYWdlX3Rva2VuGAUgASgJSgQIARACUgl0ZW5hbnRfaWQitQEKGkxpc3RTb3VyY2VWZXJzaW9uc1Jlc3BvbnNlEjYKCHZlcnNpb25zGAEgAygLMiQuYWRtaXJhbC5hcGkuc291cmNlLnYxLlNvdXJjZVZlcnNpb24SFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJEjAKDHJlZnJlc2hlZF9hdBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASFAoMc3RhbGVfcmVhc29uGAQgASgJMtUMCglTb3VyY2VBUEkSpAEKC0xpc3RTb3VyY2VzEikuYWRtaXJhbC5hcGkuc291cmNlLnYxLkxpc3RTb3VyY2VzUmVxdWVzdBoqLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5MaXN0U291cmNlc1Jlc3BvbnNlIj66RxcKB1NvdXJjZXMSDExpc3Qgc291cmNlc6KXJA0KC3NvdXJjZTpyZWFkgtPkkwINEgsvdjEvc291cmNlcxKwAQoJR2V0U291cmNlEicuYWRtaXJhbC5hcGkuc291cmNlLnYxLkdldFNvdXJjZVJlcXVlc3QaKC5hZG1pcmFsLmFwaS5zb3VyY2UudjEuR2V0U291cmNlUmVzcG9uc2UiULpHFwoHU291cmNlcxIMR2V0IGEgc291cmNlopckDQoLc291cmNlOnJlYWSC0+STAh8SHS92MS97cmVzb3VyY2VfbmFtZT1zb3VyY2VzLyp9ErMBCgxDcmVhdGVTb3VyY2USKi5hZG1pcmFsLmFwaS5zb3VyY2UudjEuQ3JlYXRlU291cmNlUmVxdWVzdBorLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5DcmVhdGVTb3VyY2VSZXNwb25zZSJKukcaCgdTb3VyY2VzEg9DcmVhdGUgYSBzb3VyY2WilyQOCgxzb3VyY2U6d3JpdGWC0+STAhU6BnNvdXJjZSILL3YxL3NvdXJjZXMSzAEKDFVwZGF0ZVNvdXJjZRIqLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5VcGRhdGVTb3VyY2VSZXF1ZXN0GisuYWRtaXJhbC5hcGkuc291cmNlLnYxLlVwZGF0ZVNvdXJjZVJlc3BvbnNlImO6RxoKB1NvdXJjZXMSD1VwZGF0ZSBhIHNvdXJjZaKXJA4KDHNvdXJjZTp3cml0ZYLT5JMCLjoGc291cmNlMiQvdjEve3NvdXJjZS5yZXNvdXJjZV9uYW1lPXNvdXJjZXMvKn0SxwEKDFJlbmFtZVNvdXJjZRIqLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5SZW5hbWVTb3VyY2VSZXF1ZXN0GisuYWRtaXJhbC5hcGkuc291cmNlLnYxLlJlbmFtZVNvdXJjZVJlc3BvbnNlIl66RxoKB1NvdXJjZXMSD1JlbmFtZSBhIHNvdXJjZaKXJA4KDHNvdXJjZTp3cml0ZYLT5JMCKToBKiIkL3YxL3tyZXNvdXJjZV9uYW1lPXNvdXJjZXMvKn0vcmVuYW1lEr0BCgxEZWxldGVTb3VyY2USKi5hZG1pcmFsLmFwaS5zb3VyY2UudjEuRGVsZXRlU291cmNlUmVxdWVzdBorLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5EZWxldGVTb3VyY2VSZXNwb25zZSJUukcaCgdTb3VyY2VzEg9EZWxldGUgYSBzb3VyY2WilyQOCgxzb3VyY2U6d3JpdGWC0+STAh8qHS92MS97cmVzb3VyY2VfbmFtZT1zb3VyY2VzLyp9EucBChNMaXN0U291cmNlQXJ0aWZhY3RzEjEuYWRtaXJhbC5hcGkuc291cmNlLnYxLkxpc3RTb3VyY2VBcnRpZmFjdHNSZXF1ZXN0GjIuYWRtaXJhbC5hcGkuc291cmNlLnYxLkxpc3RTb3VyY2VBcnRpZmFjdHNSZXNwb25zZSJpukcmCgdTb3VyY2VzEhtCcm93c2Ugd2hhdCBhIHNvdXJjZSBvZmZlcnOilyQNCgtzb3VyY2U6cmVhZILT5JMCKRInL3YxL3tyZXNvdXJjZV9uYW1lPXNvdXJjZXMvKn0vYXJ0aWZhY3RzEvQBChJMaXN0U291cmNlVmVyc2lvbnMSMC5hZG1pcmFsLmFwaS5zb3VyY2UudjEuTGlzdFNvdXJjZVZlcnNpb25zUmVxdWVzdBoxLmFkbWlyYWwuYXBpLnNvdXJjZS52MS5MaXN0U291cmNlVmVyc2lvbnNSZXNwb25zZSJ5ukc3CgdTb3VyY2VzEixEaXNjb3ZlciB2ZXJzaW9ucyBvZiBhbiBhcnRpZmFjdCBpbiBhIHNvdXJjZaKXJA0KC3NvdXJjZTpyZWFkgtPkkwIoEiYvdjEve3Jlc291cmNlX25hbWU9c291cmNlcy8qfS92ZXJzaW9uc0LXAQoZY29tLmFkbWlyYWwuYXBpLnNvdXJjZS52MUILU291cmNlUHJvdG9QAVo2Z28uYWRtaXJhbC5pby9zZGsvcHJvdG8vYWRtaXJhbC9hcGkvc291cmNlL3YxO3NvdXJjZXYxogIDQUFTqgIVQWRtaXJhbC5BcGkuU291cmNlLlYxygIVQWRtaXJhbFxBcGlcU291cmNlXFYx4gIhQWRtaXJhbFxBcGlcU291cmNlXFYxXEdQQk1ldGFkYXRh6gIYQWRtaXJhbDo6QXBpOjpTb3VyY2U6OlYxYgZwcm90bzM", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_field_mask, file_google_protobuf_timestamp]);
 
 /**
  * @generated from message admiral.api.source.v1.Source
  */
 export type Source = Message<"admiral.api.source.v1.Source"> & {
   /**
-   * The source's name, `sources/{source}`, such as `sources/bitnami`.
-   * Identifies the source on update.
+   * The resource name, `sources/{source}`, such as `sources/bitnami`. Built
+   * from the source's name, so it changes when the source is renamed; refer
+   * to a source by `uid` to keep a reference stable. Identifies the source on
+   * update.
    *
-   * @generated from field: string name = 3;
+   * @generated from field: string resource_name = 3;
+   */
+  resourceName: string;
+
+  /**
+   * The name, such as `bitnami`. Unique among the organization's sources,
+   * set on create and changed only by RenameSource. Lowercase letters, digits
+   * and hyphens, starting with a letter and ending with a letter or digit, 1 to
+   * 63 characters. It may not have the shape of a uid (`src-` and twelve
+   * characters).
+   *
+   * @generated from field: string name = 23;
    */
   name: string;
 
@@ -44,7 +57,7 @@ export type Source = Message<"admiral.api.source.v1.Source"> & {
 
   /**
    * A label for people, such as "Bitnami charts". Optional; clients show the
-   * id when it is unset.
+   * name when it is unset.
    *
    * @generated from field: optional string display_name = 14;
    */
@@ -564,9 +577,10 @@ export type ListSourcesRequest = Message<"admiral.api.source.v1.ListSourcesReque
   pageToken: string;
 
   /**
-   * An AIP-160 filter expression. Filterable fields are `name`,
-   * `display_name`, `kind`, `trigger`, `status`, `connection_id` and
-   * `credential_id`.
+   * An AIP-160 filter expression. Filterable fields are `resource_name`,
+   * `name`, `display_name`, `kind`, `trigger`, `status`, `connection_id` and
+   * `credential_id`. `resource_name` takes the full resource name and `name`
+   * the short name, as in `name = "bitnami"`.
    *
    * Example: `trigger = PUSH AND status = READY`
    *
@@ -616,11 +630,11 @@ export const ListSourcesResponseSchema: GenMessage<ListSourcesResponse> = /*@__P
  */
 export type GetSourceRequest = Message<"admiral.api.source.v1.GetSourceRequest"> & {
   /**
-   * The source's name, `sources/{source}`, by its id or its uid.
+   * The source's resource name, `sources/{source}`, by its name or its uid.
    *
-   * @generated from field: string name = 2;
+   * @generated from field: string resource_name = 2;
    */
-  name: string;
+  resourceName: string;
 };
 
 /**
@@ -656,19 +670,9 @@ export const GetSourceResponseSchema: GenMessage<GetSourceResponse> = /*@__PURE_
  */
 export type CreateSourceRequest = Message<"admiral.api.source.v1.CreateSourceRequest"> & {
   /**
-   * The new source's id, the last segment of its name. Lowercase letters,
-   * digits and hyphens, starting with a letter and ending with a letter or
-   * digit, 1 to 63 characters. It may not have the shape of a uid (`src-`
-   * and twelve characters).
-   *
-   * @generated from field: string source_id = 3;
-   */
-  sourceId: string;
-
-  /**
    * The source to create: `kind`, `location`, at most one grant, `trigger`,
    * `allows`, and `settings` where the kind and trigger need them.
-   * Output-only fields and `name` are ignored.
+   * `name` is required. Output-only fields and `resource_name` are ignored.
    *
    * @generated from field: admiral.api.source.v1.Source source = 2;
    */
@@ -718,7 +722,8 @@ export const CreateSourceResponseSchema: GenMessage<CreateSourceResponse> = /*@_
  */
 export type UpdateSourceRequest = Message<"admiral.api.source.v1.UpdateSourceRequest"> & {
   /**
-   * The source with updated fields. Its `name` identifies the source, and
+   * The source with updated fields. Its `resource_name` identifies the
+   * source, and
    * only the fields named in `update_mask` are applied. Its `etag`, when
    * set, must match the source's current one.
    *
@@ -763,24 +768,24 @@ export const UpdateSourceResponseSchema: GenMessage<UpdateSourceResponse> = /*@_
   messageDesc(file_admiral_api_source_v1_source, 12);
 
 /**
- * RenameSourceRequest gives a source a new id.
+ * RenameSourceRequest gives a source a new name.
  *
  * @generated from message admiral.api.source.v1.RenameSourceRequest
  */
 export type RenameSourceRequest = Message<"admiral.api.source.v1.RenameSourceRequest"> & {
   /**
-   * The source's current name, by its id or its uid.
+   * The source's current resource name, by its name or its uid.
    *
-   * @generated from field: string name = 1;
+   * @generated from field: string resource_name = 1;
    */
-  name: string;
+  resourceName: string;
 
   /**
-   * The new id, under the same rules as CreateSource's `source_id`.
+   * The new name, under the same rules as the source's `name`.
    *
-   * @generated from field: string source_id = 2;
+   * @generated from field: string new_name = 2;
    */
-  sourceId: string;
+  newName: string;
 
   /**
    * When set, the rename is refused unless it matches the source's current
@@ -826,11 +831,11 @@ export const RenameSourceResponseSchema: GenMessage<RenameSourceResponse> = /*@_
  */
 export type DeleteSourceRequest = Message<"admiral.api.source.v1.DeleteSourceRequest"> & {
   /**
-   * The source's name, by its id or its uid.
+   * The source's resource name, by its name or its uid.
    *
-   * @generated from field: string name = 2;
+   * @generated from field: string resource_name = 2;
    */
-  name: string;
+  resourceName: string;
 
   /**
    * When set, the delete is refused unless it matches the source's current
@@ -870,11 +875,11 @@ export const DeleteSourceResponseSchema: GenMessage<DeleteSourceResponse> = /*@_
  */
 export type ListSourceArtifactsRequest = Message<"admiral.api.source.v1.ListSourceArtifactsRequest"> & {
   /**
-   * The source to browse, by its id or its uid.
+   * The source to browse, by its name or its uid.
    *
-   * @generated from field: string name = 2;
+   * @generated from field: string resource_name = 2;
    */
-  name: string;
+  resourceName: string;
 
   /**
    * @generated from field: int32 page_size = 3;
@@ -939,11 +944,11 @@ export const ListSourceArtifactsResponseSchema: GenMessage<ListSourceArtifactsRe
  */
 export type ListSourceVersionsRequest = Message<"admiral.api.source.v1.ListSourceVersionsRequest"> & {
   /**
-   * The source to read, by its id or its uid.
+   * The source to read, by its name or its uid.
    *
-   * @generated from field: string name = 2;
+   * @generated from field: string resource_name = 2;
    */
-  name: string;
+  resourceName: string;
 
   /**
    * The artifact whose versions to list, as `allows` names it: a chart
@@ -1022,9 +1027,9 @@ export const ListSourceVersionsResponseSchema: GenMessage<ListSourceVersionsResp
  *
  * The organization comes from the caller's token, so no request names it.
  *
- * A source's name is `sources/{source}`, such as `sources/bitnami`, and its
- * `uid` addresses it too, as `sources/src-01jd8x4q2m7a`. An id can be renamed
- * with RenameSource. A component's origin holds the source's `uid`, so a
+ * A source's resource name is `sources/{source}`, such as `sources/bitnami`,
+ * and its `uid` addresses it too, as `sources/src-01jd8x4q2m7a`. A name can be
+ * changed with RenameSource. A component's origin holds the source's `uid`, so a
  * rename leaves it in place.
  *
  * A source's trigger says what causes a version to exist. With REQUEST, a
@@ -1041,7 +1046,7 @@ export const ListSourceVersionsResponseSchema: GenMessage<ListSourceVersionsResp
 export const SourceAPI: GenService<{
   /**
    * ListSources pages through an organization's sources, every status
-   * included, ordered by id.
+   * included, ordered by name.
    *
    * Scope: `source:read`
    *
@@ -1053,9 +1058,9 @@ export const SourceAPI: GenService<{
     output: typeof ListSourcesResponseSchema;
   },
   /**
-   * GetSource returns one source by name.
+   * GetSource returns one source by resource name.
    *
-   *   - NOT_FOUND when no source has that name.
+   *   - NOT_FOUND when no source has that resource name.
    *
    * Scope: `source:read`
    *
@@ -1067,7 +1072,7 @@ export const SourceAPI: GenService<{
     output: typeof GetSourceResponseSchema;
   },
   /**
-   * CreateSource records a source, with the id given in `source_id`.
+   * CreateSource records a source, with the name given in `source.name`.
    * Creating a source is the approval: it
    * chooses the location, the grant and `allows`, and nothing that comes in
    * through the source is approved a second time.
@@ -1096,7 +1101,7 @@ export const SourceAPI: GenService<{
    *     must exist in this organization and allow the location's host.
    *     FAILED_PRECONDITION when it does not.
    *
-   * ALREADY_EXISTS when the organization has a source with that id.
+   * ALREADY_EXISTS when the organization has a source with that name.
    *
    * Scope: `source:write`
    *
@@ -1112,7 +1117,7 @@ export const SourceAPI: GenService<{
    * name, the description, the grant, the trigger, `allows` and the
    * settings. The kind and the location are immutable: a component's origin
    * and every version's provenance name the source, so a source always
-   * means one location. Another location is another source. The id changes
+   * means one location. Another location is another source. The name changes
    * with RenameSource.
    *
    * Updating a source needs permission to create sources, and permission to
@@ -1136,14 +1141,14 @@ export const SourceAPI: GenService<{
     output: typeof UpdateSourceResponseSchema;
   },
   /**
-   * RenameSource gives a source a new id. Its `uid`, its location and
-   * everything that came through it stay the same. Afterwards the old name
-   * is not found, and a new source may take the old id.
+   * RenameSource gives a source a new name. Its `uid`, its location and
+   * everything that came through it stay the same. Afterwards the old
+   * resource name is not found, and a new source may take the old name.
    *
    * Renaming a source needs permission to create sources; PERMISSION_DENIED
    * otherwise.
    *
-   *   - ALREADY_EXISTS when another source has the new id.
+   *   - ALREADY_EXISTS when another source has the new name.
    *   - ABORTED when `etag` is set and the source changed since it was read.
    *
    * Scope: `source:write`
@@ -1184,7 +1189,7 @@ export const SourceAPI: GenService<{
    * `refreshed_at` is unset. Either way the list is bounded by the name
    * patterns in `allows`; what the upstream has beyond them is not shown.
    *
-   * It takes the source's `name`, not a `parent`, because an artifact is not
+   * It takes the source's `resource_name`, not a `parent`, because an artifact is not
    * a resource of its own.
    *
    * Scope: `source:read`
@@ -1204,7 +1209,7 @@ export const SourceAPI: GenService<{
    * is ordered when the protocol orders it, a tag or a registry version; a
    * branch is a moving head and carries the commit it points at.
    *
-   * It takes the source's `name`, not a `parent`, because a version at a
+   * It takes the source's `resource_name`, not a `parent`, because a version at a
    * source is not a resource of its own.
    *
    * Only the versions `allows` permits are listed: an entry with a version

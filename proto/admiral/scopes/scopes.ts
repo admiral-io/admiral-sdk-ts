@@ -233,7 +233,7 @@ export const SCOPES: readonly Scope[] = [
   },
   {
     name: "organization:read",
-    description: "Read organizations, their name, slug, status and logo.",
+    description: "Read organizations, their name, display name, status and logo.",
     implies: [],
     assignableTo: ["pat"],
   },
