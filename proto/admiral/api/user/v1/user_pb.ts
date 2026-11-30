@@ -18,7 +18,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/user/v1/user.proto.
  */
 export const file_admiral_api_user_v1_user: GenFile = /*@__PURE__*/
-  fileDesc("Ch5hZG1pcmFsL2FwaS91c2VyL3YxL3VzZXIucHJvdG8SE2FkbWlyYWwuYXBpLnVzZXIudjEi0AQKBFVzZXISKQoDdWlkGAEgASgJQhzgQQO6SBbYAQFyETIPXnVzci1bMC05YS16XSskEhkKDGRpc3BsYXlfbmFtZRgEIAEoCUgAiAEBEjkKDXJlc291cmNlX25hbWUYDCABKAlCIuBBCLpIHNgBAXIXMhVedXNlcnMvdXNyLVswLTlhLXpdKyQSDQoFZW1haWwYAiABKAkSFwoKZ2l2ZW5fbmFtZRgFIAEoCUgBiAEBEhgKC2ZhbWlseV9uYW1lGAYgASgJSAKIAQESFwoKYXZhdGFyX3VybBgHIAEoCUgDiAEBEhsKDmVtYWlsX3ZlcmlmaWVkGAMgASgIQgPgQQMSMAoEcm9sZRgKIAEoDjIdLmFkbWlyYWwuYXBpLnVzZXIudjEuVXNlclJvbGVCA+BBAxI0CgZzdGF0dXMYCyABKA4yHy5hZG1pcmFsLmFwaS51c2VyLnYxLlVzZXJTdGF0dXNCA+BBAxIzCgpjcmVhdGVkX2F0GAggASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnVwZGF0ZWRfYXQYCSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQM6PupBOwoPYWRtaXJhbC5pby9Vc2VyEgx1c2Vycy97dXNlcn0aDXJlc291cmNlX25hbWUqBXVzZXJzMgR1c2VyQg8KDV9kaXNwbGF5X25hbWVCDQoLX2dpdmVuX25hbWVCDgoMX2ZhbWlseV9uYW1lQg0KC19hdmF0YXJfdXJsIg4KDEdldE1lUmVxdWVzdCI4Cg1HZXRNZVJlc3BvbnNlEicKBHVzZXIYASABKAsyGS5hZG1pcmFsLmFwaS51c2VyLnYxLlVzZXIiXAoOR2V0VXNlclJlcXVlc3QSSgoNcmVzb3VyY2VfbmFtZRgBIAEoCUIz4EEC+kERCg9hZG1pcmFsLmlvL1VzZXK6SBlyFzIVXnVzZXJzL3Vzci1bMC05YS16XSskIjoKD0dldFVzZXJSZXNwb25zZRInCgR1c2VyGAEgASgLMhkuYWRtaXJhbC5hcGkudXNlci52MS5Vc2VyIl4KEExpc3RVc2Vyc1JlcXVlc3QSHAoJcGFnZV9zaXplGAIgASgFQgm6SAYaBBhkKAASEgoKcGFnZV90b2tlbhgDIAEoCRIYCgZmaWx0ZXIYASABKAlCCLpIBXIDGIAgIlYKEUxpc3RVc2Vyc1Jlc3BvbnNlEigKBXVzZXJzGAEgAygLMhkuYWRtaXJhbC5hcGkudXNlci52MS5Vc2VyEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSpaCghVc2VyUm9sZRIZChVVU0VSX1JPTEVfVU5TUEVDSUZJRUQQABIJCgVPV05FUhABEgkKBUFETUlOEAISCgoGTUVNQkVSEAMiBAgEEAQqC0FQUF9DUkVBVE9SKkQKClVzZXJTdGF0dXMSGwoXVVNFUl9TVEFUVVNfVU5TUEVDSUZJRUQQABIKCgZBQ1RJVkUQARINCglTVVNQRU5ERUQQAjL2AwoHVXNlckFQSRKPAQoFR2V0TWUSIS5hZG1pcmFsLmFwaS51c2VyLnYxLkdldE1lUmVxdWVzdBoiLmFkbWlyYWwuYXBpLnVzZXIudjEuR2V0TWVSZXNwb25zZSI/ukclCgRVc2VyEh1SZXRyaWV2ZSBjdXJyZW50IHVzZXIgcHJvZmlsZaKXJACC0+STAg0SCy92MS91c2VyL21lEqIBCgdHZXRVc2VyEiMuYWRtaXJhbC5hcGkudXNlci52MS5HZXRVc2VyUmVxdWVzdBokLmFkbWlyYWwuYXBpLnVzZXIudjEuR2V0VXNlclJlc3BvbnNlIky6RxcKBFVzZXISD1JldHJpZXZlIGEgdXNlcqKXJAsKCXVzZXI6cmVhZILT5JMCHRIbL3YxL3tyZXNvdXJjZV9uYW1lPXVzZXJzLyp9ErMBCglMaXN0VXNlcnMSJS5hZG1pcmFsLmFwaS51c2VyLnYxLkxpc3RVc2Vyc1JlcXVlc3QaJi5hZG1pcmFsLmFwaS51c2VyLnYxLkxpc3RVc2Vyc1Jlc3BvbnNlIle6RzQKBFVzZXISLExpc3QgdGhlIG1lbWJlcnMgb2YgdGhlIGN1cnJlbnQgb3JnYW5pemF0aW9uopckCwoJdXNlcjpyZWFkgtPkkwILEgkvdjEvdXNlcnNCxwEKF2NvbS5hZG1pcmFsLmFwaS51c2VyLnYxQglVc2VyUHJvdG9QAVoyZ28uYWRtaXJhbC5pby9zZGsvcHJvdG8vYWRtaXJhbC9hcGkvdXNlci92MTt1c2VydjGiAgNBQVWqAhNBZG1pcmFsLkFwaS5Vc2VyLlYxygITQWRtaXJhbFxBcGlcVXNlclxWMeICH0FkbWlyYWxcQXBpXFVzZXJcVjFcR1BCTWV0YWRhdGHqAhZBZG1pcmFsOjpBcGk6OlVzZXI6OlYxYgZwcm90bzM", [file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
+  fileDesc("Ch5hZG1pcmFsL2FwaS91c2VyL3YxL3VzZXIucHJvdG8SE2FkbWlyYWwuYXBpLnVzZXIudjEiqQQKBFVzZXISKAoCaWQYASABKAlCHOBBA7pIFtgBAXIRMg9edXNyLVswLTlhLXpdKyQSGQoMZGlzcGxheV9uYW1lGAQgASgJSACIAQESOQoNcmVzb3VyY2VfbmFtZRgMIAEoCUIi4EEIukgc2AEBchcyFV51c2Vycy91c3ItWzAtOWEtel0rJBINCgVlbWFpbBgCIAEoCRIXCgpnaXZlbl9uYW1lGAUgASgJSAGIAQESGAoLZmFtaWx5X25hbWUYBiABKAlIAogBARIXCgphdmF0YXJfdXJsGAcgASgJSAOIAQESGwoOZW1haWxfdmVyaWZpZWQYAyABKAhCA+BBAxI0CgZzdGF0dXMYCyABKA4yHy5hZG1pcmFsLmFwaS51c2VyLnYxLlVzZXJTdGF0dXNCA+BBAxIzCgpjcmVhdGVkX2F0GAggASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnVwZGF0ZWRfYXQYCSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQM6PupBOwoPYWRtaXJhbC5pby9Vc2VyEgx1c2Vycy97dXNlcn0aDXJlc291cmNlX25hbWUqBXVzZXJzMgR1c2VyQg8KDV9kaXNwbGF5X25hbWVCDQoLX2dpdmVuX25hbWVCDgoMX2ZhbWlseV9uYW1lQg0KC19hdmF0YXJfdXJsSgQIChALUgRyb2xlImEKDkdldFVzZXJSZXF1ZXN0Ek8KDXJlc291cmNlX25hbWUYASABKAlCOOBBAvpBEQoPYWRtaXJhbC5pby9Vc2VyukgechwyGl51c2Vycy8odXNyLVswLTlhLXpdK3xtZSkkIjoKD0dldFVzZXJSZXNwb25zZRInCgR1c2VyGAEgASgLMhkuYWRtaXJhbC5hcGkudXNlci52MS5Vc2VyInoKEExpc3RVc2Vyc1JlcXVlc3QSHAoJcGFnZV9zaXplGAIgASgFQgm6SAYaBBhkKAASEgoKcGFnZV90b2tlbhgDIAEoCRIYCgZmaWx0ZXIYASABKAlCCLpIBXIDGIAgEhoKCG9yZGVyX2J5GAQgASgJQgi6SAVyAxiAAiJWChFMaXN0VXNlcnNSZXNwb25zZRIoCgV1c2VycxgBIAMoCzIZLmFkbWlyYWwuYXBpLnVzZXIudjEuVXNlchIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkqRAoKVXNlclN0YXR1cxIbChdVU0VSX1NUQVRVU19VTlNQRUNJRklFRBAAEgoKBkFDVElWRRABEg0KCVNVU1BFTkRFRBACMtkCCgdVc2VyQVBJEpcBCgdHZXRVc2VyEiMuYWRtaXJhbC5hcGkudXNlci52MS5HZXRVc2VyUmVxdWVzdBokLmFkbWlyYWwuYXBpLnVzZXIudjEuR2V0VXNlclJlc3BvbnNlIkG6RxcKBFVzZXISD1JldHJpZXZlIGEgdXNlcqKXJACC0+STAh0SGy92MS97cmVzb3VyY2VfbmFtZT11c2Vycy8qfRKzAQoJTGlzdFVzZXJzEiUuYWRtaXJhbC5hcGkudXNlci52MS5MaXN0VXNlcnNSZXF1ZXN0GiYuYWRtaXJhbC5hcGkudXNlci52MS5MaXN0VXNlcnNSZXNwb25zZSJXukc0CgRVc2VyEixMaXN0IHRoZSBtZW1iZXJzIG9mIHRoZSBjdXJyZW50IG9yZ2FuaXphdGlvbqKXJAsKCXVzZXI6cmVhZILT5JMCCxIJL3YxL3VzZXJzQscBChdjb20uYWRtaXJhbC5hcGkudXNlci52MUIJVXNlclByb3RvUAFaMmdvLmFkbWlyYWwuaW8vc2RrL3Byb3RvL2FkbWlyYWwvYXBpL3VzZXIvdjE7dXNlcnYxogIDQUFVqgITQWRtaXJhbC5BcGkuVXNlci5WMcoCE0FkbWlyYWxcQXBpXFVzZXJcVjHiAh9BZG1pcmFsXEFwaVxVc2VyXFYxXEdQQk1ldGFkYXRh6gIWQWRtaXJhbDo6QXBpOjpVc2VyOjpWMWIGcHJvdG8z", [file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
 
 /**
  * User represents a user's profile information.
@@ -29,9 +29,9 @@ export type User = Message<"admiral.api.user.v1.User"> & {
   /**
    * `usr-` and twelve base36 characters. Never changes and is never reused.
    *
-   * @generated from field: string uid = 1;
+   * @generated from field: string id = 1;
    */
-  uid: string;
+  id: string;
 
   /**
    * User's display name for UI purposes.
@@ -84,13 +84,6 @@ export type User = Message<"admiral.api.user.v1.User"> & {
   emailVerified: boolean;
 
   /**
-   * The user's standing in the organization.
-   *
-   * @generated from field: admiral.api.user.v1.UserRole role = 10;
-   */
-  role: UserRole;
-
-  /**
    * Whether the user can currently sign in.
    *
    * @generated from field: admiral.api.user.v1.UserStatus status = 11;
@@ -120,50 +113,13 @@ export const UserSchema: GenMessage<User> = /*@__PURE__*/
   messageDesc(file_admiral_api_user_v1_user, 0);
 
 /**
- * GetMeRequest is the request message for GetMe.
- * No parameters are required as the user is identified by the auth token.
- *
- * @generated from message admiral.api.user.v1.GetMeRequest
- */
-export type GetMeRequest = Message<"admiral.api.user.v1.GetMeRequest"> & {
-};
-
-/**
- * Describes the message admiral.api.user.v1.GetMeRequest.
- * Use `create(GetMeRequestSchema)` to create a new message.
- */
-export const GetMeRequestSchema: GenMessage<GetMeRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_user_v1_user, 1);
-
-/**
- * GetMeResponse contains the authenticated user's profile.
- *
- * @generated from message admiral.api.user.v1.GetMeResponse
- */
-export type GetMeResponse = Message<"admiral.api.user.v1.GetMeResponse"> & {
-  /**
-   * The user profile.
-   *
-   * @generated from field: admiral.api.user.v1.User user = 1;
-   */
-  user?: User | undefined;
-};
-
-/**
- * Describes the message admiral.api.user.v1.GetMeResponse.
- * Use `create(GetMeResponseSchema)` to create a new message.
- */
-export const GetMeResponseSchema: GenMessage<GetMeResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_user_v1_user, 2);
-
-/**
  * GetUserRequest identifies a user to retrieve.
  *
  * @generated from message admiral.api.user.v1.GetUserRequest
  */
 export type GetUserRequest = Message<"admiral.api.user.v1.GetUserRequest"> & {
   /**
-   * The user's resource name, `users/{user}`.
+   * The user's resource name, `users/{user}`, or `users/me` for the caller.
    *
    * @generated from field: string resource_name = 1;
    */
@@ -175,7 +131,7 @@ export type GetUserRequest = Message<"admiral.api.user.v1.GetUserRequest"> & {
  * Use `create(GetUserRequestSchema)` to create a new message.
  */
 export const GetUserRequestSchema: GenMessage<GetUserRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_user_v1_user, 3);
+  messageDesc(file_admiral_api_user_v1_user, 1);
 
 /**
  * GetUserResponse contains the requested user's profile.
@@ -196,7 +152,7 @@ export type GetUserResponse = Message<"admiral.api.user.v1.GetUserResponse"> & {
  * Use `create(GetUserResponseSchema)` to create a new message.
  */
 export const GetUserResponseSchema: GenMessage<GetUserResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_user_v1_user, 4);
+  messageDesc(file_admiral_api_user_v1_user, 2);
 
 /**
  * ListUsersRequest pages through the members of the caller's organization. The
@@ -226,12 +182,21 @@ export type ListUsersRequest = Message<"admiral.api.user.v1.ListUsersRequest"> &
    *
    * Example: `status = ACTIVE AND email = "alex@example.com"`
    *
-   * `uid` is filterable too: `uid = "a" OR uid = "b"` reads up to 100 of
-   * them by uid in one call.
+   * `id` is filterable too: `id = "a" OR id = "b"` reads up to 100 of
+   * them by id in one call.
    *
    * @generated from field: string filter = 1;
    */
   filter: string;
+
+  /**
+   * Fields to order by, in AIP-132 syntax such as `created_at desc`. Accepted
+   * fields: `created_at`, `updated_at`. Left empty, the list keeps the order
+   * stated above. An unknown field is INVALID_ARGUMENT.
+   *
+   * @generated from field: string order_by = 4;
+   */
+  orderBy: string;
 };
 
 /**
@@ -239,7 +204,7 @@ export type ListUsersRequest = Message<"admiral.api.user.v1.ListUsersRequest"> &
  * Use `create(ListUsersRequestSchema)` to create a new message.
  */
 export const ListUsersRequestSchema: GenMessage<ListUsersRequest> = /*@__PURE__*/
-  messageDesc(file_admiral_api_user_v1_user, 5);
+  messageDesc(file_admiral_api_user_v1_user, 3);
 
 /**
  * ListUsersResponse contains a page of members.
@@ -265,50 +230,7 @@ export type ListUsersResponse = Message<"admiral.api.user.v1.ListUsersResponse">
  * Use `create(ListUsersResponseSchema)` to create a new message.
  */
 export const ListUsersResponseSchema: GenMessage<ListUsersResponse> = /*@__PURE__*/
-  messageDesc(file_admiral_api_user_v1_user, 6);
-
-/**
- * UserRole is a member's standing in the organization. The tiers imply one another
- * downward: an owner can do everything an administrator can, an administrator
- * everything a member can.
- *
- * @generated from enum admiral.api.user.v1.UserRole
- */
-export enum UserRole {
-  /**
-   * Default value. Must not be used.
-   *
-   * @generated from enum value: USER_ROLE_UNSPECIFIED = 0;
-   */
-  USER_ROLE_UNSPECIFIED = 0,
-
-  /**
-   * Owns the organization. An organization has exactly one owner.
-   *
-   * @generated from enum value: OWNER = 1;
-   */
-  OWNER = 1,
-
-  /**
-   * Manages members and organization settings.
-   *
-   * @generated from enum value: ADMIN = 2;
-   */
-  ADMIN = 2,
-
-  /**
-   * Ordinary membership.
-   *
-   * @generated from enum value: MEMBER = 3;
-   */
-  MEMBER = 3,
-}
-
-/**
- * Describes the enum admiral.api.user.v1.UserRole.
- */
-export const UserRoleSchema: GenEnum<UserRole> = /*@__PURE__*/
-  enumDesc(file_admiral_api_user_v1_user, 0);
+  messageDesc(file_admiral_api_user_v1_user, 4);
 
 /**
  * UserStatus is whether a member can currently sign in.
@@ -342,38 +264,30 @@ export enum UserStatus {
  * Describes the enum admiral.api.user.v1.UserStatus.
  */
 export const UserStatusSchema: GenEnum<UserStatus> = /*@__PURE__*/
-  enumDesc(file_admiral_api_user_v1_user, 1);
+  enumDesc(file_admiral_api_user_v1_user, 0);
 
 /**
  * UserAPI provides user profile retrieval and the list of an organization's members.
- * The caller's own API keys are managed through ApiKeyAPI.
+ * Everyone in an organization is a member; the organization lists which of them
+ * own it. The caller's own API keys are managed through ApiKeyAPI.
  *
- * A user's resource name is `users/{user}`, where the segment is the user's `uid`,
+ * A user's resource name is `users/{user}`, where the segment is the user's `id`,
  * such as `users/usr-01j9t5b6c3h1`. The segment is never the email address,
- * which can change.
+ * which can change. `users/me` names the caller.
  *
  * @generated from service admiral.api.user.v1.UserAPI
  */
 export const UserAPI: GenService<{
   /**
-   * GetMe retrieves the profile of the currently authenticated user.
-   * The user is identified by the authentication token provided in the request.
-   *
-   * Scope: any authenticated key (no specific scope required).
-   *
-   * @generated from rpc admiral.api.user.v1.UserAPI.GetMe
-   */
-  getMe: {
-    methodKind: "unary";
-    input: typeof GetMeRequestSchema;
-    output: typeof GetMeResponseSchema;
-  },
-  /**
-   * GetUser returns a user's profile by resource name.
+   * GetUser returns a user's profile by resource name. `users/me` returns the
+   * caller's own, with any key: a key needs no scope to read itself. Reading
+   * another member needs the `user:read` scope.
    *
    *   - NOT_FOUND when no member of the caller's organization has that resource name.
+   *   - PERMISSION_DENIED for `users/me` when the caller is not a person, such
+   *     as a service account, and for another member without `user:read`.
    *
-   * Scope: `user:read`
+   * Scope: none for `users/me`, `user:read` for anyone else.
    *
    * @generated from rpc admiral.api.user.v1.UserAPI.GetUser
    */
@@ -384,7 +298,7 @@ export const UserAPI: GenService<{
   },
   /**
    * ListUsers returns a page of the caller's organization's members: everyone who
-   * has joined, whatever their role or status. People who have been invited but
+   * has joined, whatever their status. People who have been invited but
    * have not joined are not users yet; they are listed by InvitationAPI.
    * Oldest first.
    *

@@ -18,7 +18,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/organization/v1/organization.proto.
  */
 export const file_admiral_api_organization_v1_organization: GenFile = /*@__PURE__*/
-  fileDesc("Ci5hZG1pcmFsL2FwaS9vcmdhbml6YXRpb24vdjEvb3JnYW5pemF0aW9uLnByb3RvEhthZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEi3gUKDE9yZ2FuaXphdGlvbhIpCgN1aWQYASABKAlCHOBBA7pIFtgBAXIRMg9eb3JnLVswLTlhLXpdKyQSPAoEbmFtZRgMIAEoCUIu4EEDukgo2AEBciMyIV5bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIeCgxkaXNwbGF5X25hbWUYAyABKAlCCLpIBXIDGIACElMKDXJlc291cmNlX25hbWUYAiABKAlCPOBBCLpINtgBAXIxMi9eb3JnYW5pemF0aW9ucy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIcCgphdmF0YXJfdXJsGAggASgJQgPgQQNIAIgBARJFCgZzdGF0dXMYBCABKA4yMC5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuT3JnYW5pemF0aW9uLlN0YXR1c0ID4EEDEhEKBGV0YWcYCyABKAlCA+BBAxIzCgpjcmVhdGVkX2F0GAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnVwZGF0ZWRfYXQYByABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMiSgoGU3RhdHVzEhYKElNUQVRVU19VTlNQRUNJRklFRBAAEgoKBkFDVElWRRACEg0KCVNVU1BFTkRFRBADIgQIARABKgdQRU5ESU5HOmbqQWMKF2FkbWlyYWwuaW8vT3JnYW5pemF0aW9uEhxvcmdhbml6YXRpb25zL3tvcmdhbml6YXRpb259Gg1yZXNvdXJjZV9uYW1lKg1vcmdhbml6YXRpb25zMgxvcmdhbml6YXRpb25CDQoLX2F2YXRhcl91cmxKBAgFEAZKBAgJEApKBAgKEAtSBmxhYmVsc1IWc291cmNlX2NyZWF0aW9uX3BvbGljeVIZY29tcG9uZW50X2NyZWF0aW9uX3BvbGljeSIYChZHZXRPcmdhbml6YXRpb25SZXF1ZXN0IloKF0dldE9yZ2FuaXphdGlvblJlc3BvbnNlEj8KDG9yZ2FuaXphdGlvbhgBIAEoCzIpLmFkbWlyYWwuYXBpLm9yZ2FuaXphdGlvbi52MS5Pcmdhbml6YXRpb24iugEKGVVwZGF0ZU9yZ2FuaXphdGlvblJlcXVlc3QSSgoMb3JnYW5pemF0aW9uGAQgASgLMikuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLk9yZ2FuaXphdGlvbkIJ4EECukgDyAEBEi8KC3VwZGF0ZV9tYXNrGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFza0oECAEQAkoECAIQA1IMZGlzcGxheV9uYW1lUgZsYWJlbHMiXQoaVXBkYXRlT3JnYW5pemF0aW9uUmVzcG9uc2USPwoMb3JnYW5pemF0aW9uGAEgASgLMikuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLk9yZ2FuaXphdGlvbjLqAwoPT3JnYW5pemF0aW9uQVBJEtwBCg9HZXRPcmdhbml6YXRpb24SMy5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuR2V0T3JnYW5pemF0aW9uUmVxdWVzdBo0LmFkbWlyYWwuYXBpLm9yZ2FuaXphdGlvbi52MS5HZXRPcmdhbml6YXRpb25SZXNwb25zZSJeukcsCgxPcmdhbml6YXRpb24SHEdldCB0aGUgY3VycmVudCBvcmdhbml6YXRpb26ilyQTChFvcmdhbml6YXRpb246cmVhZILT5JMCEhIQL3YxL29yZ2FuaXphdGlvbhL3AQoSVXBkYXRlT3JnYW5pemF0aW9uEjYuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLlVwZGF0ZU9yZ2FuaXphdGlvblJlcXVlc3QaNy5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuVXBkYXRlT3JnYW5pemF0aW9uUmVzcG9uc2UicLpHLwoMT3JnYW5pemF0aW9uEh9VcGRhdGUgdGhlIGN1cnJlbnQgb3JnYW5pemF0aW9uopckFAoSb3JnYW5pemF0aW9uOndyaXRlgtPkkwIgOgxvcmdhbml6YXRpb24yEC92MS9vcmdhbml6YXRpb25ChwIKH2NvbS5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjFCEU9yZ2FuaXphdGlvblByb3RvUAFaQmdvLmFkbWlyYWwuaW8vc2RrL3Byb3RvL2FkbWlyYWwvYXBpL29yZ2FuaXphdGlvbi92MTtvcmdhbml6YXRpb252MaICA0FBT6oCG0FkbWlyYWwuQXBpLk9yZ2FuaXphdGlvbi5WMcoCG0FkbWlyYWxcQXBpXE9yZ2FuaXphdGlvblxWMeICJ0FkbWlyYWxcQXBpXE9yZ2FuaXphdGlvblxWMVxHUEJNZXRhZGF0YeoCHkFkbWlyYWw6OkFwaTo6T3JnYW5pemF0aW9uOjpWMWIGcHJvdG8z", [file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_field_mask, file_google_protobuf_timestamp]);
+  fileDesc("Ci5hZG1pcmFsL2FwaS9vcmdhbml6YXRpb24vdjEvb3JnYW5pemF0aW9uLnByb3RvEhthZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEikwYKDE9yZ2FuaXphdGlvbhIoCgJpZBgBIAEoCUIc4EEDukgW2AEBchEyD15vcmctWzAtOWEtel0rJBI8CgRuYW1lGAwgASgJQi7gQQO6SCjYAQFyIzIhXlthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEh4KDGRpc3BsYXlfbmFtZRgDIAEoCUIIukgFcgMYgAISUwoNcmVzb3VyY2VfbmFtZRgCIAEoCUI84EEIukg22AEBcjEyL15vcmdhbml6YXRpb25zL1thLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEhwKCmF2YXRhcl91cmwYCCABKAlCA+BBA0gAiAEBEkUKBnN0YXR1cxgEIAEoDjIwLmFkbWlyYWwuYXBpLm9yZ2FuaXphdGlvbi52MS5Pcmdhbml6YXRpb24uU3RhdHVzQgPgQQMSNAoJb3duZXJfaWRzGA0gAygJQiHgQQO6SBvYAQGSARUiE3IRMg9edXNyLVswLTlhLXpdKyQSEQoEZXRhZxgLIAEoCUID4EEDEjMKCmNyZWF0ZWRfYXQYBiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSMwoKdXBkYXRlZF9hdBgHIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAyJKCgZTdGF0dXMSFgoSU1RBVFVTX1VOU1BFQ0lGSUVEEAASCgoGQUNUSVZFEAISDQoJU1VTUEVOREVEEAMiBAgBEAEqB1BFTkRJTkc6ZupBYwoXYWRtaXJhbC5pby9Pcmdhbml6YXRpb24SHG9yZ2FuaXphdGlvbnMve29yZ2FuaXphdGlvbn0aDXJlc291cmNlX25hbWUqDW9yZ2FuaXphdGlvbnMyDG9yZ2FuaXphdGlvbkINCgtfYXZhdGFyX3VybEoECAUQBkoECAkQCkoECAoQC1IGbGFiZWxzUhZzb3VyY2VfY3JlYXRpb25fcG9saWN5Uhljb21wb25lbnRfY3JlYXRpb25fcG9saWN5IoYBChZHZXRPcmdhbml6YXRpb25SZXF1ZXN0EmwKDXJlc291cmNlX25hbWUYASABKAlCVeBBAvpBGQoXYWRtaXJhbC5pby9Pcmdhbml6YXRpb266SDNyMTIvXm9yZ2FuaXphdGlvbnMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQiWgoXR2V0T3JnYW5pemF0aW9uUmVzcG9uc2USPwoMb3JnYW5pemF0aW9uGAEgASgLMikuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLk9yZ2FuaXphdGlvbiK6AQoZVXBkYXRlT3JnYW5pemF0aW9uUmVxdWVzdBJKCgxvcmdhbml6YXRpb24YBCABKAsyKS5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuT3JnYW5pemF0aW9uQgngQQK6SAPIAQESLwoLdXBkYXRlX21hc2sYAyABKAsyGi5nb29nbGUucHJvdG9idWYuRmllbGRNYXNrSgQIARACSgQIAhADUgxkaXNwbGF5X25hbWVSBmxhYmVscyJdChpVcGRhdGVPcmdhbml6YXRpb25SZXNwb25zZRI/Cgxvcmdhbml6YXRpb24YASABKAsyKS5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuT3JnYW5pemF0aW9uIrcBChtBZGRPcmdhbml6YXRpb25Pd25lclJlcXVlc3QSbAoNcmVzb3VyY2VfbmFtZRgBIAEoCUJV4EEC+kEZChdhZG1pcmFsLmlvL09yZ2FuaXphdGlvbrpIM3IxMi9eb3JnYW5pemF0aW9ucy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIqCgd1c2VyX2lkGAIgASgJQhngQQK6SBNyETIPXnVzci1bMC05YS16XSskIl8KHEFkZE9yZ2FuaXphdGlvbk93bmVyUmVzcG9uc2USPwoMb3JnYW5pemF0aW9uGAEgASgLMikuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLk9yZ2FuaXphdGlvbiK6AQoeUmVtb3ZlT3JnYW5pemF0aW9uT3duZXJSZXF1ZXN0EmwKDXJlc291cmNlX25hbWUYASABKAlCVeBBAvpBGQoXYWRtaXJhbC5pby9Pcmdhbml6YXRpb266SDNyMTIvXm9yZ2FuaXphdGlvbnMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSKgoHdXNlcl9pZBgCIAEoCUIZ4EECukgTchEyD151c3ItWzAtOWEtel0rJCJiCh9SZW1vdmVPcmdhbml6YXRpb25Pd25lclJlc3BvbnNlEj8KDG9yZ2FuaXphdGlvbhgBIAEoCzIpLmFkbWlyYWwuYXBpLm9yZ2FuaXphdGlvbi52MS5Pcmdhbml6YXRpb24yxggKD09yZ2FuaXphdGlvbkFQSRLvAQoPR2V0T3JnYW5pemF0aW9uEjMuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLkdldE9yZ2FuaXphdGlvblJlcXVlc3QaNC5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuR2V0T3JnYW5pemF0aW9uUmVzcG9uc2UicbpHLAoMT3JnYW5pemF0aW9uEhxHZXQgdGhlIGN1cnJlbnQgb3JnYW5pemF0aW9uopckEwoRb3JnYW5pemF0aW9uOnJlYWSC0+STAiUSIy92MS97cmVzb3VyY2VfbmFtZT1vcmdhbml6YXRpb25zLyp9EvcBChJVcGRhdGVPcmdhbml6YXRpb24SNi5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuVXBkYXRlT3JnYW5pemF0aW9uUmVxdWVzdBo3LmFkbWlyYWwuYXBpLm9yZ2FuaXphdGlvbi52MS5VcGRhdGVPcmdhbml6YXRpb25SZXNwb25zZSJwukcvCgxPcmdhbml6YXRpb24SH1VwZGF0ZSB0aGUgY3VycmVudCBvcmdhbml6YXRpb26ilyQUChJvcmdhbml6YXRpb246d3JpdGWC0+STAiA6DG9yZ2FuaXphdGlvbjIQL3YxL29yZ2FuaXphdGlvbhKZAgoUQWRkT3JnYW5pemF0aW9uT3duZXISOC5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuQWRkT3JnYW5pemF0aW9uT3duZXJSZXF1ZXN0GjkuYWRtaXJhbC5hcGkub3JnYW5pemF0aW9uLnYxLkFkZE9yZ2FuaXphdGlvbk93bmVyUmVzcG9uc2UiiwG6RzgKDE9yZ2FuaXphdGlvbhIoQWRkIGFuIG93bmVyIHRvIHRoZSBjdXJyZW50IG9yZ2FuaXphdGlvbqKXJBQKEm9yZ2FuaXphdGlvbjp3cml0ZYLT5JMCMjoBKiItL3YxL3tyZXNvdXJjZV9uYW1lPW9yZ2FuaXphdGlvbnMvKn0vYWRkLW93bmVyEqoCChdSZW1vdmVPcmdhbml6YXRpb25Pd25lchI7LmFkbWlyYWwuYXBpLm9yZ2FuaXphdGlvbi52MS5SZW1vdmVPcmdhbml6YXRpb25Pd25lclJlcXVlc3QaPC5hZG1pcmFsLmFwaS5vcmdhbml6YXRpb24udjEuUmVtb3ZlT3JnYW5pemF0aW9uT3duZXJSZXNwb25zZSKTAbpHPQoMT3JnYW5pemF0aW9uEi1SZW1vdmUgYW4gb3duZXIgZnJvbSB0aGUgY3VycmVudCBvcmdhbml6YXRpb26ilyQUChJvcmdhbml6YXRpb246d3JpdGWC0+STAjU6ASoiMC92MS97cmVzb3VyY2VfbmFtZT1vcmdhbml6YXRpb25zLyp9L3JlbW92ZS1vd25lckKHAgofY29tLmFkbWlyYWwuYXBpLm9yZ2FuaXphdGlvbi52MUIRT3JnYW5pemF0aW9uUHJvdG9QAVpCZ28uYWRtaXJhbC5pby9zZGsvcHJvdG8vYWRtaXJhbC9hcGkvb3JnYW5pemF0aW9uL3YxO29yZ2FuaXphdGlvbnYxogIDQUFPqgIbQWRtaXJhbC5BcGkuT3JnYW5pemF0aW9uLlYxygIbQWRtaXJhbFxBcGlcT3JnYW5pemF0aW9uXFYx4gInQWRtaXJhbFxBcGlcT3JnYW5pemF0aW9uXFYxXEdQQk1ldGFkYXRh6gIeQWRtaXJhbDo6QXBpOjpPcmdhbml6YXRpb246OlYxYgZwcm90bzM", [file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_field_mask, file_google_protobuf_timestamp]);
 
 /**
  * Organization is the account as its own members see it: its identity, its lifecycle
@@ -31,9 +31,9 @@ export type Organization = Message<"admiral.api.organization.v1.Organization"> &
   /**
    * `org-` and twelve base36 characters. Never changes and is never reused.
    *
-   * @generated from field: string uid = 1;
+   * @generated from field: string id = 1;
    */
-  uid: string;
+  id: string;
 
   /**
    * The name, such as `acme`. Unique across Admiral and fixed when the
@@ -73,6 +73,15 @@ export type Organization = Message<"admiral.api.organization.v1.Organization"> &
    * @generated from field: admiral.api.organization.v1.Organization.Status status = 4;
    */
   status: Organization_Status;
+
+  /**
+   * The `usr-` ids of the organization's owners. Owners are people, never a
+   * service account, and there is always at least one. Changed with
+   * AddOrganizationOwner and RemoveOrganizationOwner.
+   *
+   * @generated from field: repeated string owner_ids = 13;
+   */
+  ownerIds: string[];
 
   /**
    * Changes whenever the organization does. Send it back on update to refuse
@@ -136,11 +145,18 @@ export const Organization_StatusSchema: GenEnum<Organization_Status> = /*@__PURE
   enumDesc(file_admiral_api_organization_v1_organization, 0, 0);
 
 /**
- * GetOrganizationRequest names nothing: the organization is the caller's own.
+ * GetOrganizationRequest names the caller's own organization.
  *
  * @generated from message admiral.api.organization.v1.GetOrganizationRequest
  */
 export type GetOrganizationRequest = Message<"admiral.api.organization.v1.GetOrganizationRequest"> & {
+  /**
+   * The organization's resource name, `organizations/{organization}`, or
+   * `organizations/me` for the caller's own without knowing its name.
+   *
+   * @generated from field: string resource_name = 1;
+   */
+  resourceName: string;
 };
 
 /**
@@ -216,6 +232,102 @@ export const UpdateOrganizationResponseSchema: GenMessage<UpdateOrganizationResp
   messageDesc(file_admiral_api_organization_v1_organization, 4);
 
 /**
+ * AddOrganizationOwnerRequest names a member to make an owner.
+ *
+ * @generated from message admiral.api.organization.v1.AddOrganizationOwnerRequest
+ */
+export type AddOrganizationOwnerRequest = Message<"admiral.api.organization.v1.AddOrganizationOwnerRequest"> & {
+  /**
+   * The organization's resource name, `organizations/{organization}`, or
+   * `organizations/me`.
+   *
+   * @generated from field: string resource_name = 1;
+   */
+  resourceName: string;
+
+  /**
+   * The `usr-` id of the member to make an owner.
+   *
+   * @generated from field: string user_id = 2;
+   */
+  userId: string;
+};
+
+/**
+ * Describes the message admiral.api.organization.v1.AddOrganizationOwnerRequest.
+ * Use `create(AddOrganizationOwnerRequestSchema)` to create a new message.
+ */
+export const AddOrganizationOwnerRequestSchema: GenMessage<AddOrganizationOwnerRequest> = /*@__PURE__*/
+  messageDesc(file_admiral_api_organization_v1_organization, 5);
+
+/**
+ * AddOrganizationOwnerResponse carries the organization with its owners.
+ *
+ * @generated from message admiral.api.organization.v1.AddOrganizationOwnerResponse
+ */
+export type AddOrganizationOwnerResponse = Message<"admiral.api.organization.v1.AddOrganizationOwnerResponse"> & {
+  /**
+   * @generated from field: admiral.api.organization.v1.Organization organization = 1;
+   */
+  organization?: Organization | undefined;
+};
+
+/**
+ * Describes the message admiral.api.organization.v1.AddOrganizationOwnerResponse.
+ * Use `create(AddOrganizationOwnerResponseSchema)` to create a new message.
+ */
+export const AddOrganizationOwnerResponseSchema: GenMessage<AddOrganizationOwnerResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_organization_v1_organization, 6);
+
+/**
+ * RemoveOrganizationOwnerRequest names an owner to make a member again.
+ *
+ * @generated from message admiral.api.organization.v1.RemoveOrganizationOwnerRequest
+ */
+export type RemoveOrganizationOwnerRequest = Message<"admiral.api.organization.v1.RemoveOrganizationOwnerRequest"> & {
+  /**
+   * The organization's resource name, `organizations/{organization}`, or
+   * `organizations/me`.
+   *
+   * @generated from field: string resource_name = 1;
+   */
+  resourceName: string;
+
+  /**
+   * The `usr-` id of the owner to remove.
+   *
+   * @generated from field: string user_id = 2;
+   */
+  userId: string;
+};
+
+/**
+ * Describes the message admiral.api.organization.v1.RemoveOrganizationOwnerRequest.
+ * Use `create(RemoveOrganizationOwnerRequestSchema)` to create a new message.
+ */
+export const RemoveOrganizationOwnerRequestSchema: GenMessage<RemoveOrganizationOwnerRequest> = /*@__PURE__*/
+  messageDesc(file_admiral_api_organization_v1_organization, 7);
+
+/**
+ * RemoveOrganizationOwnerResponse carries the organization with its owners.
+ *
+ * @generated from message admiral.api.organization.v1.RemoveOrganizationOwnerResponse
+ */
+export type RemoveOrganizationOwnerResponse = Message<"admiral.api.organization.v1.RemoveOrganizationOwnerResponse"> & {
+  /**
+   * @generated from field: admiral.api.organization.v1.Organization organization = 1;
+   */
+  organization?: Organization | undefined;
+};
+
+/**
+ * Describes the message admiral.api.organization.v1.RemoveOrganizationOwnerResponse.
+ * Use `create(RemoveOrganizationOwnerResponseSchema)` to create a new message.
+ */
+export const RemoveOrganizationOwnerResponseSchema: GenMessage<RemoveOrganizationOwnerResponse> = /*@__PURE__*/
+  messageDesc(file_admiral_api_organization_v1_organization, 8);
+
+/**
  * OrganizationAPI exposes the caller's OWN organization.
  *
  * Deliberately narrow. An organization is an account boundary, not a resource a caller
@@ -223,19 +335,26 @@ export const UpdateOrganizationResponseSchema: GenMessage<UpdateOrganizationResp
  * suspension, and deletion are administrative operations and are not part of
  * this API.
  *
- * No request names an organization. The caller's organization comes from
- * their token, so there is nothing to pass, nothing to get wrong, and no way
- * to name another organization.
+ * Every request acts on the caller's own organization, which comes from
+ * their token. A request that takes a resource name names it, or names it as
+ * `organizations/me`; no request reaches another organization.
  *
  * An organization's resource name is `organizations/{organization}`, such as
  * `organizations/acme`. The segment is the name the organization signs in
- * under, and its `uid` never changes.
+ * under, and its `id` never changes.
+ *
+ * The people who own an organization are listed in `owner_ids`. Everyone else
+ * in it is a member. Ownership is granted and given up only with
+ * AddOrganizationOwner and RemoveOrganizationOwner, never by an invitation.
  *
  * @generated from service admiral.api.organization.v1.OrganizationAPI
  */
 export const OrganizationAPI: GenService<{
   /**
-   * GetOrganization returns the caller's own organization.
+   * GetOrganization returns the caller's own organization, by its resource
+   * name or as `organizations/me`.
+   *
+   *   - NOT_FOUND when the resource name is not the caller's organization.
    *
    * Scope: `organization:read`
    *
@@ -265,6 +384,41 @@ export const OrganizationAPI: GenService<{
     methodKind: "unary";
     input: typeof UpdateOrganizationRequestSchema;
     output: typeof UpdateOrganizationResponseSchema;
+  },
+  /**
+   * AddOrganizationOwner makes a member of the caller's organization one of
+   * its owners. Adding someone who is already an owner succeeds and changes
+   * nothing. Only an owner may call it.
+   *
+   *   - NOT_FOUND when `user_id` is not a member of the organization.
+   *
+   * Scope: `organization:write`
+   *
+   * @generated from rpc admiral.api.organization.v1.OrganizationAPI.AddOrganizationOwner
+   */
+  addOrganizationOwner: {
+    methodKind: "unary";
+    input: typeof AddOrganizationOwnerRequestSchema;
+    output: typeof AddOrganizationOwnerResponseSchema;
+  },
+  /**
+   * RemoveOrganizationOwner makes one of the organization's owners an
+   * ordinary member again. They stay in the organization. Removing someone
+   * who is not an owner succeeds and changes nothing. Only an owner may call
+   * it, and an owner may remove themselves.
+   *
+   *   - NOT_FOUND when `user_id` is not a member of the organization.
+   *   - FAILED_PRECONDITION when they are the last owner. An organization
+   *     always has at least one.
+   *
+   * Scope: `organization:write`
+   *
+   * @generated from rpc admiral.api.organization.v1.OrganizationAPI.RemoveOrganizationOwner
+   */
+  removeOrganizationOwner: {
+    methodKind: "unary";
+    input: typeof RemoveOrganizationOwnerRequestSchema;
+    output: typeof RemoveOrganizationOwnerResponseSchema;
   },
 }> = /*@__PURE__*/
   serviceDesc(file_admiral_api_organization_v1_organization, 0);

@@ -4,8 +4,6 @@
 
 import type { GenEnum, GenFile, GenMessage, GenService } from "@bufbuild/protobuf/codegenv2";
 import { enumDesc, fileDesc, messageDesc, serviceDesc } from "@bufbuild/protobuf/codegenv2";
-import type { UserRole } from "../../user/v1/user_pb.js";
-import { file_admiral_api_user_v1_user } from "../../user/v1/user_pb.js";
 import type { ActorRef } from "../../../common/v1/actor_pb.js";
 import { file_admiral_common_v1_actor } from "../../../common/v1/actor_pb.js";
 import { file_admiral_common_v1_annotations } from "../../../common/v1/annotations_pb.js";
@@ -22,7 +20,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/api/invitation/v1/invitation.proto.
  */
 export const file_admiral_api_invitation_v1_invitation: GenFile = /*@__PURE__*/
-  fileDesc("CiphZG1pcmFsL2FwaS9pbnZpdGF0aW9uL3YxL2ludml0YXRpb24ucHJvdG8SGWFkbWlyYWwuYXBpLmludml0YXRpb24udjEi2wYKCkludml0YXRpb24SKQoDdWlkGAEgASgJQhzgQQO6SBbYAQFyETIPXmludi1bMC05YS16XSskEj8KDXJlc291cmNlX25hbWUYDSABKAlCKOBBCLpIItgBAXIdMhteaW52aXRhdGlvbnMvaW52LVswLTlhLXpdKyQSHwoFZW1haWwYAiABKAlCEOBBBbpICtgBAXIFGP4BYAESPwoEcm9sZRgDIAEoDjIdLmFkbWlyYWwuYXBpLnVzZXIudjEuVXNlclJvbGVCEuBBBbpIDNgBAYIBBhABGAIYAxJBCgZzdGF0dXMYBCABKA4yLC5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb24uU3RhdHVzQgPgQQMSMwoKZXhwaXJlc19hdBgHIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxI5CgthY2NlcHRlZF9hdBgIIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBA0gAiAEBEjUKC2FjY2VwdGVkX2J5GAwgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxI4CgpyZXZva2VkX2F0GAogASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDSAGIAQESNAoKaW52aXRlZF9ieRgLIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmQgPgQQMSMwoKY3JlYXRlZF9hdBgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAyJVCgZTdGF0dXMSFgoSU1RBVFVTX1VOU1BFQ0lGSUVEEAASCwoHUEVORElORxABEgwKCEFDQ0VQVEVEEAISCwoHRVhQSVJFRBADEgsKB1JFVk9LRUQQBDpc6kFZChVhZG1pcmFsLmlvL0ludml0YXRpb24SGGludml0YXRpb25zL3tpbnZpdGF0aW9ufRoNcmVzb3VyY2VfbmFtZSoLaW52aXRhdGlvbnMyCmludml0YXRpb25CDgoMX2FjY2VwdGVkX2F0Qg0KC19yZXZva2VkX2F0SgQIBRAGSgQICRAKUhBhY2NlcHRlZF91c2VyX2lkIooCChdDcmVhdGVJbnZpdGF0aW9uUmVxdWVzdBJECgppbnZpdGF0aW9uGAMgASgLMiUuYWRtaXJhbC5hcGkuaW52aXRhdGlvbi52MS5JbnZpdGF0aW9uQgngQQK6SAPIAQESjwEKCnJlcXVlc3RfaWQYBCABKAlCe+BBAbpIdboBagoTcmVxdWVzdF9pZC5ub3RfemVybxIjcmVxdWVzdF9pZCBtYXkgbm90IGJlIHRoZSB6ZXJvIFVVSUQaLnRoaXMgIT0gJzAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCfYAQFyA7ABAUoECAEQAkoECAIQA1IFZW1haWxSBHJvbGUiVQoYQ3JlYXRlSW52aXRhdGlvblJlc3BvbnNlEjkKCmludml0YXRpb24YASABKAsyJS5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb24iZAoWTGlzdEludml0YXRpb25zUmVxdWVzdBIcCglwYWdlX3NpemUYAiABKAVCCbpIBhoEGGQoABISCgpwYWdlX3Rva2VuGAMgASgJEhgKBmZpbHRlchgBIAEoCUIIukgFcgMYgCAibgoXTGlzdEludml0YXRpb25zUmVzcG9uc2USOgoLaW52aXRhdGlvbnMYASADKAsyJS5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb24SFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJInEKF1Jldm9rZUludml0YXRpb25SZXF1ZXN0ElYKDXJlc291cmNlX25hbWUYASABKAlCP+BBAvpBFwoVYWRtaXJhbC5pby9JbnZpdGF0aW9uukgfch0yG15pbnZpdGF0aW9ucy9pbnYtWzAtOWEtel0rJCJVChhSZXZva2VJbnZpdGF0aW9uUmVzcG9uc2USOQoKaW52aXRhdGlvbhgBIAEoCzIlLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuSW52aXRhdGlvbjKwBQoNSW52aXRhdGlvbkFQSRLuAQoQQ3JlYXRlSW52aXRhdGlvbhIyLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuQ3JlYXRlSW52aXRhdGlvblJlcXVlc3QaMy5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkNyZWF0ZUludml0YXRpb25SZXNwb25zZSJxukc7CgtJbnZpdGF0aW9ucxIsSW52aXRlIHNvbWVvbmUgaW50byB0aGUgY3VycmVudCBvcmdhbml6YXRpb26ilyQMCgp1c2VyOndyaXRlgtPkkwIdOgppbnZpdGF0aW9uIg8vdjEvaW52aXRhdGlvbnMSwgEKD0xpc3RJbnZpdGF0aW9ucxIxLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuTGlzdEludml0YXRpb25zUmVxdWVzdBoyLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuTGlzdEludml0YXRpb25zUmVzcG9uc2UiSLpHHwoLSW52aXRhdGlvbnMSEExpc3QgaW52aXRhdGlvbnOilyQLCgl1c2VyOnJlYWSC0+STAhESDy92MS9pbnZpdGF0aW9ucxLoAQoQUmV2b2tlSW52aXRhdGlvbhIyLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuUmV2b2tlSW52aXRhdGlvblJlcXVlc3QaMy5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLlJldm9rZUludml0YXRpb25SZXNwb25zZSJrukclCgtJbnZpdGF0aW9ucxIWV2l0aGRyYXcgYW4gaW52aXRhdGlvbqKXJAwKCnVzZXI6d3JpdGWC0+STAi06ASoiKC92MS97cmVzb3VyY2VfbmFtZT1pbnZpdGF0aW9ucy8qfS9yZXZva2VC9wEKHWNvbS5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxQg9JbnZpdGF0aW9uUHJvdG9QAVo+Z28uYWRtaXJhbC5pby9zZGsvcHJvdG8vYWRtaXJhbC9hcGkvaW52aXRhdGlvbi92MTtpbnZpdGF0aW9udjGiAgNBQUmqAhlBZG1pcmFsLkFwaS5JbnZpdGF0aW9uLlYxygIZQWRtaXJhbFxBcGlcSW52aXRhdGlvblxWMeICJUFkbWlyYWxcQXBpXEludml0YXRpb25cVjFcR1BCTWV0YWRhdGHqAhxBZG1pcmFsOjpBcGk6Okludml0YXRpb246OlYxYgZwcm90bzM", [file_admiral_api_user_v1_user, file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
+  fileDesc("CiphZG1pcmFsL2FwaS9pbnZpdGF0aW9uL3YxL2ludml0YXRpb24ucHJvdG8SGWFkbWlyYWwuYXBpLmludml0YXRpb24udjEipQYKCkludml0YXRpb24SKAoCaWQYASABKAlCHOBBA7pIFtgBAXIRMg9eaW52LVswLTlhLXpdKyQSPwoNcmVzb3VyY2VfbmFtZRgNIAEoCUIo4EEIukgi2AEBch0yG15pbnZpdGF0aW9ucy9pbnYtWzAtOWEtel0rJBIfCgVlbWFpbBgCIAEoCUIQ4EEFukgK2AEBcgUY/gFgARJBCgZzdGF0dXMYBCABKA4yLC5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb24uU3RhdHVzQgPgQQMSMwoKZXhwaXJlc19hdBgHIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxI5CgthY2NlcHRlZF9hdBgIIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBA0gAiAEBEjUKC2FjY2VwdGVkX2J5GAwgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxI4CgpyZXZva2VkX2F0GAogASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDSAGIAQESNAoKY3JlYXRlZF9ieRgLIAEoCzIbLmFkbWlyYWwuY29tbW9uLnYxLkFjdG9yUmVmQgPgQQMSMwoKY3JlYXRlZF9hdBgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAyJVCgZTdGF0dXMSFgoSU1RBVFVTX1VOU1BFQ0lGSUVEEAASCwoHUEVORElORxABEgwKCEFDQ0VQVEVEEAISCwoHRVhQSVJFRBADEgsKB1JFVk9LRUQQBDpc6kFZChVhZG1pcmFsLmlvL0ludml0YXRpb24SGGludml0YXRpb25zL3tpbnZpdGF0aW9ufRoNcmVzb3VyY2VfbmFtZSoLaW52aXRhdGlvbnMyCmludml0YXRpb25CDgoMX2FjY2VwdGVkX2F0Qg0KC19yZXZva2VkX2F0SgQIAxAESgQIBRAGSgQICRAKUhBhY2NlcHRlZF91c2VyX2lkUgRyb2xlIooCChdDcmVhdGVJbnZpdGF0aW9uUmVxdWVzdBJECgppbnZpdGF0aW9uGAMgASgLMiUuYWRtaXJhbC5hcGkuaW52aXRhdGlvbi52MS5JbnZpdGF0aW9uQgngQQK6SAPIAQESjwEKCnJlcXVlc3RfaWQYBCABKAlCe+BBAbpIdboBagoTcmVxdWVzdF9pZC5ub3RfemVybxIjcmVxdWVzdF9pZCBtYXkgbm90IGJlIHRoZSB6ZXJvIFVVSUQaLnRoaXMgIT0gJzAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCfYAQFyA7ABAUoECAEQAkoECAIQA1IFZW1haWxSBHJvbGUiVQoYQ3JlYXRlSW52aXRhdGlvblJlc3BvbnNlEjkKCmludml0YXRpb24YASABKAsyJS5hZG1pcmFsLmFwaS5pbnZpdGF0aW9uLnYxLkludml0YXRpb24igAEKFkxpc3RJbnZpdGF0aW9uc1JlcXVlc3QSHAoJcGFnZV9zaXplGAIgASgFQgm6SAYaBBhkKAASEgoKcGFnZV90b2tlbhgDIAEoCRIYCgZmaWx0ZXIYASABKAlCCLpIBXIDGIAgEhoKCG9yZGVyX2J5GAQgASgJQgi6SAVyAxiAAiJuChdMaXN0SW52aXRhdGlvbnNSZXNwb25zZRI6CgtpbnZpdGF0aW9ucxgBIAMoCzIlLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuSW52aXRhdGlvbhIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkicQoXUmV2b2tlSW52aXRhdGlvblJlcXVlc3QSVgoNcmVzb3VyY2VfbmFtZRgBIAEoCUI/4EEC+kEXChVhZG1pcmFsLmlvL0ludml0YXRpb266SB9yHTIbXmludml0YXRpb25zL2ludi1bMC05YS16XSskIlUKGFJldm9rZUludml0YXRpb25SZXNwb25zZRI5CgppbnZpdGF0aW9uGAEgASgLMiUuYWRtaXJhbC5hcGkuaW52aXRhdGlvbi52MS5JbnZpdGF0aW9uMrAFCg1JbnZpdGF0aW9uQVBJEu4BChBDcmVhdGVJbnZpdGF0aW9uEjIuYWRtaXJhbC5hcGkuaW52aXRhdGlvbi52MS5DcmVhdGVJbnZpdGF0aW9uUmVxdWVzdBozLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuQ3JlYXRlSW52aXRhdGlvblJlc3BvbnNlInG6RzsKC0ludml0YXRpb25zEixJbnZpdGUgc29tZW9uZSBpbnRvIHRoZSBjdXJyZW50IG9yZ2FuaXphdGlvbqKXJAwKCnVzZXI6d3JpdGWC0+STAh06Cmludml0YXRpb24iDy92MS9pbnZpdGF0aW9ucxLCAQoPTGlzdEludml0YXRpb25zEjEuYWRtaXJhbC5hcGkuaW52aXRhdGlvbi52MS5MaXN0SW52aXRhdGlvbnNSZXF1ZXN0GjIuYWRtaXJhbC5hcGkuaW52aXRhdGlvbi52MS5MaXN0SW52aXRhdGlvbnNSZXNwb25zZSJIukcfCgtJbnZpdGF0aW9ucxIQTGlzdCBpbnZpdGF0aW9uc6KXJAsKCXVzZXI6cmVhZILT5JMCERIPL3YxL2ludml0YXRpb25zEugBChBSZXZva2VJbnZpdGF0aW9uEjIuYWRtaXJhbC5hcGkuaW52aXRhdGlvbi52MS5SZXZva2VJbnZpdGF0aW9uUmVxdWVzdBozLmFkbWlyYWwuYXBpLmludml0YXRpb24udjEuUmV2b2tlSW52aXRhdGlvblJlc3BvbnNlImu6RyUKC0ludml0YXRpb25zEhZXaXRoZHJhdyBhbiBpbnZpdGF0aW9uopckDAoKdXNlcjp3cml0ZYLT5JMCLToBKiIoL3YxL3tyZXNvdXJjZV9uYW1lPWludml0YXRpb25zLyp9L3Jldm9rZUL3AQodY29tLmFkbWlyYWwuYXBpLmludml0YXRpb24udjFCD0ludml0YXRpb25Qcm90b1ABWj5nby5hZG1pcmFsLmlvL3Nkay9wcm90by9hZG1pcmFsL2FwaS9pbnZpdGF0aW9uL3YxO2ludml0YXRpb252MaICA0FBSaoCGUFkbWlyYWwuQXBpLkludml0YXRpb24uVjHKAhlBZG1pcmFsXEFwaVxJbnZpdGF0aW9uXFYx4gIlQWRtaXJhbFxBcGlcSW52aXRhdGlvblxWMVxHUEJNZXRhZGF0YeoCHEFkbWlyYWw6OkFwaTo6SW52aXRhdGlvbjo6VjFiBnByb3RvMw", [file_admiral_common_v1_actor, file_admiral_common_v1_annotations, file_buf_validate_validate, file_gnostic_openapi_v3_annotations, file_google_api_annotations, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
 
 /**
  * Invitation is one person invited into the caller's organization. Never carries
@@ -34,9 +32,9 @@ export type Invitation = Message<"admiral.api.invitation.v1.Invitation"> & {
   /**
    * `inv-` and twelve base36 characters. Never changes and is never reused.
    *
-   * @generated from field: string uid = 1;
+   * @generated from field: string id = 1;
    */
-  uid: string;
+  id: string;
 
   /**
    * The invitation's resource name, `invitations/{invitation}`. Set by the server.
@@ -51,13 +49,6 @@ export type Invitation = Message<"admiral.api.invitation.v1.Invitation"> & {
    * @generated from field: string email = 2;
    */
   email: string;
-
-  /**
-   * The role the person holds once they join. ADMIN or MEMBER.
-   *
-   * @generated from field: admiral.api.user.v1.UserRole role = 3;
-   */
-  role: UserRole;
 
   /**
    * @generated from field: admiral.api.invitation.v1.Invitation.Status status = 4;
@@ -95,9 +86,9 @@ export type Invitation = Message<"admiral.api.invitation.v1.Invitation"> & {
    * The member who issued it. Absent when it was issued by an operator from
    * outside the organization.
    *
-   * @generated from field: admiral.common.v1.ActorRef invited_by = 11;
+   * @generated from field: admiral.common.v1.ActorRef created_by = 11;
    */
-  invitedBy?: ActorRef | undefined;
+  createdBy?: ActorRef | undefined;
 
   /**
    * @generated from field: google.protobuf.Timestamp created_at = 6;
@@ -168,7 +159,7 @@ export const Invitation_StatusSchema: GenEnum<Invitation_Status> = /*@__PURE__*/
  */
 export type CreateInvitationRequest = Message<"admiral.api.invitation.v1.CreateInvitationRequest"> & {
   /**
-   * The invitation to issue: `email` and `role`. The server mints its resource name.
+   * The invitation to issue: its `email`. The server mints its resource name.
    *
    * @generated from field: admiral.api.invitation.v1.Invitation invitation = 3;
    */
@@ -233,17 +224,25 @@ export type ListInvitationsRequest = Message<"admiral.api.invitation.v1.ListInvi
   pageToken: string;
 
   /**
-   * An AIP-160 filter expression. Filterable fields are `email`, `role` and
-   * `status`.
+   * An AIP-160 filter expression. Filterable fields are `email` and `status`.
    *
-   * Example: `status = PENDING AND role = ADMIN`
+   * Example: `status = PENDING AND email = "alex@example.com"`
    *
-   * `uid` is filterable too: `uid = "a" OR uid = "b"` reads up to 100 of
-   * them by uid in one call.
+   * `id` is filterable too: `id = "a" OR id = "b"` reads up to 100 of
+   * them by id in one call.
    *
    * @generated from field: string filter = 1;
    */
   filter: string;
+
+  /**
+   * Fields to order by, in AIP-132 syntax such as `created_at desc`. Accepted
+   * fields: `created_at`. Left empty, the list keeps the order stated above. An
+   * unknown field is INVALID_ARGUMENT.
+   *
+   * @generated from field: string order_by = 4;
+   */
+  orderBy: string;
 };
 
 /**
@@ -335,21 +334,25 @@ export const RevokeInvitationResponseSchema: GenMessage<RevokeInvitationResponse
  *
  * Every request acts on the caller's own organization; none names one.
  *
+ * Everyone who accepts an invitation joins as a member. An invitation never
+ * makes anyone an owner; an owner does that with
+ * OrganizationAPI.AddOrganizationOwner once the person has joined.
+ *
  * An invitation's resource name is `invitations/{invitation}`, where the segment is
- * the invitation's `uid`, such as `invitations/inv-01jm4c7v2x9q`.
+ * the invitation's `id`, such as `invitations/inv-01jm4c7v2x9q`.
  *
  * @generated from service admiral.api.invitation.v1.InvitationAPI
  */
 export const InvitationAPI: GenService<{
   /**
-   * CreateInvitation invites an address into the caller's organization for a role and
-   * sends the mail. Returns the invitation; the link is only ever in the mail.
+   * CreateInvitation invites an address into the caller's organization as a
+   * member and sends the mail. Returns the invitation; the link is only ever in
+   * the mail.
    *
    * A live invitation for the same address is retired and replaced, so a retry
    * or a "send it again" is this same call.
    *
    *   - ALREADY_EXISTS when the address is already a member.
-   *   - INVALID_ARGUMENT for OWNER. An organization has exactly one owner.
    *
    * Scope: `user:write`
    *

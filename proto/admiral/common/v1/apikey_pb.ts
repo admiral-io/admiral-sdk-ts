@@ -17,7 +17,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file admiral/common/v1/apikey.proto.
  */
 export const file_admiral_common_v1_apikey: GenFile = /*@__PURE__*/
-  fileDesc("Ch5hZG1pcmFsL2NvbW1vbi92MS9hcGlrZXkucHJvdG8SEWFkbWlyYWwuY29tbW9uLnYxIuYICgZBcGlLZXkSKQoDdWlkGAEgASgJQhzgQQO6SBbYAQFyETIPXmtleS1bMC05YS16XSskEqwBCgRuYW1lGBAgASgJQp0B4EEC4EEFukiTAboBZAoMbmFtZS5ub3RfdWlkEi9hbiBBUEkga2V5IG5hbWUgbWF5IG5vdCBoYXZlIHRoZSBzaGFwZSBvZiBhIHVpZBojIXRoaXMubWF0Y2hlcygnXmtleS1bMC05YS16XXsxMn0kJynYAQFyJxABGD8yIV5bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBIjCgxkaXNwbGF5X25hbWUYDiABKAlCCLpIBXIDGIABSACIAQESnAEKDXJlc291cmNlX25hbWUYAyABKAlChAHgQQi6SH7YAQFyeTJ3Xih1c2Vycy8odXNyLVswLTlhLXpdK3wtKXxzZXJ2aWNlQWNjb3VudHMvKFthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT98LSkpL2FwaUtleXMvW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pPyQSNQoPb3JnYW5pemF0aW9uX2lkGAIgASgJQhzgQQO6SBbYAQFyETIPXm9yZy1bMC05YS16XSskEg4KBnNjb3BlcxgFIAMoCRIzCgpleHBpcmVzX2F0GAkgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEFEjkKDGJpbmRpbmdfdHlwZRgHIAEoDjIeLmFkbWlyYWwuY29tbW9uLnYxLkJpbmRpbmdUeXBlQgPgQQMSNQoKYmluZGluZ19pZBgIIAEoCUIh4EEDukgb2AEBchYyFF4odXNyfHNhKS1bMC05YS16XSskEjQKBnN0YXR1cxgGIAEoDjIfLmFkbWlyYWwuY29tbW9uLnYxLkFwaUtleVN0YXR1c0ID4EEDEjUKDGxhc3RfdXNlZF9hdBgKIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxIzCgpyZXZva2VkX2F0GAsgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEhEKBGV0YWcYDyABKAlCA+BBAxI0CgpjcmVhdGVkX2J5GAwgASgLMhsuYWRtaXJhbC5jb21tb24udjEuQWN0b3JSZWZCA+BBAxIzCgpjcmVhdGVkX2F0GA0gASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDOowB6kGIAQoRYWRtaXJhbC5pby9BcGlLZXkSHnVzZXJzL3t1c2VyfS9hcGlLZXlzL3thcGlfa2V5fRIzc2VydmljZUFjY291bnRzL3tzZXJ2aWNlX2FjY291bnR9L2FwaUtleXMve2FwaV9rZXl9Gg1yZXNvdXJjZV9uYW1lKgdhcGlLZXlzMgZhcGlLZXlCDwoNX2Rpc3BsYXlfbmFtZUoECAQQBVIKa2V5X3ByZWZpeCpKCgtCaW5kaW5nVHlwZRIcChhCSU5ESU5HX1RZUEVfVU5TUEVDSUZJRUQQABIICgRVU0VSEAESEwoPU0VSVklDRV9BQ0NPVU5UEAIqRwoMQXBpS2V5U3RhdHVzEh4KGkFQSV9LRVlfU1RBVFVTX1VOU1BFQ0lGSUVEEAASCgoGQUNUSVZFEAESCwoHUkVWT0tFRBACQk9aTWJ1Zi5idWlsZC9nZW4vZ28vYWRtaXJhbC9jb21tb24vcHJvdG9jb2xidWZmZXJzL2dvL2FkbWlyYWwvY29tbW9uL3YxO2NvbW1vbnYxYgZwcm90bzM", [file_admiral_common_v1_actor, file_buf_validate_validate, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
+  fileDesc("Ch5hZG1pcmFsL2NvbW1vbi92MS9hcGlrZXkucHJvdG8SEWFkbWlyYWwuY29tbW9uLnYxIpoJCgZBcGlLZXkSKAoCaWQYASABKAlCHOBBA7pIFtgBAXIRMg9ea2V5LVswLTlhLXpdKyQSrAEKBG5hbWUYECABKAlCnQHgQQLgQQW6SJMBugFkCgxuYW1lLm5vdF91aWQSL2FuIEFQSSBrZXkgbmFtZSBtYXkgbm90IGhhdmUgdGhlIHNoYXBlIG9mIGFuIGlkGiMhdGhpcy5tYXRjaGVzKCdea2V5LVswLTlhLXpdezEyfSQnKdgBAXInEAEYPzIhXlthLXpdKFthLXowLTktXXswLDYxfVthLXowLTldKT8kEiMKDGRpc3BsYXlfbmFtZRgOIAEoCUIIukgFcgMYgAFIAIgBARKcAQoNcmVzb3VyY2VfbmFtZRgDIAEoCUKEAeBBCLpIftgBAXJ5MndeKHVzZXJzLyh1c3ItWzAtOWEtel0rfC0pfHNlcnZpY2VBY2NvdW50cy8oW2Etel0oW2EtejAtOS1dezAsNjF9W2EtejAtOV0pP3wtKSkvYXBpS2V5cy9bYS16XShbYS16MC05LV17MCw2MX1bYS16MC05XSk/JBI1Cg9vcmdhbml6YXRpb25faWQYAiABKAlCHOBBA7pIFtgBAXIRMg9eb3JnLVswLTlhLXpdKyQSDgoGc2NvcGVzGAUgAygJEjMKCmV4cGlyZXNfYXQYCSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQUSOQoMYmluZGluZ190eXBlGAcgASgOMh4uYWRtaXJhbC5jb21tb24udjEuQmluZGluZ1R5cGVCA+BBAxI1CgpiaW5kaW5nX2lkGAggASgJQiHgQQO6SBvYAQFyFjIUXih1c3J8c2EpLVswLTlhLXpdKyQSNAoGc3RhdHVzGAYgASgOMh8uYWRtaXJhbC5jb21tb24udjEuQXBpS2V5U3RhdHVzQgPgQQMSNQoMbGFzdF91c2VkX2F0GAogASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjMKCnJldm9rZWRfYXQYCyABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSEQoEZXRhZxgPIAEoCUID4EEDEjQKCmNyZWF0ZWRfYnkYDCABKAsyGy5hZG1pcmFsLmNvbW1vbi52MS5BY3RvclJlZkID4EEDEjMKCmNyZWF0ZWRfYXQYDSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSMwoKdXBkYXRlZF9hdBgRIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAzqMAepBiAEKEWFkbWlyYWwuaW8vQXBpS2V5Eh51c2Vycy97dXNlcn0vYXBpS2V5cy97YXBpX2tleX0SM3NlcnZpY2VBY2NvdW50cy97c2VydmljZV9hY2NvdW50fS9hcGlLZXlzL3thcGlfa2V5fRoNcmVzb3VyY2VfbmFtZSoHYXBpS2V5czIGYXBpS2V5Qg8KDV9kaXNwbGF5X25hbWVKBAgEEAVSCmtleV9wcmVmaXgqSgoLQmluZGluZ1R5cGUSHAoYQklORElOR19UWVBFX1VOU1BFQ0lGSUVEEAASCAoEVVNFUhABEhMKD1NFUlZJQ0VfQUNDT1VOVBACKkcKDEFwaUtleVN0YXR1cxIeChpBUElfS0VZX1NUQVRVU19VTlNQRUNJRklFRBAAEgoKBkFDVElWRRABEgsKB1JFVk9LRUQQAkJPWk1idWYuYnVpbGQvZ2VuL2dvL2FkbWlyYWwvY29tbW9uL3Byb3RvY29sYnVmZmVycy9nby9hZG1pcmFsL2NvbW1vbi92MTtjb21tb252MWIGcHJvdG8z", [file_admiral_common_v1_actor, file_buf_validate_validate, file_google_api_field_behavior, file_google_api_resource, file_google_protobuf_timestamp]);
 
 /**
  * ApiKey contains metadata for an opaque, long-lived credential issued by
@@ -41,9 +41,9 @@ export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
    * `key-` and twelve base36 characters. Never changes and is never reused;
    * the secret embeds its suffix, and every reference holds it.
    *
-   * @generated from field: string uid = 1;
+   * @generated from field: string id = 1;
    */
-  uid: string;
+  id: string;
 
   /**
    * The name, such as `ci-deploy`. Unique among the binding's keys that can
@@ -51,7 +51,7 @@ export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
    * the expired one. Set on create and changed only by RenameApiKey.
    * Lowercase letters, digits and hyphens, starting with a letter and ending
    * with a letter or digit, 1 to 63 characters. It may not have the shape of a
-   * uid (`key-` and twelve characters).
+   * id (`key-` and twelve characters).
    *
    * @generated from field: string name = 16;
    */
@@ -67,7 +67,7 @@ export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
   /**
    * The resource name, such as `users/usr-01j9t5b6c3h1/apiKeys/ci-deploy`.
    * The parent is the binding, and the last segment is the key's name.
-   * Changes when the key or a parent is renamed; `uid` never does.
+   * Changes when the key or a parent is renamed; `id` never does.
    * Identifies the key on update.
    *
    * @generated from field: string resource_name = 3;
@@ -110,7 +110,7 @@ export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
   bindingType: BindingType;
 
   /**
-   * The uid of the resource this key is bound to: a `usr-` or `sa-` id, per
+   * The id of the resource this key is bound to: a `usr-` or `sa-` id, per
    * `binding_type`. Access tokens minted from this key carry it as their
    * `sub`. Kept beside `resource_name` because its parent segment may be a
    * renamable name, and this never changes.
@@ -168,6 +168,13 @@ export type ApiKey = Message<"admiral.common.v1.ApiKey"> & {
    * @generated from field: google.protobuf.Timestamp created_at = 13;
    */
   createdAt?: Timestamp | undefined;
+
+  /**
+   * When the key last changed.
+   *
+   * @generated from field: google.protobuf.Timestamp updated_at = 17;
+   */
+  updatedAt?: Timestamp | undefined;
 };
 
 /**
