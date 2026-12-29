@@ -8,6 +8,7 @@ import { ChangeSetAPI } from "../proto/admiral/api/changeset/v1/changeset_pb.js"
 import { CredentialAPI } from "../proto/admiral/api/credential/v1/credential_pb.js";
 import { EnvironmentAPI } from "../proto/admiral/api/environment/v1/environment_pb.js";
 import { HealthcheckAPI } from "../proto/admiral/api/healthcheck/v1/healthcheck_pb.js";
+import { HistoryAPI } from "../proto/admiral/api/history/v1/history_pb.js";
 import { IntegrationAPI } from "../proto/admiral/api/integration/v1/integration_pb.js";
 import { InvitationAPI } from "../proto/admiral/api/invitation/v1/invitation_pb.js";
 import { OrganizationAPI } from "../proto/admiral/api/organization/v1/organization_pb.js";
@@ -28,6 +29,7 @@ type ChangeSetClient = ConnectClient<typeof ChangeSetAPI>;
 type CredentialClient = ConnectClient<typeof CredentialAPI>;
 type EnvironmentClient = ConnectClient<typeof EnvironmentAPI>;
 type HealthcheckClient = ConnectClient<typeof HealthcheckAPI>;
+type HistoryClient = ConnectClient<typeof HistoryAPI>;
 type IntegrationClient = ConnectClient<typeof IntegrationAPI>;
 type InvitationClient = ConnectClient<typeof InvitationAPI>;
 type OrganizationClient = ConnectClient<typeof OrganizationAPI>;
@@ -71,6 +73,9 @@ export interface Client {
 
   /** Healthcheck service client */
   readonly healthcheck: HealthcheckClient;
+
+  /** History service client */
+  readonly history: HistoryClient;
 
   /** Integration service client */
   readonly integration: IntegrationClient;
@@ -147,6 +152,7 @@ export function createClient(transport: Transport): Client {
   let _credential: CredentialClient | undefined;
   let _environment: EnvironmentClient | undefined;
   let _healthcheck: HealthcheckClient | undefined;
+  let _history: HistoryClient | undefined;
   let _integration: IntegrationClient | undefined;
   let _invitation: InvitationClient | undefined;
   let _organization: OrganizationClient | undefined;
@@ -215,6 +221,13 @@ export function createClient(transport: Transport): Client {
         _healthcheck = createConnectClient(HealthcheckAPI, transport);
       }
       return _healthcheck;
+    },
+
+    get history() {
+      if (!_history) {
+        _history = createConnectClient(HistoryAPI, transport);
+      }
+      return _history;
     },
 
     get integration() {

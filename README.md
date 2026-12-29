@@ -44,6 +44,7 @@ const client = createClient(transport);
 // await client.credential.methodName({ ... });
 // await client.environment.methodName({ ... });
 // await client.healthcheck.methodName({ ... });
+// await client.history.methodName({ ... });
 // await client.integration.methodName({ ... });
 // await client.invitation.methodName({ ... });
 // await client.organization.methodName({ ... });
@@ -81,6 +82,7 @@ const client = createClient(transport);
 | CredentialAPI | `client.credential` | Credential service |
 | EnvironmentAPI | `client.environment` | Environment service |
 | HealthcheckAPI | `client.healthcheck` | Healthcheck service |
+| HistoryAPI | `client.history` | History service |
 | IntegrationAPI | `client.integration` | Integration service |
 | InvitationAPI | `client.invitation` | Invitation service |
 | OrganizationAPI | `client.organization` | Organization service |

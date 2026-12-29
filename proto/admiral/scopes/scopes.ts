@@ -209,7 +209,7 @@ export const SCOPES: readonly Scope[] = [
   },
   {
     name: "env:read",
-    description: "Read environments and their components.",
+    description: "Read environments, their components and their history.",
     implies: [],
     assignableTo: ["pat"],
   },
